@@ -1,0 +1,109 @@
+
+--- Solution Summary [OR-Tools CP-SAT] ---
+Solver Status: FEASIBLE
+Runtime (s): 3600.0104
+Objective (Sum Cj): 130332.00
+Calculated Energy Cost: 7402.00 (Limit: 7402)
+
+Job Schedule Details:
+  J28   (p=  1):	Start=  0.00,	End=  1.00 on M6
+  J66   (p=  1):	Start=  0.00,	End=  1.00 on M5
+  J1    (p=  2):	Start=  0.00,	End=  2.00 on M14
+  J39   (p=  2):	Start=  0.00,	End=  2.00 on M3
+  J72   (p=  4):	Start=  0.00,	End=  4.00 on M12
+  J15   (p=  2):	Start=  2.00,	End=  4.00 on M3
+  J36   (p=  5):	Start=  0.00,	End=  5.00 on M11
+  J59   (p=  5):	Start=  0.00,	End=  5.00 on M4
+  J24   (p= 10):	Start=  0.00,	End= 10.00 on M20
+  J37   (p= 10):	Start=  0.00,	End= 10.00 on M1
+  J62   (p=  6):	Start=  5.00,	End= 11.00 on M11
+  J17   (p= 10):	Start=  2.00,	End= 12.00 on M14
+  J40   (p= 15):	Start=  0.00,	End= 15.00 on M2
+  J16   (p= 20):	Start=  0.00,	End= 20.00 on M17
+  J82   (p= 16):	Start=  4.00,	End= 20.00 on M3
+  J65   (p= 11):	Start= 10.00,	End= 21.00 on M1
+  J68   (p= 27):	Start=  0.00,	End= 27.00 on M13
+  J58   (p= 13):	Start= 21.00,	End= 34.00 on M1
+  J55   (p= 38):	Start=  0.00,	End= 38.00 on M8
+  J50   (p= 40):	Start=  0.00,	End= 40.00 on M15
+  J69   (p= 41):	Start=  1.00,	End= 42.00 on M6
+  J11   (p= 43):	Start=  1.00,	End= 44.00 on M5
+  J89   (p= 47):	Start=  0.00,	End= 47.00 on M10
+  J2    (p= 48):	Start=  0.00,	End= 48.00 on M18
+  J83   (p= 16):	Start= 34.00,	End= 50.00 on M1
+  J9    (p= 52):	Start=  4.00,	End= 56.00 on M12
+  J44   (p= 59):	Start=  0.00,	End= 59.00 on M7
+  J49   (p= 59):	Start=  0.00,	End= 59.00 on M19
+  J13   (p= 63):	Start=  0.00,	End= 63.00 on M16
+  J30   (p= 63):	Start=  0.00,	End= 63.00 on M9
+  J29   (p= 47):	Start= 20.00,	End= 67.00 on M3
+  J8    (p= 18):	Start= 50.00,	End= 68.00 on M1
+  J42   (p= 22):	Start= 68.00,	End= 90.00 on M1
+  J53   (p= 84):	Start= 15.00,	End= 99.00 on M2
+  J76   (p= 98):	Start=  5.00,	End=103.00 on M4
+  J43   (p= 98):	Start= 11.00,	End=109.00 on M11
+  J88   (p= 25):	Start= 90.00,	End=115.00 on M1
+  J48   (p= 27):	Start=115.00,	End=142.00 on M1
+  J27   (p= 29):	Start=142.00,	End=171.00 on M1
+  J32   (p= 31):	Start=171.00,	End=202.00 on M1
+  J4    (p= 32):	Start=202.00,	End=234.00 on M1
+  J97   (p= 33):	Start=234.00,	End=267.00 on M1
+  J45   (p= 33):	Start=267.00,	End=300.00 on M1
+  J25   (p= 34):	Start=300.00,	End=334.00 on M1
+  J99   (p= 36):	Start=334.00,	End=370.00 on M1
+  J47   (p= 36):	Start=370.00,	End=406.00 on M1
+  J31   (p= 37):	Start=406.00,	End=443.00 on M1
+  J77   (p= 38):	Start=443.00,	End=481.00 on M1
+  J38   (p= 40):	Start=481.00,	End=521.00 on M1
+  J14   (p= 41):	Start=521.00,	End=562.00 on M1
+  J78   (p= 43):	Start=562.00,	End=605.00 on M1
+  J23   (p= 45):	Start=605.00,	End=650.00 on M1
+  J84   (p= 47):	Start=650.00,	End=697.00 on M1
+  J90   (p= 48):	Start=697.00,	End=745.00 on M1
+  J95   (p= 49):	Start=745.00,	End=794.00 on M1
+  J33   (p= 51):	Start=794.00,	End=845.00 on M1
+  J52   (p= 55):	Start=845.00,	End=900.00 on M1
+  J6    (p= 55):	Start=900.00,	End=955.00 on M1
+  J34   (p= 55):	Start=955.00,	End=1010.00 on M1
+  J54   (p= 56):	Start=1010.00,	End=1066.00 on M1
+  J85   (p= 58):	Start=1066.00,	End=1124.00 on M1
+  J79   (p= 59):	Start=1124.00,	End=1183.00 on M1
+  J80   (p= 60):	Start=1183.00,	End=1243.00 on M1
+  J67   (p= 61):	Start=1243.00,	End=1304.00 on M1
+  J70   (p= 63):	Start=1304.00,	End=1367.00 on M1
+  J41   (p= 64):	Start=1367.00,	End=1431.00 on M1
+  J86   (p= 64):	Start=1431.00,	End=1495.00 on M1
+  J87   (p= 65):	Start=1495.00,	End=1560.00 on M1
+  J81   (p= 67):	Start=1560.00,	End=1627.00 on M1
+  J100  (p= 67):	Start=1627.00,	End=1694.00 on M1
+  J35   (p= 67):	Start=2200.00,	End=2267.00 on M1
+  J98   (p= 69):	Start=2267.00,	End=2336.00 on M1
+  J64   (p= 70):	Start=2336.00,	End=2406.00 on M1
+  J26   (p= 71):	Start=2406.00,	End=2477.00 on M1
+  J73   (p= 71):	Start=2477.00,	End=2548.00 on M1
+  J51   (p= 73):	Start=2548.00,	End=2621.00 on M1
+  J46   (p= 74):	Start=2621.00,	End=2695.00 on M1
+  J7    (p= 75):	Start=2695.00,	End=2770.00 on M1
+  J60   (p= 77):	Start=2770.00,	End=2847.00 on M1
+  J71   (p= 77):	Start=2847.00,	End=2924.00 on M1
+  J22   (p= 79):	Start=2924.00,	End=3003.00 on M1
+  J94   (p= 81):	Start=3003.00,	End=3084.00 on M1
+  J96   (p= 82):	Start=3084.00,	End=3166.00 on M1
+  J56   (p= 82):	Start=3166.00,	End=3248.00 on M1
+  J92   (p= 83):	Start=3248.00,	End=3331.00 on M1
+  J63   (p= 83):	Start=3331.00,	End=3414.00 on M1
+  J18   (p= 83):	Start=3414.00,	End=3497.00 on M1
+  J20   (p= 85):	Start=3497.00,	End=3582.00 on M1
+  J10   (p= 85):	Start=3582.00,	End=3667.00 on M1
+  J3    (p= 86):	Start=3667.00,	End=3753.00 on M1
+  J19   (p= 86):	Start=3753.00,	End=3839.00 on M1
+  J57   (p= 87):	Start=3839.00,	End=3926.00 on M1
+  J93   (p= 88):	Start=3926.00,	End=4014.00 on M1
+  J21   (p= 93):	Start=4014.00,	End=4107.00 on M1
+  J75   (p= 93):	Start=4107.00,	End=4200.00 on M1
+  J5    (p= 93):	Start=4200.00,	End=4293.00 on M1
+  J61   (p= 94):	Start=4293.00,	End=4387.00 on M1
+  J91   (p= 95):	Start=4387.00,	End=4482.00 on M1
+  J12   (p= 96):	Start=4482.00,	End=4578.00 on M1
+  J74   (p=100):	Start=4578.00,	End=4678.00 on M1
+----------------------------------

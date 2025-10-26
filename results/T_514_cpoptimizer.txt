@@ -1,0 +1,19 @@
+
+--- Solution Summary [CP Optimizer] ---
+Solver Status: Optimal
+Runtime (s): 168.5500
+Objective (Sum Cj): 404.00
+Calculated Energy Cost: 906.00 (Limit: 924)
+
+Job Schedule Details:
+  J1    (p= 10):	Start=  0.00,	End= 10.00 on M2
+  J3    (p= 11):	Start=  0.00,	End= 11.00 on M1
+  J9    (p= 12):	Start= 10.00,	End= 22.00 on M2
+  J5    (p= 11):	Start= 11.00,	End= 22.00 on M1
+  J7    (p= 16):	Start= 22.00,	End= 38.00 on M1
+  J8    (p= 16):	Start= 22.00,	End= 38.00 on M2
+  J10   (p= 18):	Start= 38.00,	End= 56.00 on M1
+  J2    (p= 18):	Start= 38.00,	End= 56.00 on M2
+  J6    (p= 19):	Start= 56.00,	End= 75.00 on M1
+  J4    (p= 20):	Start= 56.00,	End= 76.00 on M2
+----------------------------------
