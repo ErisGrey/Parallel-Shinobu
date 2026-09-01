@@ -1,0 +1,59 @@
+
+--- Solution Summary [CPLEX MILP] ---
+Solver Status: Feasible
+Runtime (s): 599.9200
+Objective (Sum Cj): 10371.00
+Calculated Energy Cost: 12816.00 (Limit: 12819)
+
+Job Schedule Details:
+  J1    (p=  4):	Start=  0.00,	End=  4.00 on M2
+  J2    (p=  5):	Start= -0.00,	End=  5.00 on M5
+  J3    (p=  7):	Start= -0.00,	End=  7.00 on M4
+  J6    (p= 13):	Start= -0.00,	End= 13.00 on M3
+  J4    (p=  8):	Start=  5.00,	End= 13.00 on M5
+  J5    (p= 13):	Start=  0.00,	End= 13.00 on M1
+  J11   (p= 23):	Start=  4.00,	End= 27.00 on M2
+  J7    (p= 16):	Start= 13.00,	End= 29.00 on M3
+  J8    (p= 18):	Start= 13.00,	End= 31.00 on M1
+  J9    (p= 19):	Start= 13.00,	End= 32.00 on M5
+  J13   (p= 28):	Start=  7.00,	End= 35.00 on M4
+  J10   (p= 22):	Start= 31.00,	End= 53.00 on M1
+  J12   (p= 26):	Start= 29.00,	End= 55.00 on M3
+  J16   (p= 34):	Start= 27.00,	End= 61.00 on M2
+  J15   (p= 32):	Start= 32.00,	End= 64.00 on M5
+  J17   (p= 36):	Start= 35.00,	End= 71.00 on M4
+  J14   (p= 31):	Start= 55.00,	End= 86.00 on M3
+  J21   (p= 38):	Start= 53.00,	End= 91.00 on M1
+  J18   (p= 36):	Start= 61.00,	End= 97.00 on M2
+  J20   (p= 38):	Start= 64.00,	End=102.00 on M5
+  J23   (p= 47):	Start= 71.00,	End=118.00 on M4
+  J19   (p= 37):	Start= 86.00,	End=123.00 on M3
+  J26   (p= 50):	Start= 91.00,	End=141.00 on M1
+  J22   (p= 45):	Start=102.00,	End=147.00 on M5
+  J27   (p= 52):	Start= 97.00,	End=149.00 on M2
+  J25   (p= 50):	Start=118.00,	End=168.00 on M4
+  J24   (p= 47):	Start=123.00,	End=170.00 on M3
+  J29   (p= 56):	Start=141.00,	End=197.00 on M1
+  J28   (p= 56):	Start=149.00,	End=205.00 on M2
+  J32   (p= 65):	Start=147.00,	End=212.00 on M5
+  J30   (p= 60):	Start=170.00,	End=230.00 on M3
+  J33   (p= 67):	Start=168.00,	End=235.00 on M4
+  J31   (p= 61):	Start=205.00,	End=266.00 on M2
+  J35   (p= 69):	Start=197.00,	End=266.00 on M1
+  J40   (p= 77):	Start=212.00,	End=289.00 on M5
+  J34   (p= 68):	Start=230.00,	End=298.00 on M3
+  J39   (p= 74):	Start=235.00,	End=309.00 on M4
+  J37   (p= 72):	Start=266.00,	End=338.00 on M2
+  J36   (p= 72):	Start=266.00,	End=338.00 on M1
+  J38   (p= 73):	Start=298.00,	End=371.00 on M3
+  J42   (p= 83):	Start=289.00,	End=372.00 on M5
+  J44   (p= 91):	Start=309.00,	End=400.00 on M4
+  J41   (p= 83):	Start=338.00,	End=421.00 on M1
+  J45   (p= 93):	Start=338.00,	End=431.00 on M2
+  J43   (p= 86):	Start=371.00,	End=457.00 on M3
+  J47   (p= 94):	Start=421.00,	End=515.00 on M1
+  J46   (p= 94):	Start=431.00,	End=525.00 on M2
+  J49   (p= 98):	Start=457.00,	End=555.00 on M3
+  J50   (p=100):	Start=515.00,	End=615.00 on M1
+  J48   (p= 96):	Start=525.00,	End=621.00 on M2
+----------------------------------

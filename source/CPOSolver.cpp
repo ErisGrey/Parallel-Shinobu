@@ -155,9 +155,14 @@ namespace scheduling
                 totalCompletionTime += IloEndOf(jobTasks[j]); // Correct
             model.add(IloMinimize(env_, totalCompletionTime));
 
+            // // makespan
+            // IloIntExpr makespan = IloMax(machineMakespanExprs);
+            // model.add(IloMinimize(env_, makespan));
+
             cp.setParameter(IloCP::TimeLimit, time_limit_seconds);
-            // cp.setParameter(IloCP::LogVerbosity, IloCP::Quiet);
-            cp.setParameter(IloCP::Workers, 8);
+            cp.setParameter(IloCP::LogVerbosity, IloCP::Quiet);
+            cp.setParameter(IloCP::SearchType, IloCP::DepthFirst);
+            cp.setParameter(IloCP::Workers, 1);
 
             bool found = cp.solve();
             // FIX: Use helper function to convert status enum to string

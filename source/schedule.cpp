@@ -159,7 +159,6 @@ void SolveSchedulingEnergyConstraint(const InstanceData& instance, const std::st
              cp_model.AddMaxEquality(machine_makespans[i], machine_end_exprs);
         }
 
-
         // --- Ràng buộc năng lượng ---
         LinearExpr total_energy_cost;
         for (int i = 0; i < num_machines; ++i) {
@@ -191,7 +190,6 @@ void SolveSchedulingEnergyConstraint(const InstanceData& instance, const std::st
         // Sử dụng SolveWithParameters để áp dụng tham số
         const CpSolverResponse response = SolveWithParameters(cp_model.Build(), parameters);
 
-
         // --- Xử lý kết quả Solver ---
         result_status_str = CpSolverStatus_Name(response.status()); // Lấy trạng thái dạng chuỗi
         result_runtime = response.wall_time();                   // Lấy thời gian chạy
@@ -202,7 +200,7 @@ void SolveSchedulingEnergyConstraint(const InstanceData& instance, const std::st
             std::cout << "Status: " << result_status_str << std::endl;
             result_objective = response.objective_value(); // Lấy giá trị mục tiêu
             lb_obj = response.best_objective_bound(); // Lấy giá trị mục tiêu dưới
-            up_obj = response.objective_value(); // Lấy giá trị mục tiêu trên   
+            up_obj = response.objective_value(); // Lấy giá trị mục tiêu trên
             std::cout << "Objective (Sum Cj): " << result_objective << std::endl;
 
             int64_t current_realized_energy = 0;
@@ -251,7 +249,6 @@ void SolveSchedulingEnergyConstraint(const InstanceData& instance, const std::st
                      std::cout << "    (No jobs assigned)" << std::endl;
                 }
             }
-
 
         } else {
             std::cout << "Solver Status: " << result_status_str << std::endl;

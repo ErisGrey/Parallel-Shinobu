@@ -1,0 +1,922 @@
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 7 Jan. 2023. Version 4.79.
+No existing .aux file, so I'll make a simple one, and require run of *latex.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'pdflatex' forced or previously required
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "original.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./original.tex
+LaTeX2e <2022-11-01> patch level 1
+L3 programming layer <2023-01-16> (./svmult.cls
+Document Class: svmult 2007/06/25 v5.4 
+Springer Verlag global LaTeX document class for multi authored books
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2022/07/02 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo)))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/framed/framed.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/type1cm/type1cm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/makeidx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/multicol.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/footmisc/footmisc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/newtxtext.sty
+`newtxtext' v1.71, 2022/02/28 Text macros taking advantage of TeXGyre Termes an
+d its extensions (msharpe)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/textcomp.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/xstring/xstring.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xstring/xstring.tex))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/carlisle/scalefnt.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kastrup/binhex.tex)
+ntx@otftextfalse
+(/usr/share/texlive/texmf-dist/tex/latex/fontaxes/fontaxes.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/newtxmath.sty
+`newtxmath' v1.71, 2022/01/16 Math macros based originally on txfonts (msharpe)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifxetex.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/centernot.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kastrup/binhex.tex)
+amsthm NOT loaded
+) (/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/algorithm2e/algorithm2e.sty
+(/usr/share/texlive/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/relsize/relsize.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/marvosym/marvosym.sty)
+Writing index file original.idx
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ot1ntxtlf.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./original.aux) (/usr/share/texlive/texmf-dist/tex/latex/newtx/omlntxmi.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxexa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/lmsntxsy.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/lmxntxexx.fd)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ot1minntx.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxmia.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxsym.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxsyc.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/marvosym/umvs.fd) [1{/var/lib/texmf/fo
+nts/map/pdftex/updmap/pdftex.map}]
+
+Package natbib Warning: Citation `Gao2020' on page 2 undefined on input line 94
+.
+
+
+Package natbib Warning: Citation `Gao2020' on page 2 undefined on input line 99
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 2 undefined on input line 109
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 2 undefined on input line 122
+.
+
+
+LaTeX Warning: Reference `sec:literature' on page 2 undefined on input line 133
+.
+
+
+LaTeX Warning: Reference `sec:define' on page 2 undefined on input line 134.
+
+
+LaTeX Warning: Reference `sec:results' on page 2 undefined on input line 136.
+
+
+LaTeX Warning: Reference `sec:conclude' on page 2 undefined on input line 137.
+
+[2]
+
+Package natbib Warning: Citation `Gao2020' on page 3 undefined on input line 14
+5.
+
+
+Package natbib Warning: Citation `Shrouf2014' on page 3 undefined on input line
+ 145.
+
+
+Package natbib Warning: Citation `Shrouf2014' on page 3 undefined on input line
+ 149.
+
+
+Package natbib Warning: Citation `Aghelinejad2018' on page 3 undefined on input
+ line 149.
+
+
+Package natbib Warning: Citation `Ding2015' on page 3 undefined on input line 1
+51.
+
+
+Package natbib Warning: Citation `Abikarram2019' on page 3 undefined on input l
+ine 151.
+
+
+Package natbib Warning: Citation `Rakovitis2022' on page 3 undefined on input l
+ine 151.
+
+
+Package natbib Warning: Citation `Abedi2020' on page 3 undefined on input line 
+152.
+
+
+Package natbib Warning: Citation `Gong2022' on page 3 undefined on input line 1
+52.
+
+
+Package natbib Warning: Citation `Gao2020' on page 3 undefined on input line 15
+6.
+
+
+Package natbib Warning: Citation `PaolucciAnghinolfiTonelli2017' on page 3 unde
+fined on input line 161.
+
+
+Package natbib Warning: Citation `ChenWangXu2019' on page 3 undefined on input 
+line 161.
+
+
+Package natbib Warning: Citation `Anghinolfi2021' on page 3 undefined on input 
+line 163.
+
+
+Package natbib Warning: Citation `Gaggero2023' on page 3 undefined on input lin
+e 163.
+
+
+Package natbib Warning: Citation `SafarzadehNiaki2019' on page 3 undefined on i
+nput line 164.
+
+
+Package natbib Warning: Citation `Zeng2018' on page 3 undefined on input line 1
+64.
+
+
+Package natbib Warning: Citation `Heydar2022' on page 3 undefined on input line
+ 165.
+
+
+Package natbib Warning: Citation `Pan2020' on page 3 undefined on input line 16
+5.
+
+
+Package natbib Warning: Citation `Li2016' on page 3 undefined on input line 167
+.
+
+
+Package natbib Warning: Citation `JiangTang2023' on page 3 undefined on input l
+ine 169.
+
+
+Package natbib Warning: Citation `li2024approximation' on page 3 undefined on i
+nput line 171.
+
+
+Package natbib Warning: Citation `Bruzzone2012' on page 3 undefined on input li
+ne 175.
+
+
+Package natbib Warning: Citation `Fang2013' on page 3 undefined on input line 1
+75.
+
+
+Package natbib Warning: Citation `Modos2021' on page 3 undefined on input line 
+176.
+
+
+Package natbib Warning: Citation `LiLiu2024' on page 3 undefined on input line 
+176.
+
+
+Package natbib Warning: Citation `Li2024' on page 3 undefined on input line 177
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 3 undefined on input line 183
+.
+
+
+Package natbib Warning: Citation `abreu2025comparative' on page 3 undefined on 
+input line 187.
+
+
+Package natbib Warning: Citation `LopesCarvalho2020' on page 3 undefined on inp
+ut line 187.
+
+[3]
+
+Package natbib Warning: Citation `smith1956' on page 4 undefined on input line 
+215.
+
+
+LaTeX Warning: Reference `tab:notation' on page 4 undefined on input line 225.
+
+[4]
+
+Package natbib Warning: Citation `Li2024' on page 5 undefined on input line 258
+.
+
+
+LaTeX Warning: Reference `eq:obj_hybrid' on page 5 undefined on input line 279.
+
+
+
+LaTeX Warning: Reference `eq:assign_hybrid' on page 5 undefined on input line 2
+80.
+
+
+LaTeX Warning: Reference `eq:energy_hybrid' on page 5 undefined on input line 2
+82.
+
+
+LaTeX Warning: Reference `eq:upperC_hybrid' on page 5 undefined on input line 2
+83.
+
+
+LaTeX Warning: Reference `eq:lowerC_hybrid' on page 5 undefined on input line 2
+83.
+
+
+LaTeX Warning: Reference `eq:theta_hybrid' on page 5 undefined on input line 28
+5.
+
+
+LaTeX Warning: Reference `eq:domains_hybrid' on page 5 undefined on input line 
+287.
+
+[5]
+
+Package natbib Warning: Citation `cpsatlp' on page 6 undefined on input line 29
+1.
+
+
+LaTeX Warning: Reference `eq:obj' on page 6 undefined on input line 312.
+
+
+LaTeX Warning: Reference `eq:assign' on page 6 undefined on input line 313.
+
+
+LaTeX Warning: Reference `eq:no-overlap' on page 6 undefined on input line 314.
+
+
+
+LaTeX Warning: Reference `eq:makespan' on page 6 undefined on input line 315.
+
+
+LaTeX Warning: Reference `eq:energy' on page 6 undefined on input line 316.
+
+
+LaTeX Warning: Reference `eq:spt' on page 6 undefined on input line 317.
+
+
+LaTeX Warning: Reference `eq:domain' on page 6 undefined on input line 318.
+
+
+Package natbib Warning: Citation `Lubbecke2005' on page 6 undefined on input li
+ne 328.
+
+
+Package natbib Warning: Citation `Li2024' on page 6 undefined on input line 333
+.
+
+[6]
+
+Package natbib Warning: Citation `smith1956' on page 7 undefined on input line 
+349.
+
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd)
+
+LaTeX Warning: Reference `eq:mach_con' on page 7 undefined on input line 384.
+
+
+LaTeX Warning: Reference `eq:job_con' on page 7 undefined on input line 385.
+
+
+LaTeX Warning: Reference `eq:energy_con' on page 7 undefined on input line 386.
+
+
+[7]
+
+LaTeX Warning: Reference `eq:mach_con' on page 8 undefined on input line 444.
+
+[8]
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 472
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 477
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 492
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 494
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 503
+.
+
+[9]
+
+LaTeX Warning: Reference `tab:solver_comparison' on page 10 undefined on input 
+line 578.
+
+
+Package natbib Warning: Citation `Li2024' on page 10 undefined on input line 58
+4.
+
+[10]
+
+Package natbib Warning: Citation `Li2024' on page 11 undefined on input line 67
+1.
+
+
+LaTeX Warning: Reference `tab:lb_comparison' on page 11 undefined on input line
+ 674.
+
+
+Package natbib Warning: Citation `Li2024' on page 11 undefined on input line 67
+6.
+
+[11] [12] [13] [14]
+No file original.bbl.
+
+Package natbib Warning: There were undefined citations.
+
+(./original.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ ){/usr/share/texmf/fonts/enc/dvips/tex-gyre/q-ts1.enc}{/usr/share/texlive/texm
+f-dist/fonts/enc/dvips/newtx/ntx-ot1-tlf.enc}</usr/share/texlive/texmf-dist/fon
+ts/type1/public/newtx/NewTXMI.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/newtx/NewTXMI5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx
+/NewTXMI7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/marvosym/marvos
+ym.pfb></usr/share/texmf/fonts/type1/public/tex-gyre/qtmr.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/newtx/txexs.pfb></usr/share/texlive/texmf-dist
+/fonts/type1/public/newtx/txmiaX.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/newtx/txsys.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx
+/ztmb.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmbi.pfb></u
+sr/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmr.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
+Output written on original.pdf (14 pages, 235706 bytes).
+Transcript written on original.log.
+Latexmk: Missing bbl file 'original.bbl' in following:
+ No file original.bbl.
+Latexmk: Getting log file 'original.log'
+Latexmk: Examining 'original.fls'
+Latexmk: Examining 'original.log'
+Latexmk: Index file 'original.idx' was written
+Latexmk: References changed.
+Latexmk: Log file says output to 'original.pdf'
+Latexmk: Found bibliography file(s):
+  ./ref.bib
+Latexmk: applying rule 'makeindex original.idx'...
+Rule 'makeindex original.idx':  Reasons for rerun
+Category 'other':
+  Rerun of 'makeindex original.idx' forced or previously required
+
+------------
+Run number 1 of rule 'makeindex original.idx'
+------------
+------------
+Running 'makeindex  -o "original.ind" "original.idx"'
+------------
+This is makeindex, version 2.16 [TeX Live 2022] (kpathsea + Thai support).
+Scanning input file original.idx...done (0 entries accepted, 0 rejected).
+Nothing written in original.ind.
+Transcript written in original.ilg.
+Latexmk: applying rule 'bibtex original'...
+Rule 'bibtex original':  Reasons for rerun
+Category 'other':
+  Rerun of 'bibtex original' forced or previously required
+
+------------
+Run number 1 of rule 'bibtex original'
+------------
+------------
+Running 'bibtex  "original.aux"'
+------------
+This is BibTeX, Version 0.99d (TeX Live 2022/Debian)
+The top-level auxiliary file: original.aux
+The style file: spbasic.bst
+Database file #1: ref.bib
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  original.aux
+  original.bbl
+  original.ind
+
+------------
+Run number 2 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "original.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./original.tex
+LaTeX2e <2022-11-01> patch level 1
+L3 programming layer <2023-01-16> (./svmult.cls
+Document Class: svmult 2007/06/25 v5.4 
+Springer Verlag global LaTeX document class for multi authored books
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2022/07/02 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo)))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/framed/framed.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/type1cm/type1cm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/makeidx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/multicol.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/footmisc/footmisc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/newtxtext.sty
+`newtxtext' v1.71, 2022/02/28 Text macros taking advantage of TeXGyre Termes an
+d its extensions (msharpe)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/textcomp.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/xstring/xstring.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xstring/xstring.tex))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/carlisle/scalefnt.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kastrup/binhex.tex)
+ntx@otftextfalse
+(/usr/share/texlive/texmf-dist/tex/latex/fontaxes/fontaxes.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/newtxmath.sty
+`newtxmath' v1.71, 2022/01/16 Math macros based originally on txfonts (msharpe)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifxetex.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/centernot.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kastrup/binhex.tex)
+amsthm NOT loaded
+) (/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/algorithm2e/algorithm2e.sty
+(/usr/share/texlive/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/relsize/relsize.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/marvosym/marvosym.sty)
+Writing index file original.idx
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ot1ntxtlf.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./original.aux) (/usr/share/texlive/texmf-dist/tex/latex/newtx/omlntxmi.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxexa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/lmsntxsy.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/lmxntxexx.fd)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ot1minntx.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxmia.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxsym.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxsyc.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/marvosym/umvs.fd) [1{/var/lib/texmf/fo
+nts/map/pdftex/updmap/pdftex.map}]
+
+Package natbib Warning: Citation `Gao2020' on page 2 undefined on input line 94
+.
+
+
+Package natbib Warning: Citation `Gao2020' on page 2 undefined on input line 99
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 2 undefined on input line 109
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 2 undefined on input line 122
+.
+
+[2]
+
+Package natbib Warning: Citation `Gao2020' on page 3 undefined on input line 14
+5.
+
+
+Package natbib Warning: Citation `Shrouf2014' on page 3 undefined on input line
+ 145.
+
+
+Package natbib Warning: Citation `Shrouf2014' on page 3 undefined on input line
+ 149.
+
+
+Package natbib Warning: Citation `Aghelinejad2018' on page 3 undefined on input
+ line 149.
+
+
+Package natbib Warning: Citation `Ding2015' on page 3 undefined on input line 1
+51.
+
+
+Package natbib Warning: Citation `Abikarram2019' on page 3 undefined on input l
+ine 151.
+
+
+Package natbib Warning: Citation `Rakovitis2022' on page 3 undefined on input l
+ine 151.
+
+
+Package natbib Warning: Citation `Abedi2020' on page 3 undefined on input line 
+152.
+
+
+Package natbib Warning: Citation `Gong2022' on page 3 undefined on input line 1
+52.
+
+
+Package natbib Warning: Citation `Gao2020' on page 3 undefined on input line 15
+6.
+
+
+Package natbib Warning: Citation `PaolucciAnghinolfiTonelli2017' on page 3 unde
+fined on input line 161.
+
+
+Package natbib Warning: Citation `ChenWangXu2019' on page 3 undefined on input 
+line 161.
+
+
+Package natbib Warning: Citation `Anghinolfi2021' on page 3 undefined on input 
+line 163.
+
+
+Package natbib Warning: Citation `Gaggero2023' on page 3 undefined on input lin
+e 163.
+
+
+Package natbib Warning: Citation `SafarzadehNiaki2019' on page 3 undefined on i
+nput line 164.
+
+
+Package natbib Warning: Citation `Zeng2018' on page 3 undefined on input line 1
+64.
+
+
+Package natbib Warning: Citation `Heydar2022' on page 3 undefined on input line
+ 165.
+
+
+Package natbib Warning: Citation `Pan2020' on page 3 undefined on input line 16
+5.
+
+
+Package natbib Warning: Citation `Li2016' on page 3 undefined on input line 167
+.
+
+
+Package natbib Warning: Citation `JiangTang2023' on page 3 undefined on input l
+ine 169.
+
+
+Package natbib Warning: Citation `li2024approximation' on page 3 undefined on i
+nput line 171.
+
+
+Package natbib Warning: Citation `Bruzzone2012' on page 3 undefined on input li
+ne 175.
+
+
+Package natbib Warning: Citation `Fang2013' on page 3 undefined on input line 1
+75.
+
+
+Package natbib Warning: Citation `Modos2021' on page 3 undefined on input line 
+176.
+
+
+Package natbib Warning: Citation `LiLiu2024' on page 3 undefined on input line 
+176.
+
+
+Package natbib Warning: Citation `Li2024' on page 3 undefined on input line 177
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 3 undefined on input line 183
+.
+
+
+Package natbib Warning: Citation `abreu2025comparative' on page 3 undefined on 
+input line 187.
+
+
+Package natbib Warning: Citation `LopesCarvalho2020' on page 3 undefined on inp
+ut line 187.
+
+[3]
+
+Package natbib Warning: Citation `smith1956' on page 4 undefined on input line 
+215.
+
+[4]
+
+Package natbib Warning: Citation `Li2024' on page 5 undefined on input line 258
+.
+
+[5]
+
+Package natbib Warning: Citation `cpsatlp' on page 6 undefined on input line 29
+1.
+
+
+Package natbib Warning: Citation `Lubbecke2005' on page 6 undefined on input li
+ne 328.
+
+
+Package natbib Warning: Citation `Li2024' on page 6 undefined on input line 333
+.
+
+[6]
+
+Package natbib Warning: Citation `smith1956' on page 7 undefined on input line 
+349.
+
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd) [7] [8]
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 472
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 477
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 492
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 494
+.
+
+
+Package natbib Warning: Citation `Li2024' on page 9 undefined on input line 503
+.
+
+[9]
+
+Package natbib Warning: Citation `Li2024' on page 10 undefined on input line 58
+4.
+
+[10]
+
+Package natbib Warning: Citation `Li2024' on page 11 undefined on input line 67
+1.
+
+
+Package natbib Warning: Citation `Li2024' on page 11 undefined on input line 67
+6.
+
+[11] [12] [13] (./original.bbl [14]
+Underfull \hbox (badness 1975) in paragraph at lines 90--94
+[]\OT1/minntx/m/n/10 Li K, Xie F, Zhao X, Chen J, Zhou T (2025) Par-al-lel ma-c
+hine
+)
+
+Package natbib Warning: There were undefined citations.
+
+[15] (./original.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+) )
+(see the transcript file for additional information){/usr/share/texmf/fonts/enc
+/dvips/tex-gyre/q-ts1.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/newtx/
+ntx-ot1-tlf.enc}</usr/share/texlive/texmf-dist/fonts/type1/public/newtx/NewTXMI
+.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/NewTXMI5.pfb></usr
+/share/texlive/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb></usr/share/tex
+live/texmf-dist/fonts/type1/public/marvosym/marvosym.pfb></usr/share/texmf/font
+s/type1/public/tex-gyre/qtmr.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/newtx/txexs.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/txm
+iaX.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/txsys.pfb></usr
+/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/newtx/ztmbi.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/newtx/ztmr.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/newtx/ztmri.pfb>
+Output written on original.pdf (15 pages, 240996 bytes).
+Transcript written on original.log.
+Latexmk: Getting log file 'original.log'
+Latexmk: Examining 'original.fls'
+Latexmk: Examining 'original.log'
+Latexmk: Index file 'original.idx' was written
+Latexmk: Found input bbl file 'original.bbl'
+Latexmk: References changed.
+Latexmk: Log file says output to 'original.pdf'
+Latexmk: Found bibliography file(s):
+  ./ref.bib
+Latexmk: applying rule 'bibtex original'...
+Rule 'bibtex original':  Reasons for rerun
+Changed files or newly in use/created:
+  original.aux
+
+------------
+Run number 2 of rule 'bibtex original'
+------------
+------------
+Running 'bibtex  "original.aux"'
+------------
+This is BibTeX, Version 0.99d (TeX Live 2022/Debian)
+The top-level auxiliary file: original.aux
+The style file: spbasic.bst
+Database file #1: ref.bib
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  original.aux
+
+------------
+Run number 3 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "original.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./original.tex
+LaTeX2e <2022-11-01> patch level 1
+L3 programming layer <2023-01-16> (./svmult.cls
+Document Class: svmult 2007/06/25 v5.4 
+Springer Verlag global LaTeX document class for multi authored books
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2022/07/02 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo)))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/framed/framed.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/type1cm/type1cm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/makeidx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/multicol.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/footmisc/footmisc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/newtxtext.sty
+`newtxtext' v1.71, 2022/02/28 Text macros taking advantage of TeXGyre Termes an
+d its extensions (msharpe)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/textcomp.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/xstring/xstring.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xstring/xstring.tex))
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/carlisle/scalefnt.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kastrup/binhex.tex)
+ntx@otftextfalse
+(/usr/share/texlive/texmf-dist/tex/latex/fontaxes/fontaxes.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/newtxmath.sty
+`newtxmath' v1.71, 2022/01/16 Math macros based originally on txfonts (msharpe)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifxetex.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifluatex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/centernot.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kastrup/binhex.tex)
+amsthm NOT loaded
+) (/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/algorithm2e/algorithm2e.sty
+(/usr/share/texlive/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/relsize/relsize.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/marvosym/marvosym.sty)
+Writing index file original.idx
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ot1ntxtlf.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./original.aux) (/usr/share/texlive/texmf-dist/tex/latex/newtx/omlntxmi.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxexa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/lmsntxsy.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/lmxntxexx.fd)
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ot1minntx.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxmia.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxsym.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/untxsyc.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/marvosym/umvs.fd) [1{/var/lib/texmf/fo
+nts/map/pdftex/updmap/pdftex.map}] [2] [3] [4] [5] [6]
+(/usr/share/texlive/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd) [7] [8] [9]
+[10] [11] [12] [13] (./original.bbl [14]
+Underfull \hbox (badness 1975) in paragraph at lines 90--94
+[]\OT1/minntx/m/n/10 Li K, Xie F, Zhao X, Chen J, Zhou T (2025) Par-al-lel ma-c
+hine
+) [15] (./original.aux) )
+(see the transcript file for additional information){/usr/share/texmf/fonts/enc
+/dvips/tex-gyre/q-ts1.enc}{/usr/share/texlive/texmf-dist/fonts/enc/dvips/newtx/
+ntx-ot1-tlf.enc}</usr/share/texlive/texmf-dist/fonts/type1/public/newtx/NewTXMI
+.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/NewTXMI5.pfb></usr
+/share/texlive/texmf-dist/fonts/type1/public/newtx/NewTXMI7.pfb></usr/share/tex
+live/texmf-dist/fonts/type1/public/marvosym/marvosym.pfb></usr/share/texmf/font
+s/type1/public/tex-gyre/qtmr.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/newtx/txexs.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/txm
+iaX.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/newtx/txsys.pfb></usr
+/share/texlive/texmf-dist/fonts/type1/public/newtx/ztmb.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/newtx/ztmbi.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/newtx/ztmr.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/newtx/ztmri.pfb>
+Output written on original.pdf (15 pages, 240387 bytes).
+Transcript written on original.log.
+Latexmk: Getting log file 'original.log'
+Latexmk: Examining 'original.fls'
+Latexmk: Examining 'original.log'
+Latexmk: Index file 'original.idx' was written
+Latexmk: Found input bbl file 'original.bbl'
+Latexmk: Log file says output to 'original.pdf'
+Latexmk: Found bibliography file(s):
+  ./ref.bib
+Latexmk: All targets () are up-to-date
+

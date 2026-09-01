@@ -1,0 +1,356 @@
+========================================
+  SOLUTION REPORT
+========================================
+Status:      FEASIBLE (TIME LIMIT)
+Objective:   102544.000000
+Runtime(s):  600.079389
+Gap(%):      85.664690
+numCon:      12321
+numVar:      12020
+Nodes:       8685
+Cuts added:  0
+Energy:      39944.000000 / 39944.000000
+----------------------------------------
+  ASSIGNMENT DETAIL
+----------------------------------------
+Machine 0  (cost_rate=1.000000):
+  pos=1  job=58  p=20.000000
+  pos=2  job=65  p=21.000000
+  pos=3  job=66  p=22.000000
+  pos=4  job=84  p=28.000000
+  pos=5  job=94  p=30.000000
+  pos=6  job=97  p=32.000000
+  pos=7  job=102  p=34.000000
+  pos=8  job=114  p=39.000000
+  pos=9  job=119  p=40.000000
+  pos=10  job=120  p=40.000000
+  pos=11  job=131  p=42.000000
+  pos=12  job=137  p=43.000000
+  pos=13  job=141  p=45.000000
+  pos=14  job=142  p=45.000000
+  pos=15  job=150  p=47.000000
+  pos=16  job=156  p=49.000000
+  pos=17  job=157  p=49.000000
+  pos=18  job=159  p=49.000000
+  pos=19  job=160  p=49.000000
+  pos=20  job=168  p=51.000000
+  pos=21  job=178  p=55.000000
+  pos=22  job=179  p=57.000000
+  pos=23  job=182  p=58.000000
+  pos=24  job=183  p=59.000000
+  pos=25  job=186  p=59.000000
+  pos=26  job=199  p=67.000000
+  pos=27  job=201  p=67.000000
+  pos=28  job=202  p=68.000000
+  pos=29  job=206  p=70.000000
+  pos=30  job=208  p=70.000000
+  pos=31  job=211  p=71.000000
+  pos=32  job=213  p=71.000000
+  pos=33  job=218  p=73.000000
+  pos=34  job=231  p=75.000000
+  pos=35  job=244  p=80.000000
+  pos=36  job=252  p=83.000000
+  pos=37  job=255  p=83.000000
+  pos=38  job=265  p=87.000000
+  pos=39  job=271  p=89.000000
+  pos=40  job=282  p=94.000000
+  >> load=2211.000000  energy=2211.000000  theta~=54287.000000
+Machine 1  (cost_rate=1.000000):
+  pos=1  job=12  p=4.000000
+  pos=2  job=38  p=13.000000
+  pos=3  job=41  p=16.000000
+  pos=4  job=50  p=18.000000
+  pos=5  job=68  p=22.000000
+  pos=6  job=72  p=23.000000
+  pos=7  job=74  p=23.000000
+  pos=8  job=133  p=42.000000
+  pos=9  job=135  p=43.000000
+  pos=10  job=139  p=45.000000
+  pos=11  job=154  p=48.000000
+  pos=12  job=177  p=54.000000
+  pos=13  job=225  p=74.000000
+  pos=14  job=243  p=79.000000
+  pos=15  job=258  p=85.000000
+  pos=16  job=273  p=91.000000
+  >> load=680.000000  energy=680.000000  theta~=7707.000000
+Machine 2  (cost_rate=2.000000):
+  pos=1  job=0  p=1.000000
+  pos=2  job=5  p=1.000000
+  pos=3  job=7  p=2.000000
+  pos=4  job=25  p=8.000000
+  pos=5  job=35  p=12.000000
+  pos=6  job=70  p=23.000000
+  pos=7  job=109  p=37.000000
+  pos=8  job=124  p=41.000000
+  pos=9  job=146  p=46.000000
+  pos=10  job=172  p=53.000000
+  pos=11  job=176  p=54.000000
+  pos=12  job=180  p=58.000000
+  pos=13  job=233  p=75.000000
+  pos=14  job=260  p=85.000000
+  pos=15  job=267  p=87.000000
+  >> load=583.000000  energy=1166.000000  theta~=6530.000000
+Machine 3  (cost_rate=2.000000):
+  pos=1  job=45  p=16.000000
+  pos=2  job=56  p=19.000000
+  pos=3  job=60  p=20.000000
+  pos=4  job=82  p=26.000000
+  pos=5  job=130  p=42.000000
+  pos=6  job=148  p=47.000000
+  pos=7  job=171  p=52.000000
+  pos=8  job=174  p=53.000000
+  pos=9  job=188  p=60.000000
+  pos=10  job=189  p=60.000000
+  pos=11  job=217  p=72.000000
+  pos=12  job=223  p=73.000000
+  pos=13  job=224  p=74.000000
+  pos=14  job=230  p=75.000000
+  pos=15  job=266  p=87.000000
+  pos=16  job=274  p=91.000000
+  pos=17  job=285  p=96.000000
+  pos=18  job=286  p=96.000000
+  pos=19  job=288  p=97.000000
+  >> load=1156.000000  energy=2312.000000  theta~=14282.000000
+Machine 4  (cost_rate=2.000000):
+  pos=1  job=16  p=6.000000
+  pos=2  job=27  p=9.000000
+  pos=3  job=39  p=15.000000
+  pos=4  job=48  p=17.000000
+  pos=5  job=62  p=21.000000
+  pos=6  job=63  p=21.000000
+  pos=7  job=169  p=51.000000
+  pos=8  job=195  p=64.000000
+  pos=9  job=215  p=72.000000
+  pos=10  job=226  p=74.000000
+  pos=11  job=238  p=78.000000
+  pos=12  job=242  p=79.000000
+  pos=13  job=250  p=82.000000
+  pos=14  job=278  p=92.000000
+  pos=15  job=297  p=100.000000
+  >> load=781.000000  energy=1562.000000  theta~=8285.000000
+Machine 5  (cost_rate=2.000000):
+  pos=1  job=3  p=1.000000
+  pos=2  job=4  p=1.000000
+  pos=3  job=10  p=3.000000
+  pos=4  job=64  p=21.000000
+  pos=5  job=197  p=65.000000
+  pos=6  job=205  p=69.000000
+  pos=7  job=227  p=74.000000
+  pos=8  job=248  p=81.000000
+  pos=9  job=251  p=82.000000
+  pos=10  job=256  p=84.000000
+  pos=11  job=259  p=85.000000
+  pos=12  job=261  p=86.000000
+  pos=13  job=268  p=88.000000
+  pos=14  job=275  p=91.000000
+  pos=15  job=280  p=93.000000
+  >> load=924.000000  energy=1848.000000  theta~=9359.000000
+Machine 6  (cost_rate=2.000000):
+  pos=1  job=8  p=2.000000
+  pos=2  job=13  p=4.000000
+  pos=3  job=100  p=33.000000
+  pos=4  job=101  p=33.000000
+  pos=5  job=107  p=36.000000
+  pos=6  job=113  p=38.000000
+  pos=7  job=138  p=44.000000
+  pos=8  job=145  p=46.000000
+  pos=9  job=192  p=63.000000
+  pos=10  job=200  p=67.000000
+  pos=11  job=207  p=70.000000
+  pos=12  job=214  p=72.000000
+  pos=13  job=220  p=73.000000
+  pos=14  job=222  p=73.000000
+  pos=15  job=246  p=80.000000
+  pos=16  job=254  p=83.000000
+  >> load=817.000000  energy=1634.000000  theta~=8695.000000
+Machine 7  (cost_rate=3.000000):
+  pos=1  job=18  p=6.000000
+  pos=2  job=29  p=10.000000
+  pos=3  job=37  p=13.000000
+  pos=4  job=61  p=20.000000
+  pos=5  job=75  p=25.000000
+  pos=6  job=91  p=29.000000
+  pos=7  job=96  p=32.000000
+  pos=8  job=104  p=34.000000
+  pos=9  job=121  p=40.000000
+  pos=10  job=122  p=40.000000
+  pos=11  job=125  p=41.000000
+  pos=12  job=127  p=41.000000
+  pos=13  job=158  p=49.000000
+  pos=14  job=203  p=68.000000
+  pos=15  job=232  p=75.000000
+  pos=16  job=234  p=76.000000
+  pos=17  job=284  p=95.000000
+  pos=18  job=292  p=99.000000
+  >> load=793.000000  energy=2379.000000  theta~=9970.000000
+Machine 8  (cost_rate=3.000000):
+  pos=1  job=11  p=4.000000
+  pos=2  job=31  p=11.000000
+  pos=3  job=80  p=26.000000
+  pos=4  job=88  p=29.000000
+  pos=5  job=95  p=31.000000
+  pos=6  job=136  p=43.000000
+  pos=7  job=165  p=51.000000
+  pos=8  job=166  p=51.000000
+  pos=9  job=219  p=73.000000
+  pos=10  job=240  p=78.000000
+  pos=11  job=241  p=78.000000
+  pos=12  job=287  p=97.000000
+  >> load=572.000000  energy=1716.000000  theta~=4857.000000
+Machine 9  (cost_rate=3.000000):
+  pos=1  job=20  p=7.000000
+  pos=2  job=30  p=10.000000
+  pos=3  job=32  p=11.000000
+  pos=4  job=36  p=13.000000
+  pos=5  job=71  p=23.000000
+  pos=6  job=92  p=29.000000
+  pos=7  job=98  p=32.000000
+  pos=8  job=112  p=38.000000
+  pos=9  job=143  p=45.000000
+  pos=10  job=147  p=46.000000
+  pos=11  job=175  p=53.000000
+  pos=12  job=210  p=71.000000
+  pos=13  job=245  p=80.000000
+  pos=14  job=295  p=99.000000
+  >> load=557.000000  energy=1671.000000  theta~=5655.000000
+Machine 10  (cost_rate=3.000000):
+  pos=1  job=23  p=7.000000
+  pos=2  job=28  p=9.000000
+  pos=3  job=49  p=18.000000
+  pos=4  job=51  p=18.000000
+  pos=5  job=53  p=19.000000
+  pos=6  job=57  p=20.000000
+  pos=7  job=105  p=35.000000
+  pos=8  job=116  p=39.000000
+  pos=9  job=153  p=48.000000
+  pos=10  job=173  p=53.000000
+  pos=11  job=187  p=59.000000
+  pos=12  job=229  p=75.000000
+  pos=13  job=264  p=87.000000
+  pos=14  job=270  p=89.000000
+  pos=15  job=276  p=92.000000
+  pos=16  job=291  p=99.000000
+  >> load=767.000000  energy=2301.000000  theta~=8775.000000
+Machine 11  (cost_rate=3.000000):
+  pos=1  job=33  p=11.000000
+  pos=2  job=34  p=12.000000
+  pos=3  job=42  p=16.000000
+  pos=4  job=47  p=17.000000
+  pos=5  job=52  p=18.000000
+  pos=6  job=83  p=27.000000
+  pos=7  job=86  p=28.000000
+  pos=8  job=117  p=39.000000
+  pos=9  job=129  p=41.000000
+  pos=10  job=144  p=45.000000
+  pos=11  job=163  p=51.000000
+  pos=12  job=221  p=73.000000
+  pos=13  job=249  p=82.000000
+  pos=14  job=279  p=93.000000
+  >> load=553.000000  energy=1659.000000  theta~=5535.000000
+Machine 12  (cost_rate=4.000000):
+  pos=1  job=19  p=7.000000
+  pos=2  job=55  p=19.000000
+  pos=3  job=76  p=25.000000
+  pos=4  job=78  p=25.000000
+  pos=5  job=87  p=29.000000
+  pos=6  job=111  p=37.000000
+  pos=7  job=123  p=40.000000
+  pos=8  job=126  p=41.000000
+  pos=9  job=140  p=45.000000
+  pos=10  job=155  p=48.000000
+  pos=11  job=164  p=51.000000
+  pos=12  job=269  p=89.000000
+  pos=13  job=293  p=99.000000
+  >> load=555.000000  energy=2220.000000  theta~=4996.000000
+Machine 13  (cost_rate=4.000000):
+  pos=1  job=24  p=8.000000
+  pos=2  job=44  p=16.000000
+  pos=3  job=46  p=17.000000
+  pos=4  job=67  p=22.000000
+  pos=5  job=81  p=26.000000
+  pos=6  job=128  p=41.000000
+  pos=7  job=209  p=70.000000
+  pos=8  job=263  p=87.000000
+  pos=9  job=290  p=98.000000
+  pos=10  job=299  p=100.000000
+  >> load=485.000000  energy=1940.000000  theta~=3623.000000
+Machine 14  (cost_rate=4.000000):
+  pos=1  job=1  p=1.000000
+  pos=2  job=40  p=15.000000
+  pos=3  job=43  p=16.000000
+  pos=4  job=59  p=20.000000
+  pos=5  job=103  p=34.000000
+  pos=6  job=184  p=59.000000
+  pos=7  job=193  p=63.000000
+  pos=8  job=196  p=65.000000
+  pos=9  job=198  p=66.000000
+  pos=10  job=237  p=78.000000
+  pos=11  job=289  p=98.000000
+  pos=12  job=294  p=99.000000
+  >> load=614.000000  energy=2456.000000  theta~=5284.000000
+Machine 15  (cost_rate=4.000000):
+  pos=1  job=6  p=2.000000
+  pos=2  job=21  p=7.000000
+  pos=3  job=69  p=22.000000
+  pos=4  job=77  p=25.000000
+  pos=5  job=106  p=36.000000
+  pos=6  job=115  p=39.000000
+  pos=7  job=149  p=47.000000
+  pos=8  job=152  p=48.000000
+  pos=9  job=185  p=59.000000
+  pos=10  job=194  p=64.000000
+  pos=11  job=247  p=81.000000
+  >> load=430.000000  energy=1720.000000  theta~=3371.000000
+Machine 16  (cost_rate=4.000000):
+  pos=1  job=9  p=3.000000
+  pos=2  job=22  p=7.000000
+  pos=3  job=73  p=23.000000
+  pos=4  job=79  p=26.000000
+  pos=5  job=90  p=29.000000
+  pos=6  job=118  p=40.000000
+  pos=7  job=132  p=42.000000
+  pos=8  job=162  p=49.000000
+  pos=9  job=167  p=51.000000
+  pos=10  job=190  p=61.000000
+  pos=11  job=216  p=72.000000
+  pos=12  job=228  p=75.000000
+  pos=13  job=236  p=77.000000
+  pos=14  job=262  p=86.000000
+  >> load=641.000000  energy=2564.000000  theta~=6227.000000
+Machine 17  (cost_rate=5.000000):
+  pos=1  job=2  p=1.000000
+  pos=2  job=54  p=19.000000
+  pos=3  job=93  p=30.000000
+  pos=4  job=108  p=37.000000
+  pos=5  job=181  p=58.000000
+  pos=6  job=204  p=68.000000
+  pos=7  job=272  p=90.000000
+  pos=8  job=277  p=92.000000
+  pos=9  job=298  p=100.000000
+  >> load=495.000000  energy=2475.000000  theta~=3241.000000
+Machine 18  (cost_rate=5.000000):
+  pos=1  job=15  p=5.000000
+  pos=2  job=17  p=6.000000
+  pos=3  job=26  p=9.000000
+  pos=4  job=85  p=28.000000
+  pos=5  job=89  p=29.000000
+  pos=6  job=99  p=33.000000
+  pos=7  job=134  p=43.000000
+  pos=8  job=239  p=78.000000
+  pos=9  job=253  p=83.000000
+  pos=10  job=281  p=94.000000
+  pos=11  job=296  p=99.000000
+  >> load=507.000000  energy=2535.000000  theta~=4200.000000
+Machine 19  (cost_rate=5.000000):
+  pos=1  job=14  p=5.000000
+  pos=2  job=110  p=37.000000
+  pos=3  job=151  p=48.000000
+  pos=4  job=161  p=49.000000
+  pos=5  job=170  p=52.000000
+  pos=6  job=191  p=62.000000
+  pos=7  job=212  p=71.000000
+  pos=8  job=235  p=76.000000
+  pos=9  job=257  p=84.000000
+  pos=10  job=283  p=95.000000
+  >> load=579.000000  energy=2895.000000  theta~=3862.000000
+========================================

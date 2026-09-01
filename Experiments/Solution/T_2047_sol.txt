@@ -1,0 +1,616 @@
+========================================
+  SOLUTION REPORT
+========================================
+Status:      FEASIBLE (TIME LIMIT)
+Objective:   906707.000000
+Runtime(s):  600.864717
+Gap(%):      99.995588
+numCon:      50551
+numVar:      50050
+Nodes:       460
+Cuts added:  0
+Energy:      5273.000000 / 7240.000000
+----------------------------------------
+  ASSIGNMENT DETAIL
+----------------------------------------
+Machine 0  (cost_rate=1.000000):
+  pos=1  job=0  p=1.000000
+  pos=2  job=1  p=1.000000
+  pos=3  job=2  p=1.000000
+  pos=4  job=3  p=1.000000
+  pos=5  job=4  p=1.000000
+  pos=6  job=5  p=1.000000
+  pos=7  job=6  p=1.000000
+  pos=8  job=7  p=1.000000
+  pos=9  job=8  p=1.000000
+  pos=10  job=9  p=1.000000
+  pos=11  job=10  p=1.000000
+  pos=12  job=11  p=1.000000
+  pos=13  job=12  p=1.000000
+  pos=14  job=13  p=1.000000
+  pos=15  job=14  p=1.000000
+  pos=16  job=15  p=1.000000
+  pos=17  job=16  p=1.000000
+  pos=18  job=17  p=1.000000
+  pos=19  job=18  p=1.000000
+  pos=20  job=19  p=1.000000
+  pos=21  job=20  p=1.000000
+  pos=22  job=21  p=1.000000
+  pos=23  job=22  p=1.000000
+  pos=24  job=23  p=2.000000
+  pos=25  job=24  p=2.000000
+  pos=26  job=25  p=2.000000
+  pos=27  job=26  p=2.000000
+  pos=28  job=27  p=2.000000
+  pos=29  job=28  p=2.000000
+  pos=30  job=29  p=2.000000
+  pos=31  job=30  p=2.000000
+  pos=32  job=31  p=2.000000
+  pos=33  job=32  p=2.000000
+  pos=34  job=33  p=2.000000
+  pos=35  job=34  p=2.000000
+  pos=36  job=35  p=2.000000
+  pos=37  job=36  p=2.000000
+  pos=38  job=37  p=2.000000
+  pos=39  job=38  p=2.000000
+  pos=40  job=39  p=2.000000
+  pos=41  job=40  p=2.000000
+  pos=42  job=41  p=2.000000
+  pos=43  job=42  p=2.000000
+  pos=44  job=43  p=2.000000
+  pos=45  job=44  p=2.000000
+  pos=46  job=45  p=2.000000
+  pos=47  job=46  p=2.000000
+  pos=48  job=47  p=2.000000
+  pos=49  job=48  p=2.000000
+  pos=50  job=49  p=2.000000
+  pos=51  job=50  p=2.000000
+  pos=52  job=51  p=2.000000
+  pos=53  job=52  p=2.000000
+  pos=54  job=53  p=2.000000
+  pos=55  job=54  p=2.000000
+  pos=56  job=55  p=2.000000
+  pos=57  job=56  p=3.000000
+  pos=58  job=57  p=3.000000
+  pos=59  job=58  p=3.000000
+  pos=60  job=59  p=3.000000
+  pos=61  job=60  p=3.000000
+  pos=62  job=61  p=3.000000
+  pos=63  job=62  p=3.000000
+  pos=64  job=63  p=3.000000
+  pos=65  job=64  p=3.000000
+  pos=66  job=65  p=3.000000
+  pos=67  job=66  p=4.000000
+  pos=68  job=67  p=4.000000
+  pos=69  job=68  p=4.000000
+  pos=70  job=69  p=4.000000
+  pos=71  job=70  p=4.000000
+  pos=72  job=71  p=4.000000
+  pos=73  job=72  p=4.000000
+  pos=74  job=73  p=4.000000
+  pos=75  job=74  p=4.000000
+  pos=76  job=75  p=4.000000
+  pos=77  job=76  p=4.000000
+  pos=78  job=77  p=4.000000
+  pos=79  job=78  p=4.000000
+  pos=80  job=79  p=4.000000
+  pos=81  job=80  p=4.000000
+  pos=82  job=81  p=4.000000
+  pos=83  job=82  p=4.000000
+  pos=84  job=83  p=4.000000
+  pos=85  job=84  p=4.000000
+  pos=86  job=85  p=4.000000
+  pos=87  job=86  p=4.000000
+  pos=88  job=87  p=4.000000
+  pos=89  job=88  p=4.000000
+  pos=90  job=89  p=4.000000
+  pos=91  job=90  p=4.000000
+  pos=92  job=91  p=4.000000
+  pos=93  job=92  p=4.000000
+  pos=94  job=93  p=5.000000
+  pos=95  job=94  p=5.000000
+  pos=96  job=95  p=5.000000
+  pos=97  job=96  p=5.000000
+  pos=98  job=97  p=5.000000
+  pos=99  job=98  p=5.000000
+  pos=100  job=99  p=5.000000
+  pos=101  job=100  p=5.000000
+  pos=102  job=101  p=5.000000
+  pos=103  job=102  p=5.000000
+  pos=104  job=103  p=5.000000
+  pos=105  job=104  p=5.000000
+  pos=106  job=105  p=5.000000
+  pos=107  job=106  p=5.000000
+  pos=108  job=107  p=5.000000
+  pos=109  job=108  p=5.000000
+  pos=110  job=109  p=5.000000
+  pos=111  job=110  p=5.000000
+  pos=112  job=111  p=5.000000
+  pos=113  job=112  p=5.000000
+  pos=114  job=113  p=5.000000
+  pos=115  job=114  p=5.000000
+  pos=116  job=115  p=5.000000
+  pos=117  job=116  p=5.000000
+  pos=118  job=117  p=5.000000
+  pos=119  job=118  p=5.000000
+  pos=120  job=119  p=5.000000
+  pos=121  job=120  p=6.000000
+  pos=122  job=121  p=6.000000
+  pos=123  job=122  p=6.000000
+  pos=124  job=123  p=6.000000
+  pos=125  job=124  p=6.000000
+  pos=126  job=125  p=6.000000
+  pos=127  job=126  p=6.000000
+  pos=128  job=127  p=6.000000
+  pos=129  job=128  p=6.000000
+  pos=130  job=129  p=6.000000
+  pos=131  job=130  p=6.000000
+  pos=132  job=131  p=6.000000
+  pos=133  job=132  p=6.000000
+  pos=134  job=133  p=6.000000
+  pos=135  job=134  p=6.000000
+  pos=136  job=135  p=6.000000
+  pos=137  job=136  p=6.000000
+  pos=138  job=137  p=6.000000
+  pos=139  job=138  p=6.000000
+  pos=140  job=139  p=6.000000
+  pos=141  job=140  p=6.000000
+  pos=142  job=141  p=6.000000
+  pos=143  job=142  p=6.000000
+  pos=144  job=143  p=6.000000
+  pos=145  job=144  p=6.000000
+  pos=146  job=145  p=6.000000
+  pos=147  job=146  p=6.000000
+  pos=148  job=147  p=6.000000
+  pos=149  job=148  p=7.000000
+  pos=150  job=149  p=7.000000
+  pos=151  job=150  p=7.000000
+  pos=152  job=151  p=7.000000
+  pos=153  job=152  p=7.000000
+  pos=154  job=153  p=7.000000
+  pos=155  job=154  p=7.000000
+  pos=156  job=155  p=7.000000
+  pos=157  job=156  p=7.000000
+  pos=158  job=157  p=7.000000
+  pos=159  job=158  p=7.000000
+  pos=160  job=159  p=7.000000
+  pos=161  job=160  p=7.000000
+  pos=162  job=161  p=7.000000
+  pos=163  job=162  p=7.000000
+  pos=164  job=163  p=7.000000
+  pos=165  job=164  p=7.000000
+  pos=166  job=165  p=7.000000
+  pos=167  job=166  p=8.000000
+  pos=168  job=167  p=8.000000
+  pos=169  job=168  p=8.000000
+  pos=170  job=169  p=8.000000
+  pos=171  job=170  p=8.000000
+  pos=172  job=171  p=8.000000
+  pos=173  job=172  p=8.000000
+  pos=174  job=173  p=8.000000
+  pos=175  job=174  p=8.000000
+  pos=176  job=175  p=8.000000
+  pos=177  job=176  p=8.000000
+  pos=178  job=177  p=8.000000
+  pos=179  job=178  p=8.000000
+  pos=180  job=179  p=8.000000
+  pos=181  job=180  p=8.000000
+  pos=182  job=181  p=8.000000
+  pos=183  job=182  p=8.000000
+  pos=184  job=183  p=8.000000
+  pos=185  job=184  p=8.000000
+  pos=186  job=185  p=8.000000
+  pos=187  job=186  p=8.000000
+  pos=188  job=187  p=8.000000
+  pos=189  job=188  p=8.000000
+  pos=190  job=189  p=8.000000
+  pos=191  job=190  p=8.000000
+  pos=192  job=191  p=8.000000
+  pos=193  job=192  p=8.000000
+  pos=194  job=193  p=8.000000
+  pos=195  job=194  p=9.000000
+  pos=196  job=195  p=9.000000
+  pos=197  job=196  p=9.000000
+  pos=198  job=197  p=9.000000
+  pos=199  job=198  p=9.000000
+  pos=200  job=199  p=9.000000
+  pos=201  job=200  p=9.000000
+  pos=202  job=201  p=9.000000
+  pos=203  job=202  p=9.000000
+  pos=204  job=203  p=9.000000
+  pos=205  job=204  p=9.000000
+  pos=206  job=205  p=9.000000
+  pos=207  job=206  p=9.000000
+  pos=208  job=207  p=9.000000
+  pos=209  job=208  p=9.000000
+  pos=210  job=209  p=9.000000
+  pos=211  job=210  p=9.000000
+  pos=212  job=211  p=9.000000
+  pos=213  job=212  p=9.000000
+  pos=214  job=213  p=9.000000
+  pos=215  job=214  p=9.000000
+  pos=216  job=215  p=9.000000
+  pos=217  job=216  p=9.000000
+  pos=218  job=217  p=9.000000
+  pos=219  job=218  p=9.000000
+  pos=220  job=219  p=10.000000
+  pos=221  job=220  p=10.000000
+  pos=222  job=221  p=10.000000
+  pos=223  job=222  p=10.000000
+  pos=224  job=223  p=10.000000
+  pos=225  job=224  p=10.000000
+  pos=226  job=225  p=10.000000
+  pos=227  job=226  p=10.000000
+  pos=228  job=227  p=10.000000
+  pos=229  job=228  p=10.000000
+  pos=230  job=229  p=10.000000
+  pos=231  job=230  p=10.000000
+  pos=232  job=231  p=10.000000
+  pos=233  job=232  p=10.000000
+  pos=234  job=233  p=10.000000
+  pos=235  job=234  p=10.000000
+  pos=236  job=235  p=10.000000
+  pos=237  job=236  p=10.000000
+  pos=238  job=237  p=10.000000
+  pos=239  job=238  p=10.000000
+  pos=240  job=239  p=10.000000
+  pos=241  job=240  p=10.000000
+  pos=242  job=241  p=10.000000
+  pos=243  job=242  p=10.000000
+  pos=244  job=243  p=10.000000
+  pos=245  job=244  p=10.000000
+  pos=246  job=245  p=10.000000
+  pos=247  job=246  p=10.000000
+  pos=248  job=247  p=10.000000
+  pos=249  job=248  p=11.000000
+  pos=250  job=249  p=11.000000
+  pos=251  job=250  p=11.000000
+  pos=252  job=251  p=11.000000
+  pos=253  job=252  p=11.000000
+  pos=254  job=253  p=11.000000
+  pos=255  job=254  p=11.000000
+  pos=256  job=255  p=11.000000
+  pos=257  job=256  p=11.000000
+  pos=258  job=257  p=11.000000
+  pos=259  job=258  p=11.000000
+  pos=260  job=259  p=11.000000
+  pos=261  job=260  p=11.000000
+  pos=262  job=261  p=11.000000
+  pos=263  job=262  p=11.000000
+  pos=264  job=263  p=11.000000
+  pos=265  job=264  p=11.000000
+  pos=266  job=265  p=11.000000
+  pos=267  job=266  p=11.000000
+  pos=268  job=267  p=11.000000
+  pos=269  job=268  p=11.000000
+  pos=270  job=269  p=11.000000
+  pos=271  job=270  p=11.000000
+  pos=272  job=271  p=11.000000
+  pos=273  job=272  p=11.000000
+  pos=274  job=273  p=11.000000
+  pos=275  job=274  p=11.000000
+  pos=276  job=275  p=11.000000
+  pos=277  job=276  p=11.000000
+  pos=278  job=277  p=12.000000
+  pos=279  job=278  p=12.000000
+  pos=280  job=279  p=12.000000
+  pos=281  job=280  p=12.000000
+  pos=282  job=281  p=12.000000
+  pos=283  job=282  p=12.000000
+  pos=284  job=283  p=12.000000
+  pos=285  job=284  p=12.000000
+  pos=286  job=285  p=12.000000
+  pos=287  job=286  p=12.000000
+  pos=288  job=287  p=12.000000
+  pos=289  job=288  p=12.000000
+  pos=290  job=289  p=12.000000
+  pos=291  job=290  p=12.000000
+  pos=292  job=291  p=12.000000
+  pos=293  job=292  p=12.000000
+  pos=294  job=293  p=12.000000
+  pos=295  job=294  p=12.000000
+  pos=296  job=295  p=12.000000
+  pos=297  job=296  p=12.000000
+  pos=298  job=297  p=12.000000
+  pos=299  job=298  p=12.000000
+  pos=300  job=299  p=12.000000
+  pos=301  job=300  p=12.000000
+  pos=302  job=301  p=12.000000
+  pos=303  job=302  p=12.000000
+  pos=304  job=303  p=13.000000
+  pos=305  job=304  p=13.000000
+  pos=306  job=305  p=13.000000
+  pos=307  job=306  p=13.000000
+  pos=308  job=307  p=13.000000
+  pos=309  job=308  p=13.000000
+  pos=310  job=309  p=13.000000
+  pos=311  job=310  p=13.000000
+  pos=312  job=311  p=13.000000
+  pos=313  job=312  p=13.000000
+  pos=314  job=313  p=13.000000
+  pos=315  job=314  p=13.000000
+  pos=316  job=315  p=13.000000
+  pos=317  job=316  p=13.000000
+  pos=318  job=317  p=13.000000
+  pos=319  job=318  p=13.000000
+  pos=320  job=319  p=13.000000
+  pos=321  job=320  p=13.000000
+  pos=322  job=321  p=13.000000
+  pos=323  job=322  p=13.000000
+  pos=324  job=323  p=13.000000
+  pos=325  job=324  p=14.000000
+  pos=326  job=325  p=14.000000
+  pos=327  job=326  p=14.000000
+  pos=328  job=327  p=14.000000
+  pos=329  job=328  p=14.000000
+  pos=330  job=329  p=14.000000
+  pos=331  job=330  p=14.000000
+  pos=332  job=331  p=14.000000
+  pos=333  job=332  p=14.000000
+  pos=334  job=333  p=14.000000
+  pos=335  job=334  p=14.000000
+  pos=336  job=335  p=14.000000
+  pos=337  job=336  p=14.000000
+  pos=338  job=337  p=14.000000
+  pos=339  job=338  p=14.000000
+  pos=340  job=339  p=14.000000
+  pos=341  job=340  p=14.000000
+  pos=342  job=341  p=14.000000
+  pos=343  job=342  p=14.000000
+  pos=344  job=343  p=14.000000
+  pos=345  job=344  p=14.000000
+  pos=346  job=345  p=14.000000
+  pos=347  job=346  p=15.000000
+  pos=348  job=347  p=15.000000
+  pos=349  job=348  p=15.000000
+  pos=350  job=349  p=15.000000
+  pos=351  job=350  p=15.000000
+  pos=352  job=351  p=15.000000
+  pos=353  job=352  p=15.000000
+  pos=354  job=353  p=15.000000
+  pos=355  job=354  p=15.000000
+  pos=356  job=355  p=15.000000
+  pos=357  job=356  p=15.000000
+  pos=358  job=357  p=15.000000
+  pos=359  job=358  p=15.000000
+  pos=360  job=359  p=15.000000
+  pos=361  job=360  p=15.000000
+  pos=362  job=361  p=15.000000
+  pos=363  job=362  p=15.000000
+  pos=364  job=363  p=15.000000
+  pos=365  job=364  p=15.000000
+  pos=366  job=365  p=15.000000
+  pos=367  job=366  p=15.000000
+  pos=368  job=367  p=15.000000
+  pos=369  job=368  p=15.000000
+  pos=370  job=369  p=15.000000
+  pos=371  job=370  p=15.000000
+  pos=372  job=371  p=15.000000
+  pos=373  job=372  p=15.000000
+  pos=374  job=373  p=15.000000
+  pos=375  job=374  p=15.000000
+  pos=376  job=375  p=15.000000
+  pos=377  job=376  p=15.000000
+  pos=378  job=377  p=15.000000
+  pos=379  job=378  p=15.000000
+  pos=380  job=379  p=15.000000
+  pos=381  job=380  p=15.000000
+  pos=382  job=381  p=15.000000
+  pos=383  job=382  p=15.000000
+  pos=384  job=383  p=15.000000
+  pos=385  job=384  p=16.000000
+  pos=386  job=385  p=16.000000
+  pos=387  job=386  p=16.000000
+  pos=388  job=387  p=16.000000
+  pos=389  job=388  p=16.000000
+  pos=390  job=389  p=16.000000
+  pos=391  job=390  p=16.000000
+  pos=392  job=391  p=16.000000
+  pos=393  job=392  p=16.000000
+  pos=394  job=393  p=16.000000
+  pos=395  job=394  p=16.000000
+  pos=396  job=395  p=16.000000
+  pos=397  job=396  p=16.000000
+  pos=398  job=397  p=16.000000
+  pos=399  job=398  p=16.000000
+  pos=400  job=399  p=16.000000
+  pos=401  job=400  p=16.000000
+  pos=402  job=401  p=16.000000
+  pos=403  job=402  p=16.000000
+  pos=404  job=403  p=17.000000
+  pos=405  job=404  p=17.000000
+  pos=406  job=405  p=17.000000
+  pos=407  job=406  p=17.000000
+  pos=408  job=407  p=17.000000
+  pos=409  job=408  p=17.000000
+  pos=410  job=409  p=17.000000
+  pos=411  job=410  p=17.000000
+  pos=412  job=411  p=17.000000
+  pos=413  job=412  p=17.000000
+  pos=414  job=413  p=17.000000
+  pos=415  job=414  p=17.000000
+  pos=416  job=415  p=17.000000
+  pos=417  job=416  p=17.000000
+  pos=418  job=417  p=17.000000
+  pos=419  job=418  p=17.000000
+  pos=420  job=419  p=17.000000
+  pos=421  job=420  p=17.000000
+  pos=422  job=421  p=17.000000
+  pos=423  job=422  p=17.000000
+  pos=424  job=423  p=17.000000
+  pos=425  job=424  p=17.000000
+  pos=426  job=425  p=17.000000
+  pos=427  job=426  p=17.000000
+  pos=428  job=427  p=17.000000
+  pos=429  job=428  p=17.000000
+  pos=430  job=429  p=18.000000
+  pos=431  job=430  p=18.000000
+  pos=432  job=431  p=18.000000
+  pos=433  job=432  p=18.000000
+  pos=434  job=433  p=18.000000
+  pos=435  job=434  p=18.000000
+  pos=436  job=435  p=18.000000
+  pos=437  job=436  p=18.000000
+  pos=438  job=437  p=18.000000
+  pos=439  job=438  p=18.000000
+  pos=440  job=439  p=18.000000
+  pos=441  job=440  p=18.000000
+  pos=442  job=441  p=18.000000
+  pos=443  job=442  p=18.000000
+  pos=444  job=443  p=18.000000
+  pos=445  job=444  p=18.000000
+  pos=446  job=445  p=18.000000
+  pos=447  job=446  p=18.000000
+  pos=448  job=447  p=18.000000
+  pos=449  job=448  p=18.000000
+  pos=450  job=449  p=18.000000
+  pos=451  job=450  p=18.000000
+  pos=452  job=451  p=18.000000
+  pos=453  job=452  p=19.000000
+  pos=454  job=453  p=19.000000
+  pos=455  job=454  p=19.000000
+  pos=456  job=455  p=19.000000
+  pos=457  job=456  p=19.000000
+  pos=458  job=457  p=19.000000
+  pos=459  job=458  p=19.000000
+  pos=460  job=459  p=19.000000
+  pos=461  job=460  p=19.000000
+  pos=462  job=461  p=19.000000
+  pos=463  job=462  p=19.000000
+  pos=464  job=463  p=19.000000
+  pos=465  job=464  p=19.000000
+  pos=466  job=465  p=19.000000
+  pos=467  job=466  p=19.000000
+  pos=468  job=467  p=19.000000
+  pos=469  job=468  p=19.000000
+  pos=470  job=469  p=19.000000
+  pos=471  job=470  p=19.000000
+  pos=472  job=471  p=19.000000
+  pos=473  job=472  p=19.000000
+  pos=474  job=473  p=19.000000
+  pos=475  job=474  p=19.000000
+  pos=476  job=475  p=19.000000
+  pos=477  job=476  p=20.000000
+  pos=478  job=477  p=20.000000
+  pos=479  job=478  p=20.000000
+  pos=480  job=479  p=20.000000
+  pos=481  job=480  p=20.000000
+  pos=482  job=481  p=20.000000
+  pos=483  job=482  p=20.000000
+  pos=484  job=483  p=20.000000
+  pos=485  job=484  p=20.000000
+  pos=486  job=485  p=20.000000
+  pos=487  job=486  p=20.000000
+  pos=488  job=487  p=20.000000
+  pos=489  job=488  p=20.000000
+  pos=490  job=489  p=20.000000
+  pos=491  job=490  p=20.000000
+  pos=492  job=491  p=20.000000
+  pos=493  job=492  p=20.000000
+  pos=494  job=493  p=20.000000
+  pos=495  job=494  p=20.000000
+  pos=496  job=495  p=20.000000
+  pos=497  job=496  p=20.000000
+  pos=498  job=497  p=20.000000
+  pos=499  job=498  p=20.000000
+  >> load=5253.000000  energy=5253.000000  theta~=1719813.000000
+Machine 1  (cost_rate=1.000000):
+  (no jobs)
+Machine 2  (cost_rate=1.000000):
+  (no jobs)
+Machine 3  (cost_rate=1.000000):
+  (no jobs)
+Machine 4  (cost_rate=1.000000):
+  (no jobs)
+Machine 5  (cost_rate=1.000000):
+  (no jobs)
+Machine 6  (cost_rate=1.000000):
+  (no jobs)
+Machine 7  (cost_rate=1.000000):
+  (no jobs)
+Machine 8  (cost_rate=1.000000):
+  (no jobs)
+Machine 9  (cost_rate=1.000000):
+  (no jobs)
+Machine 10  (cost_rate=1.000000):
+  pos=1  job=499  p=20.000000
+  >> load=20.000000  energy=20.000000  theta~=20.000000
+Machine 11  (cost_rate=1.000000):
+  (no jobs)
+Machine 12  (cost_rate=2.000000):
+  (no jobs)
+Machine 13  (cost_rate=2.000000):
+  (no jobs)
+Machine 14  (cost_rate=2.000000):
+  (no jobs)
+Machine 15  (cost_rate=2.000000):
+  (no jobs)
+Machine 16  (cost_rate=2.000000):
+  (no jobs)
+Machine 17  (cost_rate=2.000000):
+  (no jobs)
+Machine 18  (cost_rate=2.000000):
+  (no jobs)
+Machine 19  (cost_rate=2.000000):
+  (no jobs)
+Machine 20  (cost_rate=2.000000):
+  (no jobs)
+Machine 21  (cost_rate=2.000000):
+  (no jobs)
+Machine 22  (cost_rate=3.000000):
+  (no jobs)
+Machine 23  (cost_rate=3.000000):
+  (no jobs)
+Machine 24  (cost_rate=3.000000):
+  (no jobs)
+Machine 25  (cost_rate=3.000000):
+  (no jobs)
+Machine 26  (cost_rate=3.000000):
+  (no jobs)
+Machine 27  (cost_rate=3.000000):
+  (no jobs)
+Machine 28  (cost_rate=3.000000):
+  (no jobs)
+Machine 29  (cost_rate=3.000000):
+  (no jobs)
+Machine 30  (cost_rate=3.000000):
+  (no jobs)
+Machine 31  (cost_rate=3.000000):
+  (no jobs)
+Machine 32  (cost_rate=3.000000):
+  (no jobs)
+Machine 33  (cost_rate=3.000000):
+  (no jobs)
+Machine 34  (cost_rate=3.000000):
+  (no jobs)
+Machine 35  (cost_rate=4.000000):
+  (no jobs)
+Machine 36  (cost_rate=4.000000):
+  (no jobs)
+Machine 37  (cost_rate=4.000000):
+  (no jobs)
+Machine 38  (cost_rate=4.000000):
+  (no jobs)
+Machine 39  (cost_rate=4.000000):
+  (no jobs)
+Machine 40  (cost_rate=4.000000):
+  (no jobs)
+Machine 41  (cost_rate=5.000000):
+  (no jobs)
+Machine 42  (cost_rate=5.000000):
+  (no jobs)
+Machine 43  (cost_rate=5.000000):
+  (no jobs)
+Machine 44  (cost_rate=5.000000):
+  (no jobs)
+Machine 45  (cost_rate=5.000000):
+  (no jobs)
+Machine 46  (cost_rate=5.000000):
+  (no jobs)
+Machine 47  (cost_rate=5.000000):
+  (no jobs)
+Machine 48  (cost_rate=5.000000):
+  (no jobs)
+Machine 49  (cost_rate=5.000000):
+  (no jobs)
+========================================

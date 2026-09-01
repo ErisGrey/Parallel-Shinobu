@@ -1,0 +1,56 @@
+========================================
+  SOLUTION REPORT
+========================================
+Status:      FEASIBLE (TIME LIMIT)
+Objective:   2390.000000
+Runtime(s):  600.000794
+Gap(%):      17.892642
+numCon:      431
+numVar:      410
+Nodes:       604635
+Cuts added:  0
+Energy:      1552.000000 / 1552.000000
+----------------------------------------
+  ASSIGNMENT DETAIL
+----------------------------------------
+Machine 0  (cost_rate=1.000000):
+  pos=1  job=2  p=15.000000
+  pos=2  job=5  p=25.000000
+  pos=3  job=10  p=65.000000
+  pos=4  job=13  p=72.000000
+  pos=5  job=16  p=80.000000
+  pos=6  job=18  p=86.000000
+  >> load=343.000000  energy=343.000000  theta~=1464.000000
+Machine 1  (cost_rate=1.000000):
+  pos=1  job=0  p=5.000000
+  pos=2  job=3  p=17.000000
+  pos=3  job=11  p=67.000000
+  pos=4  job=14  p=74.000000
+  pos=5  job=17  p=83.000000
+  pos=6  job=19  p=88.000000
+  >> load=334.000000  energy=334.000000  theta~=1479.000000
+Machine 2  (cost_rate=2.000000):
+  pos=1  job=1  p=10.000000
+  pos=2  job=7  p=41.000000
+  pos=3  job=12  p=71.000000
+  pos=4  job=15  p=77.000000
+  >> load=199.000000  energy=398.000000  theta~=613.000000
+Machine 3  (cost_rate=3.000000):
+  pos=1  job=4  p=22.000000
+  pos=2  job=8  p=41.000000
+  >> load=63.000000  energy=189.000000  theta~=104.000000
+Machine 4  (cost_rate=3.000000):
+  pos=1  job=6  p=31.000000
+  pos=2  job=9  p=65.000000
+  >> load=96.000000  energy=288.000000  theta~=161.000000
+Machine 5  (cost_rate=4.000000):
+  (no jobs)
+Machine 6  (cost_rate=4.000000):
+  (no jobs)
+Machine 7  (cost_rate=4.000000):
+  (no jobs)
+Machine 8  (cost_rate=5.000000):
+  (no jobs)
+Machine 9  (cost_rate=5.000000):
+  (no jobs)
+========================================

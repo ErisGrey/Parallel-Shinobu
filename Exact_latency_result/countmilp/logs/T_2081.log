@@ -1,0 +1,162 @@
+Reading instance: /home/mtthanh/code_/JobScheduling/Paper_data/Instances-and-experimental_results/_data/T_2081.txt
+Warning: Unit costs read from file are not sorted non-decreasingly. Sorting them now.
+Instance Read (Jobs: 500, Machines: 50)
+
+Creating Solver: countmilp
+Solving (Time Limit: 600s)...
+Building count MILP: 500 jobs, 50 drones, U_hat=16787...
+Version identifier: 22.1.1.0 | 2022-11-28 | 9160aff4d
+CPXPARAM_Threads                                 4
+CPXPARAM_TimeLimit                               600
+CPXPARAM_MIP_Tolerances_AbsMIPGap                0
+CPXPARAM_MIP_Tolerances_MIPGap                   0
+Found incumbent of value 880140.000000 after 0.02 sec. (52.99 ticks)
+Tried aggregator 1 time.
+MIP Presolve eliminated 150 rows and 100 columns.
+MIP Presolve modified 73850 coefficients.
+Reduced MIP has 50401 rows, 49950 columns, and 6384776 nonzeros.
+Reduced MIP has 25000 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.33 sec. (3097.40 ticks)
+Probing time = 0.04 sec. (72.02 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+Reduced MIP has 50401 rows, 49950 columns, and 6384776 nonzeros.
+Reduced MIP has 25000 binaries, 24950 generals, 0 SOSs, and 0 indicators.
+Presolve time = 1.51 sec. (3073.77 ticks)
+Probing time = 0.04 sec. (72.02 ticks)
+Clique table members: 500.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 1.51 sec. (1623.53 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       880140.0000        0.0000           100.00%
+      0     0       20.0000   998   880140.0000       20.0000      654  100.00%
+*     0+    0                       875000.0000       20.0000           100.00%
+      0     0       20.0000   998   875000.0000    Cuts: 1105     2224  100.00%
+      0     0       20.0000   998   875000.0000    Cuts: 1306     3776  100.00%
+*     0+    0                       384976.0000       20.0000            99.99%
+*     0+    0                       322463.0000       20.0000            99.99%
+*     0+    0                       273154.0000       20.0000            99.99%
+*     0+    0                       209501.0000       20.0000            99.99%
+*     0+    0                       207219.0000       20.0000            99.99%
+      0     0  -1.00000e+75     0   207219.0000       20.0000     3776   99.99%
+      0     2       20.0000   998   207219.0000       20.0000     3776   99.99%
+Elapsed time = 169.59 sec. (147130.55 ticks, tree = 0.02 MB, solutions = 7)
+      4     6      100.0000   992   207219.0000       20.0000     3838   99.99%
+      8    10      100.0000   992   207219.0000       20.0000     3858   99.99%
+     10    12      100.0000   992   207219.0000       20.0000     3863   99.99%
+     15    15      100.0000   993   207219.0000       20.0000     4077   99.99%
+     21    22       60.0000   994   207219.0000       20.0000     4474   99.99%
+     28    28       60.0000   994   207219.0000       20.0000     4712   99.99%
+     42    21       40.0000   996   207219.0000       20.0000     4963   99.99%
+     58    50      120.0000   990   207219.0000       20.0000     5393   99.99%
+     77    62       60.0000   994   207219.0000       40.0000     5428   99.98%
+    142   130       80.0000   992   207219.0000       40.0000     5596   99.98%
+Elapsed time = 180.65 sec. (150857.40 ticks, tree = 1.96 MB, solutions = 7)
+    187   181       80.0000   992   207219.0000       40.0000     6212   99.98%
+    224   199      140.0000   988   207219.0000       40.0000     6335   99.98%
+    261   241      140.0000   988   207219.0000       40.0000     6536   99.98%
+    310   287       80.0000   992   207219.0000       40.0000     6645   99.98%
+    344   320      160.0000   986   207219.0000       40.0000     6834   99.98%
+    356   337      120.0000   990   207219.0000       40.0000     6917   99.98%
+    385   361      100.0000   990   207219.0000       40.0000     7025   99.98%
+    405   390      100.0000   990   207219.0000       40.0000     7289   99.98%
+    419   404      100.0000   990   207219.0000       40.0000     7393   99.98%
+    435   420      100.0000   990   207219.0000       40.0000     7497   99.98%
+Elapsed time = 203.63 sec. (160699.23 ticks, tree = 7.63 MB, solutions = 7)
+    454   435      100.0000   990   207219.0000       40.0000     7545   99.98%
+    477   442      100.0000   990   207219.0000       40.0000     7705   99.98%
+    513   471      100.0000   990   207219.0000       40.0000     7800   99.98%
+    548   500      120.0000   988   207219.0000       40.0000     8069   99.98%
+    569   557      139.0000   986   207219.0000       40.0000     8587   99.98%
+    609   573      100.0000   990   207219.0000       40.0000     8722   99.98%
+    652   604      139.0000   986   207219.0000       40.0000     8978   99.98%
+    688   661      139.0000   986   207219.0000       40.0000     9487   99.98%
+    726   651      120.0000   988   207219.0000       40.0000     9360   99.98%
+    759   711      120.0000   988   207219.0000       40.0000     9870   99.98%
+Elapsed time = 230.43 sec. (170465.76 ticks, tree = 14.17 MB, solutions = 7)
+    774   726      120.0000   988   207219.0000       40.0000     9995   99.98%
+    799   741      120.0000   988   207219.0000       40.0000    10080   99.98%
+    827   766      120.0000   988   207219.0000       40.0000    10300   99.98%
+    848   785      200.0000   982   207219.0000       40.0000    10681   99.98%
+    886   813      120.0000   988   207219.0000       40.0000    10820   99.98%
+    929   875      200.0000   982   207219.0000       40.0000    11429   99.98%
+    983   946      120.0000   988   207219.0000       40.0000    11940   99.98%
+   1038   992      158.0000   984   207219.0000       40.0000    12325   99.98%
+   1094   990      200.0000   982   207219.0000       40.0000    12188   99.98%
+   1146  1110      120.0000   988   207219.0000       40.0000    13110   99.98%
+Elapsed time = 250.54 sec. (180258.56 ticks, tree = 23.93 MB, solutions = 7)
+   1188  1104      178.0000   982   207219.0000       40.0000    12973   99.98%
+
+Performing restart 1
+
+Repeating presolve.
+Tried aggregator 1 time.
+MIP Presolve modified 14700 coefficients.
+Reduced MIP has 50401 rows, 49950 columns, and 6384142 nonzeros.
+Reduced MIP has 25000 binaries, 24950 generals, 0 SOSs, and 0 indicators.
+Presolve time = 2.76 sec. (4757.24 ticks)
+Tried aggregator 1 time.
+Reduced MIP has 50401 rows, 49950 columns, and 6384142 nonzeros.
+Reduced MIP has 25000 binaries, 24950 generals, 0 SOSs, and 0 indicators.
+Presolve time = 2.01 sec. (3186.24 ticks)
+Represolve time = 5.23 sec. (8772.25 ticks)
+*  1205+    0                       206031.0000       40.0000            99.98%
+   1205     0       20.0000   998   206031.0000    Cuts: 1332    16631   99.98%
+   1205     0       20.0000   998   206031.0000    Cuts: 1318    18282   99.98%
+   1205     0       20.0000   998   206031.0000    Cuts: 1320    19929   99.98%
+*  1205+    0                        67889.0000       40.0000            99.94%
+*  1205+    0                        67722.0000       40.0000            99.94%
+*  1205+    0                        66792.0000       40.0000            99.94%
+*  1205+    0                        66266.0000       40.0000            99.94%
+*  1205+    0                        66256.0000       40.0000            99.94%
+*  1205+    0                        66090.0000       40.0000            99.94%
+*  1205+    0                        66088.0000       40.0000            99.94%
+*  1205+    0                        39023.0000       40.0000            99.90%
+*  1205+    0                        38945.0000       40.0000            99.90%
+*  1205+    0                        38859.0000       40.0000            99.90%
+   1205     0  -1.00000e+75     0    38859.0000       40.0000    19929   99.90%
+   1205     0       20.0000   998    38859.0000    Cuts: 1301    21551   99.90%
+*  1205+    0                        38283.0000       40.0000            99.90%
+   1205     2       20.0000   998    38283.0000       40.0000    21551   99.90%
+   1206     3       20.0000   998    38283.0000       40.0000    21555   99.90%
+   1207     3       40.0000   996    38283.0000       40.0000    21554   99.90%
+Starting limited solution polishing.
+   1208     4       20.0000   998    38283.0000       40.0000    21621   99.90%
+   1210     6       20.0000   998    38283.0000       40.0000    21628   99.90%
+*  1212+    3                        38208.0000       40.0000            99.90%
+   1212     5       80.0000   994    38208.0000       40.0000    21561   99.90%
+   1214     9       40.0000   996    38208.0000       40.0000    21705   99.90%
+   1215     8       20.0000   998    38208.0000       40.0000    21643   99.90%
+   1218    10       40.0000   996    38208.0000       40.0000    21707   99.90%
+Elapsed time = 600.09 sec. (470555.94 ticks, tree = 0.09 MB, solutions = 21)
+
+Implied bound cuts applied:  265
+Flow cuts applied:  2316
+Mixed integer rounding cuts applied:  1949
+Zero-half cuts applied:  64
+
+Root node processing (before b&c):
+  Real time             =  169.25 sec. (146814.33 ticks)
+Parallel b&c, 4 threads:
+  Real time             =  430.90 sec. (332498.87 ticks)
+  Sync time (average)   =   46.63 sec.
+  Wait time (average)   =    0.04 sec.
+                          ------------
+Total (root+branch&cut) =  600.15 sec. (479313.20 ticks)
+Objective: 38208
+Lower Bound: 40
+Energy Limit (U_hat): 16787
+Saved CSV result to: /home/mtthanh/code_/JobScheduling/Exact_latency_result/countmilp/results.csv
+Writing solution details to: /home/mtthanh/code_/JobScheduling/Exact_latency_result/countmilp/countmilp/T_2081.txt
+Successfully wrote solution details.
+
+Solver Status: Feasible
+Objective Value: 38208.00
+
+Execution finished.
+/home/mtthanh/code_/JobScheduling/Exact_latency_result/countmilp/countmilp/T_2081.txt

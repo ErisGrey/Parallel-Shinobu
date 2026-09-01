@@ -1,4 +1,4 @@
-#include "../header/solution.h" 
+#include "../header/solution.h"
 #include <vector>
 #include <map>
 #include <limits>
@@ -7,6 +7,25 @@
 #include <iomanip>
 
 namespace scheduling {
+
+double Solution::getMakespanValue() const {
+    if (schedule.empty()) {
+        return std::numeric_limits<double>::quiet_NaN();
+    }
+
+    double max_cj = 0.0;
+    for (const auto& job_info : schedule) {
+        if (job_info.end_time < 0) {
+            std::cerr << "Warning: Invalid end time for job "
+                      << job_info.job_name
+                      << " (makespan calc)." << std::endl;
+            return std::numeric_limits<double>::quiet_NaN();
+        }
+        max_cj = std::max(max_cj, job_info.end_time);
+    }
+
+    return max_cj;
+}
 
 double Solution::getObjectiveValue() const {
     if (schedule.empty()) {

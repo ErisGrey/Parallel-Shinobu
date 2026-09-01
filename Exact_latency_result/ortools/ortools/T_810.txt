@@ -1,0 +1,29 @@
+
+--- Solution Summary [OR-Tools CP-SAT] ---
+Solver Status: FEASIBLE
+Runtime (s): 600.0014
+Objective (Sum Cj): 2195.00
+Calculated Energy Cost: 2668.00 (Limit: 2668)
+
+Job Schedule Details:
+  J10   (p= 12):	Start=  0.00,	End= 12.00 on M4
+  J20   (p= 25):	Start=  0.00,	End= 25.00 on M5
+  J18   (p= 28):	Start=  0.00,	End= 28.00 on M3
+  J4    (p= 33):	Start=  0.00,	End= 33.00 on M2
+  J1    (p= 36):	Start=  0.00,	End= 36.00 on M1
+  J8    (p= 39):	Start= 12.00,	End= 51.00 on M4
+  J5    (p= 28):	Start= 25.00,	End= 53.00 on M5
+  J9    (p= 36):	Start= 28.00,	End= 64.00 on M3
+  J11   (p= 56):	Start= 33.00,	End= 89.00 on M2
+  J14   (p= 64):	Start= 36.00,	End=100.00 on M1
+  J17   (p= 47):	Start= 53.00,	End=100.00 on M5
+  J15   (p= 59):	Start= 51.00,	End=110.00 on M4
+  J2    (p= 69):	Start= 64.00,	End=133.00 on M3
+  J19   (p= 58):	Start= 89.00,	End=147.00 on M2
+  J7    (p= 67):	Start=100.00,	End=167.00 on M5
+  J3    (p= 74):	Start=100.00,	End=174.00 on M1
+  J13   (p= 65):	Start=110.00,	End=175.00 on M4
+  J16   (p= 77):	Start=133.00,	End=210.00 on M3
+  J6    (p= 78):	Start=147.00,	End=225.00 on M2
+  J12   (p= 89):	Start=174.00,	End=263.00 on M1
+----------------------------------

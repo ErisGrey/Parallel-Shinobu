@@ -1,0 +1,34 @@
+========================================
+  SOLUTION REPORT
+========================================
+Status:      OPTIMAL
+Objective:   1620.000000
+Runtime(s):  0.041498
+Gap(%):      0.000000
+numCon:      88
+numVar:      75
+Nodes:       134
+Cuts added:  0
+Energy:      2103.000000 / 2103.000000
+----------------------------------------
+  ASSIGNMENT DETAIL
+----------------------------------------
+Machine 0  (cost_rate=3.000000):
+  pos=1  job=0  p=2.000000
+  pos=2  job=2  p=8.000000
+  pos=3  job=5  p=49.000000
+  pos=4  job=7  p=55.000000
+  pos=5  job=8  p=60.000000
+  pos=6  job=9  p=64.000000
+  pos=7  job=10  p=87.000000
+  pos=8  job=11  p=98.000000
+  >> load=423.000000  energy=1269.000000  theta~=2462.000000
+Machine 1  (cost_rate=6.000000):
+  pos=1  job=1  p=4.000000
+  pos=2  job=3  p=38.000000
+  pos=3  job=4  p=48.000000
+  pos=4  job=6  p=49.000000
+  >> load=139.000000  energy=834.000000  theta~=420.000000
+Machine 2  (cost_rate=10.000000):
+  (no jobs)
+========================================

@@ -5,7 +5,7 @@ IF( NOT CMAKE_BUILD_TYPE )
 ENDIF()
 
 set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} ${CMAKE_CURRENT_SOURCE_DIR}/cmake)
-set(MY_PROJECT_NAME job_schedule)
+set(MY_PROJECT_NAME job_scheduling)
 project(${MY_PROJECT_NAME})
 
 ######## Cplex Dependency
@@ -30,24 +30,23 @@ if(CPLEX_CP_FOUND)
     link_directories(${CPLEX_CP_LIBRARY})
 endif()
 
-set(CMAKE_CXX_STANDARD 17) # <-- Đảm bảo là 17 hoặc cao hơn (ví dụ: 20)
-set(CMAKE_CXX_STANDARD_REQUIRED True)
+set(CMAKE_CXX_STANDARD 17)
 
 ######## Set output directories.
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/build/bin)
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/build//bin)
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/build/bin)
 set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/build/lib)
 
 
 # Find the OR-Tools package
 # find_package(Eigen3 REQUIRED)
-set(CMAKE_PREFIX_PATH /home/orlab/backup_server_1/code_/Resupply/or_tools)
-set(ortools_DIR /home/orlab/backup_server_1/code_/Resupply/or_tools/lib/cmake/ortools)
-set(utf8_range_DIR /home/orlab/backup_server_1/code_/Resupply/or_tools/lib/cmake/utf8_range)
-set(Protobuf_DIR /home/orlab/backup_server_1/code_/Resupply/or_tools/lib/cmake/protobuf)
-set(absl_DIR /home/orlab/backup_server_1/code_/Resupply/or_tools/lib/cmake/absl)
-set(Eigen3_DIR /home/orlab/backup_server_1/code_/Resupply/or_tools/share)
-set(Clp_DIR /home/orlab/backup_server_1/code_/Resupply/or_tools/lib/cmake/Clp) 
+set(CMAKE_PREFIX_PATH /home/mtthanh/code_/mTSP-DS/or_tools)
+set(ortools_DIR /home/mtthanh/code_/mTSP-DS/or_tools/lib/cmake/ortools)
+set(utf8_range_DIR /home/mtthanh/code_/mTSP-DS/or_tools/or_tools/lib/cmake/utf8_range)
+set(Protobuf_DIR /home/mtthanh/code_/mTSP-DS/or_tools/or_tools/lib/cmake/protobuf)
+set(absl_DIR /home/mtthanh/code_/mTSP-DS/or_tools/or_tools/lib/cmake/absl)
+set(Eigen3_DIR /home/mtthanh/code_/mTSP-DS/or_tools/or_tools/share)
+set(Clp_DIR /home/mtthanh/code_/mTSP-DS/or_tools/or_tools/lib/cmake/Clp)
 
 find_package(ortools REQUIRED)
 

@@ -1,0 +1,17 @@
+
+--- Solution Summary [OR-Tools CP-SAT] ---
+Solver Status: OPTIMAL
+Runtime (s): 0.2929
+Objective (Sum Cj): 614.00
+Calculated Energy Cost: 1833.00 (Limit: 1836)
+
+Job Schedule Details:
+  J4    (p=  9):	Start=  0.00,	End=  9.00 on M1
+  J5    (p= 13):	Start=  0.00,	End= 13.00 on M3
+  J6    (p= 13):	Start=  0.00,	End= 13.00 on M2
+  J7    (p= 34):	Start=  9.00,	End= 43.00 on M1
+  J3    (p= 54):	Start= 13.00,	End= 67.00 on M2
+  J2    (p= 72):	Start= 43.00,	End=115.00 on M1
+  J1    (p= 83):	Start= 67.00,	End=150.00 on M2
+  J8    (p= 89):	Start=115.00,	End=204.00 on M1
+----------------------------------

@@ -1,0 +1,46 @@
+========================================
+  SOLUTION REPORT
+========================================
+Status:      FEASIBLE (TIME LIMIT)
+Objective:   2561.000000
+Runtime(s):  600.000788
+Gap(%):      26.300201
+numCon:      226
+numVar:      205
+Nodes:       779329
+Cuts added:  0
+Energy:      2933.000000 / 2933.000000
+----------------------------------------
+  ASSIGNMENT DETAIL
+----------------------------------------
+Machine 0  (cost_rate=1.000000):
+  pos=1  job=5  p=49.000000
+  pos=2  job=7  p=66.000000
+  pos=3  job=14  p=74.000000
+  pos=4  job=19  p=99.000000
+  >> load=288.000000  energy=288.000000  theta~=799.000000
+Machine 1  (cost_rate=1.000000):
+  pos=1  job=3  p=35.000000
+  pos=2  job=10  p=67.000000
+  pos=3  job=16  p=80.000000
+  pos=4  job=18  p=97.000000
+  >> load=279.000000  energy=279.000000  theta~=797.000000
+Machine 2  (cost_rate=3.000000):
+  pos=1  job=2  p=20.000000
+  pos=2  job=8  p=66.000000
+  pos=3  job=12  p=70.000000
+  pos=4  job=17  p=94.000000
+  >> load=250.000000  energy=750.000000  theta~=738.000000
+Machine 3  (cost_rate=4.000000):
+  pos=1  job=0  p=12.000000
+  pos=2  job=6  p=58.000000
+  pos=3  job=11  p=69.000000
+  pos=4  job=13  p=71.000000
+  >> load=210.000000  energy=840.000000  theta~=619.000000
+Machine 4  (cost_rate=4.000000):
+  pos=1  job=1  p=14.000000
+  pos=2  job=4  p=38.000000
+  pos=3  job=9  p=67.000000
+  pos=4  job=15  p=75.000000
+  >> load=194.000000  energy=776.000000  theta~=591.000000
+========================================

@@ -1,0 +1,235 @@
+\documentclass[aspectratio=169]{beamer}
+
+\usetheme{metropolis}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+
+\title{Improved Bounds for the Energy-Constrained\\Parallel Machine Scheduling Problem}
+\subtitle{Minimizing Total Completion Time under a Global Energy Budget}
+\author{Viet Nguyen Huu \and Tien Thanh Mai \and Quy Ta Dinh \and Minh Ho\`ang H\`a \and Huynh Thi Thanh Binh}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+% ------------------------------------------------------------
+\begin{frame}{Motivation}
+\begin{itemize}
+  \item Rising energy costs and environmental concerns push scheduling
+        toward \alert{green scheduling}: energy, cost, or emissions built
+        into classical models.
+  \item We study $P_m \mid U \leq \hat{U} \mid \sum z_j$: parallel machine
+        scheduling under a \alert{global energy budget}.
+  \item Introduced by Li et al. (2024): NP-hardness proof, a MILP model,
+        and an improved simulated annealing (ISA) heuristic.
+  \item Their MILP relies on many binary variables and big-$M$
+        constraints $\Rightarrow$ weak scalability, weak solver bounds.
+\end{itemize}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Problem Definition}
+\begin{itemize}
+  \item $n$ jobs, each with fixed processing time $p_j$, to be assigned to
+        $m$ parallel machines.
+  \item Machine $i$ has unit energy cost $l_i$; its energy use is
+        $l_i \times$ (completion time of its last job).
+  \item Total energy across all machines $\leq \hat{U}$.
+  \item \textbf{Objective:} minimize total completion time
+        $\sum_{j=1}^n z_j$.
+\end{itemize}
+\vspace{0.5em}
+\begin{block}{Key structural fact}
+On a fixed job set per machine, \alert{SPT order} (non-decreasing $p_j$)
+minimizes total completion time (Smith, 1956) $\Rightarrow$ every
+formulation restricts to SPT-ordered schedules. Ties are broken
+arbitrarily: swapping equal-$p_j$ jobs leaves $\sum z_j$ unchanged.
+\end{block}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Contributions}
+\begin{enumerate}
+  \item A \textbf{compact position-indexed MILP} that eliminates large
+        time-indexed big-$M$ constraints.
+  \item The \textbf{first Constraint Programming (CP)} model for this
+        problem class.
+  \item A \textbf{Column Generation (CG)} scheme — the first for this
+        problem — producing tight LP lower bounds.
+\end{enumerate}
+\vspace{1em}
+\begin{alertblock}{Headline results (2160 benchmark instances)}
+Taken together, the three methods find \textbf{30 new optimal solutions}
+and \textbf{394 new best-known solutions} relative to Li et al.'s
+published results.
+\end{alertblock}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Compact MILP Formulation}
+Jobs re-indexed so $p_1 \le p_2 \le \cdots \le p_n$; $y_{ij}$ counts jobs
+from position $j$ onward assigned to machine $i$.
+\begin{align*}
+\text{min} \quad & \sum_{i \in M} \theta_i \\
+\text{s.t.} \quad
+& \sum_{i \in M} x_{ij} = 1, && \forall j \\
+& \sum_{i,j} l_i\, p_j\, x_{ij} \le \hat{U} \\
+& y_{ij} \le (n-j+1)\,x_{ij}, && \forall i,j \\
+& y_{ij} \ge \textstyle\sum_{k=j}^{n} x_{ik} - (n-j+1)(1-x_{ij}), && \forall i,j \\
+& \theta_i \ge \textstyle\sum_j p_j\, y_{ij}, && \forall i
+\end{align*}
+\vspace{-0.3em}
+\begin{center}
+\small No time-indexed big-$M$: $y_{ij}$, $\theta_i$ replace the
+three-index $x_{ijk}$ variables of the baseline model.
+\end{center}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{CP Formulation}
+Operates directly on start/completion times; native to OR-Tools CP-SAT.
+\begin{align*}
+\text{min} \quad & \sum_{j} z_j \\
+\text{s.t.} \quad
+& \textstyle\sum_i x_{ij} = 1 \\
+& x_{ij}\!\land\! x_{ik} \Rightarrow (z_j\!\le\! s_k)\lor(z_k\!\le\! s_j) & \text{(no overlap)}\\
+& x_{ij}\!=\!1 \Rightarrow C_i \ge z_j, \quad \textstyle\sum_i C_i l_i \le \hat U & \text{(energy)}\\
+& (x_{ij_1}\!\land\! x_{ij_2}) \land (p_{j_1}\!>\!p_{j_2}) \Rightarrow z_{j_2}\!\le\! s_{j_1} & \text{(SPT)}\\
+& z_j = s_j + p_j
+\end{align*}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Column Generation: Dantzig--Wolfe}
+Each machine's schedule set $\mathcal{S}_i$ is a subproblem; master
+problem selects a convex combination of schedules per machine.
+\[
+f(S) = \sum_{r=1}^{|S|} p_{j_r}(|S|-r+1), \qquad
+L(S) = \sum_{j \in S} p_j
+\]
+\begin{align*}
+\min \quad & \sum_i \sum_{S \in \mathcal{S}_i} f(S)\,\lambda_{iS} \\
+\text{s.t.} \quad
+& \textstyle\sum_S \lambda_{iS} = 1 && (\mu_i) \\
+& \textstyle\sum_i \sum_S a_{Sj}\lambda_{iS} = 1 && (\pi_j) \\
+& \textstyle\sum_i l_i \sum_S L(S)\lambda_{iS} \le \hat U && (\sigma \ge 0)
+\end{align*}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Column Generation: Pricing}
+\begin{block}{Reduced cost}
+\[
+\bar{c}(S,i) = f(S) - \mu_i - \sum_{j \in S}\pi_j - \sigma\, l_i L(S)
+\]
+\end{block}
+\begin{itemize}
+  \item Solved by DP over cardinality $R$: $d[j][r]$ = min reduced cost
+        using first $j$ jobs, $r$ selected.
+  \item Complexity: $O(m \cdot R_{\max} \cdot n^2)$ per iteration.
+  \item \textbf{Init:} round-robin + cheapest-machine fallback + empty
+        schedule per machine — no artificial variables; RMP infeasibility
+        at start means the instance itself is infeasible under $\hat U$.
+  \item \textbf{Stop:} no column with $\bar c < -\varepsilon$
+        $\Rightarrow$ $z_{\mathrm{RMP}} = z_{\mathrm{LP}}$, a valid lower
+        bound.
+\end{itemize}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Experimental Setup}
+\begin{itemize}
+  \item \textbf{Benchmark:} 2160 instances (Li et al.), $m \in [2,50]$,
+        $n \in [8,500]$, energy tightness $\alpha \in \{0.2, 0.5, 0.8\}$.
+  \item \textbf{Hardware:} AMD Ryzen Threadripper PRO 5975WX, single
+        thread per solver.
+  \item \textbf{Solvers:} CPLEX 22.1.1 (MILP), OR-Tools CP-SAT 9.14 (CP).
+  \item \textbf{Time limits:} 600s for $\mathrm{MILP}^{\mathrm{rep}}$,
+        $\mathrm{MILP}_{\mathrm{new}}$, CP-SAT; 3600s for CG.
+  \item Compared against $\mathrm{MILP}^{\mathrm{pub}}$ (Li et al.'s
+        own reported numbers) and $\mathrm{MILP}^{\mathrm{rep}}$
+        (our re-implementation, same hardware).
+\end{itemize}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Results: Exact Methods Compared}
+\begin{table}
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+Method & \#opt & \#bks & \#imp vs.\ ISA & \#feas & \#unk \\
+\midrule
+$\mathrm{MILP}^{\mathrm{pub}}$ & 705 & 889 & 288 & 735 & 720 \\
+$\mathrm{MILP}^{\mathrm{rep}}$ & 695 & 852 & 238 & 759 & 706 \\
+$\mathrm{MILP}_{\mathrm{new}}$ & \textbf{735} & \textbf{1727} & \textbf{378} & \textbf{1425} & \textbf{0} \\
+CP & 726 & 1357 & 394 & 865 & 569 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\vspace{-0.3em}
+{\scriptsize\centering Totals over 2160 instances.\par}
+\begin{itemize}
+  \item Small scale: both proposed methods solve everything to optimality.
+  \item Medium scale: \textbf{CP} dominates (best-known share 43.2\%).
+  \item Large scale: \textbf{$\mathrm{MILP}_{\mathrm{new}}$} dominates —
+        zero unsolved instances, only method to improve ISA at this scale.
+\end{itemize}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Results: Column Generation Lower Bounds}
+\begin{itemize}
+  \item CG improves on compact-formulation lower bounds on
+        \textbf{1419 / 2160} instances ($\#\mathrm{CG}$).
+  \item Gap to best available reference value
+        $\Delta_{\mathrm{CG}} = 100 \times
+        \frac{z^*_{\mathrm{ref}} - z_{\mathrm{CG}}}{z^*_{\mathrm{ref}}}$:
+        \textbf{below 1\%} in most groups.
+  \item Worst case ($20\times500$, tightest budgets): \textbf{3.32\%}.
+  \item At large scale, compact formulations often return weak or no
+        bounds; CG remains stable and informative in every group
+        ($\#\mathrm{CG}=120/120$).
+\end{itemize}
+\begin{alertblock}{Takeaway}
+CG certifies that the best available feasible solutions (mostly from ISA)
+are near-optimal, even where exact methods cannot prove optimality.
+\end{alertblock}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}{Conclusion \& Future Work}
+\begin{itemize}
+  \item Three complementary exact/near-exact methods for
+        $P_m \mid U \leq \hat{U} \mid \sum z_j$:
+        \textbf{MILP}$_{\text{new}}$, \textbf{CP}, \textbf{CG}.
+  \item Together: more certified optima, better upper bounds, and
+        stronger lower bounds than the published baseline.
+  \item \textbf{MILP}$_{\text{new}}$ scales best on large instances;
+        \textbf{CP} is strongest at medium scale; \textbf{CG} gives
+        near-tight bounds everywhere.
+\end{itemize}
+\vspace{0.5em}
+\begin{block}{Future work}
+\begin{itemize}
+  \item Full Branch-and-Price on top of the CG scheme to close remaining
+        optimality gaps at large scale.
+  \item Hybridize exact methods with metaheuristics / matheuristics for
+        joint bound + solution improvement.
+\end{itemize}
+\end{block}
+\end{frame}
+
+% ------------------------------------------------------------
+\begin{frame}[standout]
+Thank you! Questions?
+\end{frame}
+
+\end{document}

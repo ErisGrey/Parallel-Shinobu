@@ -1,0 +1,76 @@
+========================================
+  SOLUTION REPORT
+========================================
+Status:      FEASIBLE (TIME LIMIT)
+Objective:   2580.000000
+Runtime(s):  600.000982
+Gap(%):      74.180494
+numCon:      556
+numVar:      505
+Nodes:       102932
+Cuts added:  0
+Energy:      2015.000000 / 2015.000000
+----------------------------------------
+  ASSIGNMENT DETAIL
+----------------------------------------
+Machine 0  (cost_rate=2.000000):
+  pos=1  job=1  p=1.000000
+  pos=2  job=9  p=6.000000
+  pos=3  job=12  p=7.000000
+  pos=4  job=14  p=7.000000
+  pos=5  job=22  p=10.000000
+  pos=6  job=25  p=11.000000
+  pos=7  job=30  p=12.000000
+  pos=8  job=33  p=14.000000
+  pos=9  job=37  p=16.000000
+  pos=10  job=40  p=18.000000
+  pos=11  job=44  p=19.000000
+  pos=12  job=47  p=20.000000
+  pos=13  job=49  p=20.000000
+  >> load=161.000000  energy=322.000000  theta~=1407.000000
+Machine 1  (cost_rate=3.000000):
+  pos=1  job=4  p=2.000000
+  pos=2  job=7  p=5.000000
+  pos=3  job=15  p=7.000000
+  pos=4  job=16  p=8.000000
+  pos=5  job=26  p=11.000000
+  pos=6  job=27  p=12.000000
+  pos=7  job=34  p=14.000000
+  pos=8  job=36  p=15.000000
+  pos=9  job=39  p=17.000000
+  pos=10  job=41  p=18.000000
+  pos=11  job=45  p=19.000000
+  pos=12  job=46  p=20.000000
+  >> load=148.000000  energy=444.000000  theta~=1192.000000
+Machine 2  (cost_rate=3.000000):
+  pos=1  job=0  p=1.000000
+  pos=2  job=3  p=2.000000
+  pos=3  job=6  p=4.000000
+  pos=4  job=10  p=6.000000
+  pos=5  job=18  p=8.000000
+  pos=6  job=24  p=11.000000
+  pos=7  job=28  p=12.000000
+  pos=8  job=31  p=13.000000
+  pos=9  job=35  p=15.000000
+  pos=10  job=38  p=17.000000
+  pos=11  job=42  p=19.000000
+  pos=12  job=43  p=19.000000
+  pos=13  job=48  p=20.000000
+  >> load=147.000000  energy=441.000000  theta~=1337.000000
+Machine 3  (cost_rate=8.000000):
+  pos=1  job=5  p=3.000000
+  pos=2  job=11  p=6.000000
+  pos=3  job=17  p=8.000000
+  pos=4  job=21  p=9.000000
+  pos=5  job=23  p=10.000000
+  pos=6  job=29  p=12.000000
+  pos=7  job=32  p=13.000000
+  >> load=61.000000  energy=488.000000  theta~=288.000000
+Machine 4  (cost_rate=10.000000):
+  pos=1  job=2  p=2.000000
+  pos=2  job=8  p=6.000000
+  pos=3  job=13  p=7.000000
+  pos=4  job=19  p=8.000000
+  pos=5  job=20  p=9.000000
+  >> load=32.000000  energy=320.000000  theta~=112.000000
+========================================

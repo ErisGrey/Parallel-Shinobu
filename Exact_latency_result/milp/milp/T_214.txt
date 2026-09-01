@@ -1,0 +1,19 @@
+
+--- Solution Summary [CPLEX MILP] ---
+Solver Status: Optimal
+Runtime (s): 0.0200
+Objective (Sum Cj): 2183.00
+Calculated Energy Cost: 2698.00 (Limit: 2704)
+
+Job Schedule Details:
+  J1    (p= 10):	Start=  0.00,	End= 10.00 on M1
+  J2    (p= 17):	Start= 10.00,	End= 27.00 on M1
+  J3    (p= 27):	Start= 27.00,	End= 54.00 on M1
+  J4    (p= 66):	Start= -0.00,	End= 66.00 on M2
+  J5    (p= 76):	Start= 54.00,	End=130.00 on M1
+  J6    (p= 79):	Start=130.00,	End=209.00 on M1
+  J7    (p= 81):	Start=209.00,	End=290.00 on M1
+  J8    (p= 84):	Start=290.00,	End=374.00 on M1
+  J9    (p= 90):	Start=374.00,	End=464.00 on M1
+  J10   (p= 95):	Start=464.00,	End=559.00 on M1
+----------------------------------

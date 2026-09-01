@@ -1,0 +1,888 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%DIF LATEXDIFF DIFFERENCE FILE
+%DIF DEL original.tex        Sun Jul 26 17:50:10 2026
+%DIF ADD revised_clean.tex   Sun Jul 26 17:51:28 2026
+%% Springer SVMult chapter template
+%% Converted from elsarticle format
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[graybox]{svmult}
+
+\usepackage{type1cm}
+\usepackage{makeidx}
+\usepackage{graphicx}
+\usepackage{multicol}
+\usepackage[bottom]{footmisc}
+\usepackage{newtxtext}
+\usepackage[varvw]{newtxmath}
+%\usepackage{doi}
+%% Additional packages
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage[ruled,lined,linesnumbered,commentsnumbered]{algorithm2e}
+\usepackage{array}
+%% natbib is the standard for SVMult
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{marvosym}
+\makeindex
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%DIF PREAMBLE EXTENSION ADDED BY LATEXDIFF
+%DIF UNDERLINE PREAMBLE %DIF PREAMBLE
+\RequirePackage[normalem]{ulem} %DIF PREAMBLE
+\RequirePackage{color}\definecolor{RED}{rgb}{1,0,0}\definecolor{BLUE}{rgb}{0,0,1} %DIF PREAMBLE
+\providecommand{\DIFadd}[1]{{\protect\color{blue}\uwave{#1}}} %DIF PREAMBLE
+\providecommand{\DIFdel}[1]{{\protect\color{red}\sout{#1}}}                      %DIF PREAMBLE
+%DIF SAFE PREAMBLE %DIF PREAMBLE
+\providecommand{\DIFaddbegin}{} %DIF PREAMBLE
+\providecommand{\DIFaddend}{} %DIF PREAMBLE
+\providecommand{\DIFdelbegin}{} %DIF PREAMBLE
+\providecommand{\DIFdelend}{} %DIF PREAMBLE
+\providecommand{\DIFmodbegin}{} %DIF PREAMBLE
+\providecommand{\DIFmodend}{} %DIF PREAMBLE
+%DIF FLOATSAFE PREAMBLE %DIF PREAMBLE
+\providecommand{\DIFaddFL}[1]{\DIFadd{#1}} %DIF PREAMBLE
+\providecommand{\DIFdelFL}[1]{\DIFdel{#1}} %DIF PREAMBLE
+\providecommand{\DIFaddbeginFL}{} %DIF PREAMBLE
+\providecommand{\DIFaddendFL}{} %DIF PREAMBLE
+\providecommand{\DIFdelbeginFL}{} %DIF PREAMBLE
+\providecommand{\DIFdelendFL}{} %DIF PREAMBLE
+\newcommand{\DIFscaledelfig}{0.5}
+%DIF HIGHLIGHTGRAPHICS PREAMBLE %DIF PREAMBLE
+\RequirePackage{settobox} %DIF PREAMBLE
+\RequirePackage{letltxmacro} %DIF PREAMBLE
+\newsavebox{\DIFdelgraphicsbox} %DIF PREAMBLE
+\newlength{\DIFdelgraphicswidth} %DIF PREAMBLE
+\newlength{\DIFdelgraphicsheight} %DIF PREAMBLE
+% store original definition of \includegraphics %DIF PREAMBLE
+\LetLtxMacro{\DIFOincludegraphics}{\includegraphics} %DIF PREAMBLE
+\newcommand{\DIFaddincludegraphics}[2][]{{\color{blue}\fbox{\DIFOincludegraphics[#1]{#2}}}} %DIF PREAMBLE
+\newcommand{\DIFdelincludegraphics}[2][]{% %DIF PREAMBLE
+\sbox{\DIFdelgraphicsbox}{\DIFOincludegraphics[#1]{#2}}% %DIF PREAMBLE
+\settoboxwidth{\DIFdelgraphicswidth}{\DIFdelgraphicsbox} %DIF PREAMBLE
+\settoboxtotalheight{\DIFdelgraphicsheight}{\DIFdelgraphicsbox} %DIF PREAMBLE
+\scalebox{\DIFscaledelfig}{% %DIF PREAMBLE
+\parbox[b]{\DIFdelgraphicswidth}{\usebox{\DIFdelgraphicsbox}\\[-\baselineskip] \rule{\DIFdelgraphicswidth}{0em}}\llap{\resizebox{\DIFdelgraphicswidth}{\DIFdelgraphicsheight}{% %DIF PREAMBLE
+\setlength{\unitlength}{\DIFdelgraphicswidth}% %DIF PREAMBLE
+\begin{picture}(1,1)% %DIF PREAMBLE
+\thicklines\linethickness{2pt} %DIF PREAMBLE
+{\color[rgb]{1,0,0}\put(0,0){\framebox(1,1){}}}% %DIF PREAMBLE
+{\color[rgb]{1,0,0}\put(0,0){\line( 1,1){1}}}% %DIF PREAMBLE
+{\color[rgb]{1,0,0}\put(0,1){\line(1,-1){1}}}% %DIF PREAMBLE
+\end{picture}% %DIF PREAMBLE
+}\hspace*{3pt}}} %DIF PREAMBLE
+} %DIF PREAMBLE
+\LetLtxMacro{\DIFOaddbegin}{\DIFaddbegin} %DIF PREAMBLE
+\LetLtxMacro{\DIFOaddend}{\DIFaddend} %DIF PREAMBLE
+\LetLtxMacro{\DIFOdelbegin}{\DIFdelbegin} %DIF PREAMBLE
+\LetLtxMacro{\DIFOdelend}{\DIFdelend} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFaddbegin}{\DIFOaddbegin \let\includegraphics\DIFaddincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFaddend}{\DIFOaddend \let\includegraphics\DIFOincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFdelbegin}{\DIFOdelbegin \let\includegraphics\DIFdelincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFdelend}{\DIFOaddend \let\includegraphics\DIFOincludegraphics} %DIF PREAMBLE
+\LetLtxMacro{\DIFOaddbeginFL}{\DIFaddbeginFL} %DIF PREAMBLE
+\LetLtxMacro{\DIFOaddendFL}{\DIFaddendFL} %DIF PREAMBLE
+\LetLtxMacro{\DIFOdelbeginFL}{\DIFdelbeginFL} %DIF PREAMBLE
+\LetLtxMacro{\DIFOdelendFL}{\DIFdelendFL} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFaddbeginFL}{\DIFOaddbeginFL \let\includegraphics\DIFaddincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFaddendFL}{\DIFOaddendFL \let\includegraphics\DIFOincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFdelbeginFL}{\DIFOdelbeginFL \let\includegraphics\DIFdelincludegraphics} %DIF PREAMBLE
+\DeclareRobustCommand{\DIFdelendFL}{\DIFOaddendFL \let\includegraphics\DIFOincludegraphics} %DIF PREAMBLE
+%DIF COLORLISTINGS PREAMBLE %DIF PREAMBLE
+\RequirePackage{listings} %DIF PREAMBLE
+\RequirePackage{color} %DIF PREAMBLE
+\lstdefinelanguage{DIFcode}{ %DIF PREAMBLE
+%DIF DIFCODE_UNDERLINE %DIF PREAMBLE
+  moredelim=[il][\color{red}\sout]{\%DIF\ <\ }, %DIF PREAMBLE
+  moredelim=[il][\color{blue}\uwave]{\%DIF\ >\ } %DIF PREAMBLE
+} %DIF PREAMBLE
+\lstdefinestyle{DIFverbatimstyle}{ %DIF PREAMBLE
+	language=DIFcode, %DIF PREAMBLE
+	basicstyle=\ttfamily, %DIF PREAMBLE
+	columns=fullflexible, %DIF PREAMBLE
+	keepspaces=true %DIF PREAMBLE
+} %DIF PREAMBLE
+\lstnewenvironment{DIFverbatim}{\lstset{style=DIFverbatimstyle}}{} %DIF PREAMBLE
+\lstnewenvironment{DIFverbatim*}{\lstset{style=DIFverbatimstyle,showspaces=true}}{} %DIF PREAMBLE
+%DIF END PREAMBLE EXTENSION ADDED BY LATEXDIFF
+
+\begin{document}
+
+\title*{Improved Bounds for the Energy-Constrained Parallel Machine Scheduling Problem to Minimize Total Completion Time}
+\titlerunning{Improved Bounds for Energy-Constrained Scheduling}
+
+\author{Viet Nguyen Huu \and
+        Tien Thanh Mai \and
+        Quy Ta Dinh \and
+        Minh Ho\`ang H\`a \and
+        Huynh Thi Thanh Binh}
+\authorrunning{V. Nguyen Huu et al.}
+
+\institute{
+  Viet Nguyen Huu \at{
+    School of Information and Communication Technology,
+    Hanoi University of Science and Technology, Hanoi, Vietnam
+    \and
+    Faculty of Information Technology,
+    Vietnam Maritime University, Haiphong, Vietnam} \\
+  \email{vietnh@vimaru.edu.vn}
+\and
+  Tien Thanh Mai \at{
+    SLSCM, Faculty of Data Science and Artificial Intelligence,
+    College of Technology, National Economics University, Hanoi, Vietnam
+    \and
+    School of Information and Communication Technology,
+    Hanoi University of Science and Technology, Hanoi, Vietnam} \\
+  \email{thanh.mt251176m@sis.hust.edu.vn}
+\and
+  Quy Ta Dinh \at{
+    SLSCM, Faculty of Data Science and Artificial Intelligence,
+    College of Technology, National Economics University, Hanoi, Vietnam} \\
+  \email{quydt@neu.edu.vn}
+\and
+  Minh Ho\`ang H\`a\,(\Letter) \at{
+    CADA and SLSCM, Faculty of Data Science and Artificial Intelligence,
+    College of Technology, National Economics University, Hanoi, Vietnam} \\
+  \email{hoanghm@neu.edu.vn}
+\and
+    Huynh Thi Thanh Binh \at{
+    School of Information and Communication Technology,
+    Hanoi University of Science and Technology, Hanoi, Vietnam} \\
+  \email{binhht@soict.hust.edu.vn}
+}
+\maketitle
+
+\DIFdelbegin %DIFDELCMD < \abstract{%
+%DIFDELCMD < This paper investigates a parallel machine scheduling problem aimed at
+%DIFDELCMD < minimizing total completion time subject to a global energy consumption
+%DIFDELCMD < constraint. Building upon recent work in green scheduling, we study the
+%DIFDELCMD < $P_m \mid U \leq \hat{U} \mid \sum z_j$ problem, in which machines
+%DIFDELCMD < operate at different unit energy costs reflecting their varying acquisition
+%DIFDELCMD < histories, and energy consumption is determined by each machine's total
+%DIFDELCMD < operational duration. To address the problem, we propose three approaches: a compact
+%DIFDELCMD < position-indexed Mixed-Integer Linear Programming (MILP) formulation that
+%DIFDELCMD < eliminates big-$M$ parameters, the first Constraint Programming (CP) model, and a Column Generation (CG) scheme for computing strong
+%DIFDELCMD < lower bounds. Computational experiments on benchmark instances demonstrate the efficacy of the proposed methods. Notably, our approaches successfully discover 30 new optimal solutions and 394 new best-known solutions, significantly improving upon existing state-of-the-art results.
+%DIFDELCMD < }
+%DIFDELCMD < %%%
+\DIFdelend \DIFaddbegin \abstract{%
+This paper investigates a parallel machine scheduling problem aimed at
+minimizing total completion time subject to a global energy consumption
+constraint. Building upon recent work in green scheduling, we study the
+$P_m \mid U \leq \hat{U} \mid \sum z_j$ problem, in which machines
+operate at heterogeneous unit energy costs (e.g., reflecting differences in
+age or efficiency), and energy consumption is determined by each machine's
+total operational duration. To address the problem, we propose three approaches: a compact
+position-indexed Mixed-Integer Linear Programming (MILP) formulation that
+eliminates large time-indexed big-$M$ constraints, the first Constraint Programming (CP) model, and a Column Generation (CG) scheme for computing strong
+lower bounds. Computational experiments on benchmark instances demonstrate the efficacy of the proposed methods. Notably, taken together, our three methods discover 30 new optimal solutions and 394 new best-known solutions relative to \citet{Li2024}'s published results, significantly improving upon existing state-of-the-art results.
+}
+\DIFaddend 
+
+
+\section{Introduction}
+\label{sec:intro}
+
+Parallel machine scheduling is a fundamental problem in operations research,
+with applications in manufacturing, cloud computing, logistics, and
+production planning \citep{Gao2020}. Classical studies mainly focus on
+time-based criteria such as makespan, total completion time, or tardiness.
+However, rising energy costs and increasing environmental concerns have made
+energy-aware scheduling an important research direction. In this context,
+\emph{green scheduling} incorporates energy consumption, electricity cost,
+or carbon emissions into traditional scheduling models \citep{Gao2020}.
+
+This paper studies the energy-constrained parallel machine scheduling
+problem $P_m \mid U \leq \hat{U} \mid \sum z_j$. A set of jobs must be
+assigned to parallel machines, where each machine has a unit energy cost.
+The energy consumption of a machine is proportional to its operational span,
+defined as the completion time of the last job assigned to it. The objective
+is to minimize the total completion time while satisfying a global energy
+budget.
+
+The problem was introduced by \citet{Li2024}, who proved its NP-hardness,
+proposed a MILP formulation, and developed an improved simulated annealing
+(ISA) heuristic. Although this work provides the first algorithmic baseline
+for the problem, the MILP formulation contains a large number of binary
+variables and big-$M$ constraints, which limits its scalability and weakens
+its solver bounds. As a result, exact methods remain limited in their
+ability to certify optimality, improve existing upper bounds, and provide
+strong \DIFdelbegin \DIFdel{lower-bound certificates }\DIFdelend \DIFaddbegin \DIFadd{lower bounds (i.e., valid lower bounds on the optimal objective,
+certified via the LP relaxation) }\DIFaddend for large instances.
+
+To address these limitations, we propose three algorithmic components: a
+compact position-indexed MILP formulation, the first CP model for this
+problem, and a column generation scheme for lower-bound computation.
+Computational experiments are conducted on the 2160 benchmark instances of
+\citet{Li2024}. To ensure a clear comparison, we distinguish between the
+published baseline results, denoted $\mathrm{MILP}^{\mathrm{pub}}$, and our re-implementation of the same formulation, denoted $\mathrm{MILP}^{\mathrm{rep}}$.
+
+The computational results clearly demonstrate the performance of the proposed
+methods on 2160 benchmark instances. \DIFdelbegin \DIFdel{We }\DIFdelend \DIFaddbegin \DIFadd{Taken together, the three proposed methods
+}\DIFaddend identify 30 additional optimal solutions and update 394 best known solutions\DIFaddbegin \DIFadd{,
+relative to \mbox{%DIFAUXCMD
+\citet{Li2024}}\hskip0pt%DIFAUXCMD
+'s published results}\DIFaddend . In addition, the column generation scheme produces stronger \DIFdelbegin \DIFdel{lower-bound certificates }\DIFdelend \DIFaddbegin \DIFadd{lower bounds }\DIFaddend on 1419 instances, with relative gaps to the best available reference values below 1\% in most instance groups and at most
+3.32\%.
+
+These results show that the proposed approaches improve the state of the
+art in three complementary aspects: \DIFdelbegin \DIFdel{more certified optimal solutions}\DIFdelend \DIFaddbegin \DIFadd{a larger number of instances solved to
+proven optimality}\DIFaddend , better upper bounds, and stronger \DIFdelbegin \DIFdel{lower-bound certificates}\DIFdelend \DIFaddbegin \DIFadd{lower bounds}\DIFaddend . The remainder of this
+paper is organized as follows. Section~\ref{sec:literature} reviews the
+related literature. Section~\ref{sec:define} presents the problem
+definition, mathematical formulations, and column generation scheme.
+Section~\ref{sec:results} reports the computational results.
+Finally, Section~\ref{sec:conclude} concludes the paper.
+
+% ============================================================
+\section{Literature Review}
+\label{sec:literature}
+% ============================================================
+Green scheduling has emerged as a response to growing environmental and
+economic pressures to reduce energy consumption in manufacturing and
+computing systems \citep{Gao2020,Shrouf2014}. The field broadly aims to
+incorporate sustainability objectives-such as minimising carbon emissions,
+energy consumption, or operational costs-into classical scheduling
+frameworks. Early work focused on single-machine settings under
+time-varying electricity tariffs \citep{Shrouf2014,Aghelinejad2018}, while
+subsequent studies extended the scope to parallel machines
+\citep{Ding2015,Abikarram2019,Rakovitis2022} and more complex shop
+environments \citep{Abedi2020,Gong2022}. Two main paradigms have emerged:
+treating energy as an optimisation objective, often in a bi-criteria or
+Pareto-based setting, and treating it as a hard constraint that bounds
+total consumption. A comprehensive survey of both paradigms is given by
+\citet{Gao2020}. Our work falls within the constraint-based paradigm, which
+we detail next.
+
+Within the energy-aware parallel machine scheduling literature, the
+objective-based stream balances energy against production performance through
+weighted-sum formulations \citep{PaolucciAnghinolfiTonelli2017,ChenWangXu2019}
+or Pareto-based formulations on identical machines
+\citep{Anghinolfi2021,Gaggero2023}, uniform machines
+\citep{SafarzadehNiaki2019,Zeng2018}, and unrelated or distributed
+machines \citep{Heydar2022,Pan2020}.
+The constraint-based stream, which is most closely related to our problem,
+treats energy as a hard budget. \citet{Li2016} first studied identical
+parallel machine scheduling under a total energy budget, proposing
+polynomial-time approximation algorithms; \citet{JiangTang2023} later
+refined the approximation ratio for the makespan variant, and
+\citet{li2024approximation} subsequently derived a polynomial-time
+approximation scheme~(PTAS) for the general case and a fully
+polynomial-time approximation scheme~(FPTAS) when the number of machines
+is fixed. A related line constrains instantaneous power rather than
+cumulative energy in flow shops \citep{Bruzzone2012,Fang2013} and
+parallel machines \citep{Modos2021,LiLiu2024}. Most relevant to us,
+\citet{Li2024} established the NP-hardness of
+$P_m\mid U\le\hat{U}\mid\sum z_j$, proposed a mixed-integer
+programming~(MIP) model, and developed three metaheuristics-a genetic
+algorithm~(GA), a simplified swarm optimization~(SSO), and an improved
+simulated annealing~(ISA); our work directly extends this study.
+
+Our study extends \citet{Li2024}, the closest prior work, in three
+directions: (\textit{i})~a position-indexed MILP with fewer binary
+variables, mitigating the scalability limitation of the proposed MIP model; (\textit{ii})~the first CP model for
+$P_m\mid U\le\hat{U}\mid\sum z_j$, motivated by the competitiveness of CP
+on related problems \citep{abreu2025comparative,LopesCarvalho2020};
+and (\textit{iii})~a column-generation scheme for computing tight lower bounds,
+not previously available for this problem.
+% ============================================================
+\section{Mathematical Formulations}
+\label{sec:define}
+% ============================================================
+
+This section presents the mathematical foundations of our approach.
+We first formally define the $P_m\mid U\leq\hat{U}\mid\sum z_j$ problem,
+then introduce two exact formulations—a compact MILP and a CP model—followed
+by a Column Generation scheme that produces tight lower bounds.
+
+\subsection{Problem Definition}
+
+The problem $P_m\mid U\leq\hat{U}\mid\sum z_j$ is defined as follows: 
+a set of $n$ jobs must be processed on $m$ parallel machines. Each job 
+$j$ has a fixed processing time $p_j$. Each machine $i$ is associated 
+with a unit energy cost $l_i$, and its energy consumption is computed 
+as $l_i$ multiplied by its operational duration, defined as the time 
+span from time zero until the completion of its last assigned job. The 
+total energy cost across all machines must not exceed a predefined 
+threshold $\hat{U}$. The objective is to minimize the total completion 
+time $\sum_{j=1}^{n} z_j$, where $z_j$ denotes the completion time of  job $j$.
+
+A classical result in scheduling theory states that, on a single machine,
+sequencing jobs in non-decreasing order of processing times-known as
+\emph{Shortest Processing Time} (SPT) order-minimizes total completion
+time \citep{smith1956}. By an adjacent pairwise interchange argument, this
+property extends to each machine independently: for any fixed assignment of
+jobs to a machine, SPT sequencing of those jobs is optimal with respect to
+$\sum z_j$. Consequently, without loss of generality, all formulations and
+algorithms in this paper restrict attention to SPT-ordered schedules on
+each machine. \DIFaddbegin \DIFadd{Ties in processing time are broken arbitrarily: exchanging
+two jobs with equal processing time leaves $\sum z_j$ unchanged, so any
+tie-breaking order among them preserves optimality.
+}\DIFaddend 
+
+\subsection{Mathematical Formulation}
+
+We present two mathematical formulations for the scheduling problem. The first
+is a CP model that directly encodes sequencing logic and precedence rules. The second is a MILP model that reformulates the problem using position-based variables, enabling better scalability with standard branch-and-bound solvers. Table~\ref{tab:notation} summarises the shared notation used in both formulations.
+
+\begin{table}[H]
+\centering
+\caption{Problem parameters and decision variables}
+\label{tab:notation}
+\begin{tabular}{ll}
+\hline\noalign{\smallskip}
+\textbf{Notation} & \textbf{Description} \\
+\noalign{\smallskip}\svhline\noalign{\smallskip}
+\multicolumn{2}{l}{\textit{Parameters}} \\
+$J$        & Set of $n$ jobs. \\
+$M$        & Set of $m$ available machines. \\
+$p_j$      & Processing time of job $j \in J$. \\
+$l_i$      & Energy cost per unit of time for machine $i \in M$. \\
+$\hat{U}$  & Limit of total energy cost. \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+\multicolumn{2}{l}{\textit{Decision Variables (CP)}} \\
+$x_{ij}$      & Binary: 1 if job $j$ is assigned to machine $i$, 0 otherwise. \\
+$s_j$         & Start time of job $j$. \\
+$z_j$         & Completion time of job $j$, where $z_j = s_j + p_j$. \\
+$C_i$  & Makespan on machine $i$. \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+\multicolumn{2}{l}{\textit{Decision Variables (MILP)}} \\
+$x_{ij}$      & Binary: 1 if job $j$ is assigned to machine $i$, 0 otherwise. \\
+$y_{ij}$  & Integer variable: contribution of job $j$ on machine $i$. \\
+$\theta_i$ & Total completion time on machine $i$. \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+\end{tabular}
+\end{table}
+
+\subsubsection{MILP Formulation}
+
+In this subsection, we propose a compact MILP reformulation that replaces the three-index binary variables $x_{ijk}$ and big-$M$ completion-time constraint of \cite{Li2024} with position-based counting variables $y_{ij}$ and per-machine
+cost variables $\theta_i$, eliminating the \DIFaddbegin \DIFadd{large time-indexed }\DIFaddend big-$M$ term\DIFdelbegin \DIFdel{entirely}\DIFdelend . Before presenting the formulation, jobs are re-indexed such that $p_1 \le p_2 \le \cdots \le p_n$.
+%
+\begin{align}
+\text{Minimize} \quad
+& \sum_{i \in M} \theta_i \label{eq:obj_hybrid} \\
+\text{subject to} \quad
+& \sum_{i \in M} x_{ij} = 1,
+  && \forall j \in J \label{eq:assign_hybrid} \\
+& \sum_{i \in M} \sum_{j \in J} l_i\, p_j\, x_{ij} \le \hat{U}
+  \label{eq:energy_hybrid} \\
+& y_{ij} \le (n-j+1)\,x_{ij},
+  && \forall i \in M,\; \forall j \in J \label{eq:upperC_hybrid} \\
+& y_{ij} \ge \sum_{k=j}^{n} x_{ik} - (n-j+1)(1-x_{ij}),
+  && \forall i \in M,\; \forall j \in J \label{eq:lowerC_hybrid} \\
+& \theta_i \ge \sum_{j \in J} p_j\, y_{ij},
+  && \forall i \in M \label{eq:theta_hybrid} \\
+& x_{ij} \in \{0,1\},\quad y_{ij} \ge 0,\quad \theta_i \ge 0,
+  && \forall i \in M,\; \forall j \in J \label{eq:domains_hybrid}
+\end{align}
+
+The objective~\eqref{eq:obj_hybrid} minimizes total completion time via
+the auxiliary variables $\theta_i$. Constraint~\eqref{eq:assign_hybrid}
+ensures each job is assigned to exactly one machine.
+Constraint~\eqref{eq:energy_hybrid} enforces the energy budget.
+Constraints~\eqref{eq:upperC_hybrid}--\eqref{eq:lowerC_hybrid} define
+$y_{ij}$ to capture the number of jobs assigned to machine $i$ from
+position $j$ onward. Constraint~\eqref{eq:theta_hybrid} accumulates each
+machine's total completion time contribution.
+Constraint~\eqref{eq:domains_hybrid} specifies all variable domains.
+
+\subsubsection{CP Formulation}
+
+We further propose a CP formulation for this problem that operates directly on job start and completion times, encoding assignment, non-overlap, and SPT ordering as logical constraints native to Google OR-Tools CP-SAT~\cite{cpsatlp}.
+%
+\begin{align}
+\text{Minimize} \quad
+& \sum_{j \in J} z_j \label{eq:obj} \\
+\text{subject to} \quad
+& \sum_{i \in M} x_{ij} = 1,
+  && \forall j \in J \label{eq:assign} \\
+& x_{ij} \land x_{ik}\notag \\
+& \quad \implies (z_j \le s_k) \lor (z_k \le s_j),
+  && \forall i \in M,\; \forall j \neq k \in J \label{eq:no-overlap} \\
+& x_{ij}=1 \implies C_i \ge z_j,
+  && \forall i \in M,\; \forall j \in J \label{eq:makespan} \\
+& \sum_{i \in M} C_i \cdot l_i \le \hat{U} \label{eq:energy} \\
+& (x_{ij_1} \land x_{i j_2}) \land (p_{j_1} > p_{j_2}) \notag \\ 
+& \quad \implies z_{j_2} \le s_{j_1},
+  && \forall i \in M,\; \forall j_1, j_2 \in J \label{eq:spt} \\
+& z_j = s_j + p_j,\quad s_j \ge 0,
+  && \forall j \in J \label{eq:domain}
+\end{align}
+
+The objective~\eqref{eq:obj} minimizes total completion time.
+Constraint~\eqref{eq:assign} assigns each job to exactly one machine.
+Constraint~\eqref{eq:no-overlap} prevents temporal overlap of jobs on the
+same machine. Constraint~\eqref{eq:makespan} tracks each machine's makespan,
+which is used in the energy budget~\eqref{eq:energy}.
+Constraint~\eqref{eq:spt} enforces SPT ordering within each machine via a
+local precedence rule. Constraint~\eqref{eq:domain} defines the relationship
+between start and completion times.
+
+
+
+\subsection{Column Generation}
+
+Column generation solves the LP relaxation of a master problem by
+iteratively pricing out only the most improving columns, thereby avoiding
+explicit enumeration of the exponentially many feasible schedules
+\cite{Lubbecke2005}. This makes it particularly well-suited to
+$P_m \mid U \leq \hat{U} \mid \sum z_j$, where the number of feasible
+machine schedules grows combinatorially with~$n$. To the best of our
+knowledge, the formulation presented here constitutes the first application
+of CG to this problem class, and consequently yields the first tight LP
+lower bounds-a certificate that the big-$M$ relaxation of~\cite{Li2024}
+cannot provide. The proposed scheme is, however, restricted to lower-bound
+computation: it does not incorporate branching, and extending it to a full
+Branch-and-Price framework-where branching on fractional master variables
+is interleaved with column pricing at each node-would yield
+integer-optimal solutions but introduces substantial additional complexity,
+which we leave as future work.
+
+\subsubsection{Dantzig--Wolfe Reformulation}
+
+The Dantzig--Wolfe decomposition exploits the separable structure of the
+problem by treating each machine's scheduling decisions as an independent
+subproblem linked only through the job-assignment and energy constraints.
+Let $\mathcal{S}_i$ denote the set of all feasible schedules on machine~$i$,
+where each schedule $S \in \mathcal{S}_i$ is an ordered subset of
+$\{1,\ldots,n\}$. By the adjacent pairwise interchange argument
+of~\citep{smith1956}, SPT sequencing minimizes total \DIFdelbegin \DIFdel{weighted }\DIFdelend completion
+time within any fixed job set; we therefore restrict attention to
+SPT-ordered schedules without loss of generality. Under this convention,
+define for each schedule~$S$:
+%
+\begin{itemize}
+  \item $f(S) = \sum_{r=1}^{|S|} p_{j_r}(|S|-r+1)$: the total
+        \DIFdelbegin \DIFdel{weighted
+        }\DIFdelend completion time when jobs in $S$ are sequenced in non-decreasing
+        order of processing times;
+  \item $L(S) = \sum_{j \in S} p_j$: the total processing load of $S$;
+  \item $a_{Sj} = \mathbf{1}[j \in S]$: the indicator of whether
+        job~$j$ appears in~$S$.
+\end{itemize}
+
+Let $\lambda_{iS} \geq 0$ denote the fraction of time schedule $S$ is
+active on machine~$i$. The master problem (MP) is:
+%
+\begin{align}
+\min \quad
+& \sum_{i=1}^{m} \sum_{S \in \mathcal{S}_i} f(S)\,\lambda_{iS}
+\tag{MP}\label{eq:mp} \\
+\text{subject to} \quad
+& \sum_{S \in \mathcal{S}_i} \lambda_{iS} = 1,
+  && \forall\, i \in M
+  && (\mu_i) \label{eq:mach_con} \\
+& \sum_{i=1}^{m} \sum_{S \in \mathcal{S}_i} a_{Sj}\,\lambda_{iS} = 1,
+  && \forall\, j \in J
+  && (\pi_j) \label{eq:job_con} \\
+& \sum_{i=1}^{m} l_i \sum_{S \in \mathcal{S}_i} L(S)\,\lambda_{iS} \leq \hat{U},
+  &&
+  && (\sigma) \label{eq:energy_con} \\
+& \lambda_{iS} \geq 0,
+  && \forall\, i \in M,\; \forall\, S \in \mathcal{S}_i. \nonumber
+\end{align}
+%
+Constraint~\eqref{eq:mach_con} \DIFdelbegin \DIFdel{ensures that each machineoperates exactly
+one schedule in expectation}\DIFdelend \DIFaddbegin \DIFadd{requires that the schedules selected for
+machine~$i$ form a convex combination over its feasible schedule set
+$\mathcal{S}_i$ in the LP relaxation}\DIFaddend ; \eqref{eq:job_con} guarantees every job is
+covered exactly once across all machines; and \eqref{eq:energy_con} enforces
+the global energy budget~$\hat{U}$. The dual variables $\mu_i$, $\pi_j$,
+and $\sigma \geq 0$ associated with these constraints are the inputs to the
+pricing subproblem. \DIFaddbegin \DIFadd{Since \eqref{eq:mach_con} and \eqref{eq:job_con} are
+equalities, $\mu_i$ and $\pi_j$ are free in sign; since
+\eqref{eq:energy_con} is a $\leq$ constraint, its dual $\sigma$ is
+non-negative. For the standard minimization dual of a $\leq$ constraint,
+$\max\, b^{\top}y \text{ s.t. } A^{\top}y \leq c,\, y \geq 0$, the reduced
+cost of a column is its objective coefficient minus the dual price of each
+constraint times the column's coefficient in that constraint. Since
+schedule~$S$ on machine~$i$ contributes coefficient $l_i L(S)$ to the
+energy row, its reduced cost carries the term $-\sigma\, l_i L(S)$, giving
+$\bar{c}(S,i)$ in~\eqref{eq:rc} below.
+}\DIFaddend 
+
+\subsubsection{Pricing Problem}
+
+Given dual values $(\mu_i, \{\pi_j\}, \sigma)$ obtained from the current
+RMP solution, the reduced cost of schedule~$S$ on machine~$i$ is
+%
+\begin{equation}
+  \bar{c}(S, i) = f(S) - \mu_i - \sum_{j \in S} \pi_j - \sigma l_i L(S). \DIFaddbegin \DIFadd{\label{eq:rc}
+}\DIFaddend \end{equation}
+%
+A column improves the RMP objective if and only if $\bar{c}(S, i) <
+-\varepsilon$ for some machine~$i$; CG therefore seeks, at each iteration,
+the minimizer $S^* = \arg\min_S \bar{c}(S, i)$ on every machine. Enumerating
+over schedule cardinality $R \in \{0, \ldots, R_{\max}\}$, where
+$R_{\max} \leq n$ is an upper bound on the number of jobs assigned to a
+single machine, the pricing subproblem for machine~$i$ reads:
+%
+\begin{equation}
+  z_i^* = \min_{R}\left[
+    \min_{\substack{S \subseteq [n],\, |S|=R}}
+    \Bigl(f(S) - \textstyle\sum_{j \in S}\pi_j - \sigma l_i L(S)\Bigr)
+  \right] - \mu_i.
+\end{equation}
+
+For a fixed cardinality~$R$, the inner minimisation is solved by dynamic
+programming over jobs sorted in non-decreasing order
+$p_1 \leq \cdots \leq p_n$. Define $d[j][r]$ as the minimum reduced cost
+accumulated over the first~$j$ jobs with exactly~$r$ selected. The
+recurrence is:
+%
+\begin{equation}
+  d[j][r] = \min\begin{cases}
+    d[j-1][r], \\
+    d[j-1][r-1] + p_j(R - r + 1) - \pi_j - \sigma l_i\, p_j,
+  \end{cases}
+\end{equation}
+%
+with boundary conditions $d[0][0] = 0$ and $d[0][r] = +\infty$ for $r > 0$.
+The second branch corresponds to selecting job~$j$ as the $r$-th job in the
+schedule, contributing $p_j(R - r + 1)$ to the total \DIFdelbegin \DIFdel{weighted }\DIFdelend completion
+time under SPT order. The optimal reduced cost for machine~$i$ at
+cardinality~$R$ is then $z_i(R) = d[n][R] - \mu_i$, and the optimal
+set~$S^*$ is recovered by standard backtracking in $O(n)$. Repeating this
+procedure across all cardinalities and all machines yields a total complexity
+of $O(m \cdot R_{\max} \cdot n^2)$.
+
+\subsubsection{Initialisation and Termination}
+
+An initial feasible solution to the restricted master problem (RMP) is
+constructed in three steps. Jobs are first distributed across machines in
+a round-robin fashion, producing one schedule per machine. A single
+schedule containing all jobs is then added to the cheapest machine (lowest
+$l_i$), serving as a feasible fallback that covers all job-assignment
+constraints. Finally, one empty schedule is added to each machine to ensure
+the convexity constraints~\eqref{eq:mach_con} are always satisfiable. \DIFaddbegin \DIFadd{No
+artificial variables or phase-one procedure are used: the energy
+constraint~\eqref{eq:energy_con} is satisfied by these initial columns
+whenever the original instance is feasible under~$\hat{U}$; if it is not,
+the RMP is itself infeasible and this is detected immediately, without
+requiring any column-generation iterations.
+}\DIFaddend Together, these initial columns guarantee that the RMP has a bounded
+feasible solution from the first iteration.
+
+At each CG iteration, the RMP is solved to obtain updated dual values
+$(\mu_i, \{\pi_j\}, \sigma)$, which are then passed to the pricing
+subproblem. If any machine~$i$ yields a schedule~$S^*$ with
+$\bar{c}(S^*, i) < -\varepsilon$, the corresponding column is added to the
+RMP and the process repeats. Column generation terminates when no such
+improving column exists across all machines, i.e.,
+$\bar{c}(S^*_i, i) \geq -\varepsilon$ for all $i \in M$, at which point
+the RMP objective $z_{\mathrm{RMP}}$ equals the exact LP relaxation value
+$z_{\mathrm{LP}}$, constituting a valid lower bound for the original
+problem.
+
+Throughout this process, the Lagrangian bound
+\[
+  z_{\mathrm{LB}}^k = z_{\mathrm{RMP}}^k
+    + \sum_{i=1}^{m} \min\bigl(0,\; \bar{c}(S^*_i, i)\bigr)
+\]
+provides a tighter lower bound estimate at each intermediate iteration~$k$,
+before the final convergence criterion is met.
+
+\section{Computational Results}
+\label{sec:results}
+
+This section evaluates the proposed exact methods against the baseline on
+benchmark-scale instances. We compare $\text{MILP}_{\text{new}}$ and CP-SAT
+against the baseline $\mathrm{MILP}^{\mathrm{rep}}$ from \citet{Li2024}, assessing
+each solver along five criteria: the number of instances solved to proven
+optimality ($\#\mathrm{opt}$); the number of instances on which the method
+attains the best objective among the four exact methods
+($\#\mathrm{bks}$); the number of instances on which the method returns a
+strictly better objective than the ISA heuristic of \citet{Li2024}
+($\#\mathrm{imp}$); the number of feasible-but-unproven solutions
+($\#\mathrm{feas}$); and the number of instances for which no feasible
+solution is found within the time limit ($\#\mathrm{unk}$). A method is
+considered superior if it achieves higher $\#\mathrm{opt}$, $\#\mathrm{bks}$,
+and $\#\mathrm{imp}$, lower $\#\mathrm{unk}$, and avoids returning no feasible
+solution on tractable instances.
+
+All experiments are conducted on a Debian GNU/Linux 12 workstation equipped
+with an AMD Ryzen Threadripper PRO 5975WX processor running at 3.6\,GHz.
+Our algorithms are implemented in C++ and compiled using GCC~9.3.0. Both
+MILP models are solved with CPLEX~22.1.1, and the CP model uses
+OR-Tools CP-SAT~9.14. All solvers and algorithms are restricted to a
+single thread to ensure a fair comparison. To contextualise the
+re-implementation baseline $\mathrm{MILP}^{\mathrm{rep}}$, we additionally
+report results for the original formulation of~\citet{Li2024} run on
+the authors' own hardware under the same CPLEX version and time limit,
+denoted $\mathrm{MILP}^{\mathrm{pub}}$. We note that \citet{Li2024}
+do not specify the number of solver threads used in their experiments;
+any residual discrepancy between the two baseline columns may therefore
+stem from differences in hardware configuration or thread count rather
+than from the formulation itself.
+
+\subsection{Test Instances}
+
+To assess the performance of the proposed methods, we conduct evaluations on the 
+benchmark dataset introduced by \citet{Li2024}. This dataset comprises 2160 
+problem instances spanning three distinct scales, characterized by the number of 
+resources $m \in [2, 50]$ and tasks $n \in [8, 500]$, under three levels of 
+energy-budget tightness: $\alpha \in \{0.2, 0.5, 0.8\}$. Regarding the computational 
+environment, a time limit of 600 seconds per instance is imposed on 
+$\mathrm{MILP}^{\mathrm{rep}}$, $\text{MILP}_{\text{new}}$, and CP-SAT, whereas the 
+Column Generation (CG) scheme is allocated a maximum execution time of 3600 seconds.
+
+\subsection{Results on Benchmark Instances}
+\label{sec:results_benmark}
+
+\begin{table}[ht]
+\centering
+\caption{Comparison of exact methods on benchmark instances}
+\label{tab:solver_comparison}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{cc|ccccc|ccccc|ccccc|ccccc}
+\hline\noalign{\smallskip}
+\multirow{2}{*}{$m$} & \multirow{2}{*}{$n$}
+  & \multicolumn{5}{c|}{$\mathrm{MILP}^{\mathrm{pub}}$}
+  & \multicolumn{5}{c|}{$\mathrm{MILP}^{\mathrm{rep}}$}
+  & \multicolumn{5}{c|}{$\text{MILP}_{\text{new}}$}
+  & \multicolumn{5}{c}{CP} \\
+\cline{3-22}
+ & & \#opt & \#bks & \#imp & \#feas & \#unk
+   & \#opt & \#bks & \#imp & \#feas & \#unk
+   & \#opt & \#bks & \#imp & \#feas & \#unk
+   & \#opt & \#bks & \#imp & \#feas & \#unk \\
+\noalign{\smallskip}\svhline\noalign{\smallskip}
+2  & 8   & 120 & 120 & 2 & 0 & 0 & 120 & 120 & 2 & 0 & 0 & 120 & 120 & 2 & 0 & 0 & 120 & 120 & 2 & 0 & 0 \\
+2  & 10  & 120 & 120 & 5 & 0 & 0 & 120 & 120 & 5 & 0 & 0 & 120 & 120 & 5 & 0 & 0 & 120 & 120 & 5 & 0 & 0 \\
+2  & 12  & 120 & 120 & 3 & 0 & 0 & 120 & 120 & 3 & 0 & 0 & 120 & 120 & 3 & 0 & 0 & 120 & 120 & 3 & 0 & 0 \\
+3  & 8   & 120 & 120 & 6 & 0 & 0 & 118 & 120 & 6 & 2 & 0 & 120 & 120 & 6 & 0 & 0 & 120 & 120 & 6 & 0 & 0 \\
+3  & 10  & 120 & 120 & 8 & 0 & 0 & 116 & 120 & 8 & 4 & 0 & 120 & 120 & 8 & 0 & 0 & 120 & 120 & 8 & 0 & 0 \\
+3  & 12  & 103 & 120 & 21 & 17 & 0 & 101 & 120 & 21 & 19 & 0 & 120 & 120 & 21 & 0 & 0 & 120 & 120 & 21 & 0 & 0 \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+5  & 20  & 2 & 49 & 51 & 118 & 0 & 0 & 52 & 55 & 120 & 0 & 13 & 79 & 59 & 107 & 0 & 6 & 107 & 67 & 114 & 0 \\
+5  & 35  & 0 & 24 & 55 & 120 & 0 & 0 & 2 & 38 & 120 & 0 & 0 & 37 & 57 & 120 & 0 & 0 & 82 & 75 & 117 & 3 \\
+5  & 50  & 0 & 16 & 37 & 120 & 0 & 0 & 4 & 20 & 120 & 0 & 0 & 37 & 58 & 120 & 0 & 0 & 78 & 72 & 111 & 9 \\
+10 & 20  & 0 & 56 & 41 & 120 & 0 & 0 & 68 & 45 & 120 & 0 & 2 & 69 & 43 & 118 & 0 & 0 & 100 & 54 & 120 & 0 \\
+10 & 35  & 0 & 17 & 38 & 120 & 0 & 0 & 5 & 29 & 120 & 0 & 0 & 48 & 51 & 120 & 0 & 0 & 63 & 56 & 112 & 8 \\
+10 & 50  & 0 & 7 & 21 & 120 & 0 & 0 & 1 & 6 & 120 & 0 & 0 & 62 & 45 & 120 & 0 & 0 & 52 & 25 & 109 & 11 \\
+\multicolumn{2}{c|}{\textit{\#bks share}}
+  & & \textit{15.2\%} & & & &
+  & \textit{11.8\%} & & & &
+  & \textit{29.8\%} & & & &
+  & \textit{43.2\%} & & & \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+20 & 100 & 0 & 0 & 0 & 0 & 120 & 0 & 0 & 0 & 14 & 106 & 0 & 109 & 15 & 120 & 0 & 0 & 13 & 0 & 40 & 80 \\
+20 & 300 & 0 & 0 & 0 & 0 & 120 & 0 & 0 & 0 & 0 & 120 & 0 & 120 & 0 & 120 & 0 & 0 & 0 & 0 & 0 & 120 \\
+20 & 500 & 0 & 0 & 0 & 0 & 120 & 0 & 0 & 0 & 0 & 120 & 0 & 120 & 0 & 120 & 0 & 0 & 0 & 0 & 0 & 120 \\
+50 & 100 & 0 & 0 & 0 & 0 & 120 & 0 & 0 & 0 & 0 & 120 & 0 & 86 & 5 & 120 & 0 & 0 & 40 & 0 & 40 & 80 \\
+50 & 300 & 0 & 0 & 0 & 0 & 120 & 0 & 0 & 0 & 0 & 120 & 0 & 120 & 0 & 120 & 0 & 0 & 0 & 0 & 0 & 120 \\
+50 & 500 & 0 & 0 & 0 & 0 & 120 & 0 & 0 & 0 & 0 & 120 & 0 & 120 & 0 & 120 & 0 & 0 & 102 & 0 & 102 & 18 \\
+\multicolumn{2}{c|}{\textit{\#bks share}}
+  & & \textit{0.0\%} & & & &
+  & \textit{0.0\%} & & & &
+  & \textit{81.3\%} & & & &
+  & \textit{18.7\%} & & & \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+\textbf{Total} & 
+  & \textbf{705} & \textbf{889} & \textbf{288} & \textbf{735} & \textbf{720}
+  & \textbf{695} & \textbf{852} & \textbf{238} & \textbf{759} & \textbf{706}
+  & \textbf{735} & \textbf{1727} & \textbf{378} & \textbf{1425} & \textbf{0}
+  & \textbf{726} & \textbf{1357} & \textbf{394} & \textbf{865} & \textbf{569} \\
+\multicolumn{2}{c|}{\textbf{\#bks share}}
+  & & \textbf{18.4\%} & & & &
+  & \textbf{17.7\%} & & & &
+  & \textbf{35.8\%} & & & &
+  & \textbf{28.1\%} & & & \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+\end{tabular}
+}
+\end{table}
+
+Table~\ref{tab:solver_comparison} compares the four exact approaches on
+all 2160 benchmark instances. For each method, $\#\mathrm{opt}$ denotes the
+number of instances solved to proven optimality, $\#\mathrm{bks}$ denotes
+the number of instances on which the method attains the best objective
+value among the compared exact methods, $\#\mathrm{imp}$ counts the
+instances where the method improves upon the ISA heuristic of
+\citet{Li2024}, $\#\mathrm{feas}$ reports feasible but unproven solutions,
+and $\#\mathrm{unk}$ reports instances where no feasible solution is found.
+Since several methods may reach the same best objective value on an
+instance, the $\#\mathrm{bks}$ counts are not mutually exclusive.
+
+On small-scale instances, both proposed methods solve all instances to
+optimality. The baseline formulation is also effective in this range, but
+its proof capability starts to weaken in the $3 \times 12$ group, where
+$\mathrm{MILP}^{\mathrm{pub}}$ and
+$\mathrm{MILP}^{\mathrm{rep}}$ certify only 103 and 101
+instances, respectively, compared with 120 for both
+$\mathrm{MILP}_{\mathrm{new}}$ and CP. This shows that the proposed
+formulations already provide stronger certification on the hardest
+small-scale group.
+
+At medium scale, CP achieves the best performance. It attains 482
+best-known solutions, compared with 332 for $\mathrm{MILP}_{\mathrm{new}}$,
+169 for $\mathrm{MILP}^{\mathrm{pub}}$, and 132 for
+$\mathrm{MILP}^{\mathrm{rep}}$. CP is especially strong
+in the $5 \times 20$, $5 \times 35$, $5 \times 50$, and $10 \times 20$
+groups. This suggests that the CP model is highly competitive when the
+instances are too large for the baseline MILP to prove optimality, but not
+yet too large for CP search to become ineffective.
+
+At large scale, the proposed MILP formulation becomes the dominant method.
+$\mathrm{MILP}^{\mathrm{pub}}$ finds no feasible solution
+on any large-scale instance, while
+$\mathrm{MILP}^{\mathrm{rep}}$ finds feasible solutions
+only in the $20 \times 100$ group. CP also struggles, failing to find
+feasible solutions in four of the six large-scale groups. In contrast,
+$\mathrm{MILP}_{\mathrm{new}}$ finds feasible solutions for all large-scale
+instances and attains 675 best-known solutions in this range. It is also
+the only exact method that improves upon ISA at large scale.
+
+Overall, $\mathrm{MILP}_{\mathrm{new}}$ gives the strongest \DIFdelbegin \DIFdel{aggregate
+performance}\DIFdelend \DIFaddbegin \DIFadd{overall results}\DIFaddend ,
+attaining the best known objective on 1727 instances and
+certifying 735 instances to optimality. CP follows with 1357
+best-known solutions and 726 certified optima. Both clearly outperform
+$\mathrm{MILP}^{\mathrm{pub}}$ and
+$\mathrm{MILP}^{\mathrm{rep}}$, which attain 889 and 852
+best-known solutions, respectively. These results indicate that the two
+proposed methods are complementary: CP is preferable at medium scale,
+whereas $\mathrm{MILP}_{\mathrm{new}}$ is more robust and scalable at large
+scale.
+
+\subsubsection{Lower Bound Quality of Column Generation}
+\label{sec:results_cg}
+
+
+\begin{table}[htbp]
+\centering
+\caption{Average bounds and heuristic objective values across all instance groups.}
+\label{tab:lb_comparison}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{cc|ccccc|cc}
+\hline\noalign{\smallskip}
+$m$ & $n$
+  & $\mathrm{MILP}^{\mathrm{pub}}$~\cite{Li2024}
+  & $\text{MILP}_{\text{new}}$
+  & CP & CG & ISA
+  & $\Delta_{\mathrm{CG}}$ (\%)
+  & $\#\mathrm{CG}$ \\
+\noalign{\smallskip}\svhline\noalign{\smallskip}
+2  & 8   & 523.64  & 523.64  & 523.64  & 518.25    & 525.75    & 1.43 & 0   \\
+2  & 10  & 870.81  & 870.81  & 870.81  & 867.12    & 871.99    & 0.56 & 0   \\
+2  & 12  & 1092.09 & 1092.09 & 1092.09 & 1089.39   & 1094.62   & 0.48 & 0   \\
+3  & 8   & 471.53  & 471.53  & 471.53  & 466.49    & 473.36    & 1.45 & 0   \\
+3  & 10  & 667.44  & 667.44  & 667.44  & 664.94    & 669.42    & 0.67 & 0   \\
+3  & 12  & 886.33  & 886.35  & 886.35  & 884.77    & 887.79    & 0.34 & 0   \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+5  & 20  & 1224.24 & 1371.93 & 711.08  & 1615.18   & 1623.62   & 0.52 & 102 \\
+5  & 35  & 961.43  & 2914.85 & 1053.09 & 4478.15   & 4494.17   & 0.36 & 120 \\
+5  & 50  & 882.98  & 4638.31 & 1404.68 & 8634.76   & 8659.05   & 0.28 & 120 \\
+10 & 20  & 790.32  & 839.39  & 601.55  & 1030.67   & 1037.09   & 0.62 & 117 \\
+10 & 35  & 473.96  & 1704.51 & 1004.06 & 2946.45   & 2967.71   & 0.72 & 120 \\
+10 & 50  & 305.94  & 2374.91 & 1402.70 & 5464.15   & 5492.77   & 0.52 & 120 \\
+20 & 100 & 1.03    & 2459.20 & 1010.73 & 10930.44  & 10998.04  & 0.61 & 120 \\
+20 & 300 & --      & 4046.98 & --      & 91888.58  & 92524.45  & 0.69 & 120 \\
+20 & 500 & --      & 5211.36 & --      & 246016.91 & 254466.62 & 3.32 & 120 \\
+50 & 100 & --      & 207.58  & 1027.45 & 4943.19   & 4962.20   & 0.38 & 120 \\
+50 & 300 & --      & 235.75  & --      & 37965.60  & 38288.16  & 0.84 & 120 \\
+50 & 500 & --      & 216.06  & 212.66  & 102175.28 & 103639.42 & 1.41 & 120 \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+\multicolumn{8}{r|}{Total}
+  & 1419 \\
+\noalign{\smallskip}\hline\noalign{\smallskip}
+\end{tabular}
+}
+\end{table}
+
+Table~\ref{tab:lb_comparison} reports the average bounds obtained by the
+exact methods and the average objective values produced by the ISA heuristic
+of \citet{Li2024}. The columns $\mathrm{MILP}^{\mathrm{pub}}$,
+$\mathrm{MILP}_{\mathrm{new}}$, CP, and CG correspond to bounds returned by
+the exact approaches, whereas the ISA column reports feasible heuristic
+objective values. Thus, ISA serves as an upper-bound reference, while CG
+serves as a lower-bound certificate. A dash indicates that the corresponding
+method does not return a meaningful bound within the time limit.
+
+The last column, denoted by $\#\mathrm{CG}$, reports the number of instances
+in each group for which the CG lower bound is stronger than the lower bounds
+returned by the available compact exact formulations. In this comparison, a
+larger lower bound is better, since the problem is a minimization problem.
+Therefore, this column indicates how often CG improves upon the currently
+available exact lower-bound information.
+
+To evaluate how informative the CG bound is relative to the best available
+reference value, we compute
+\[
+\Delta_{\mathrm{CG}}(\%) =
+100 \times \frac{z_{\mathrm{ref}}^* - z_{\mathrm{CG}}}{z_{\mathrm{ref}}^*}.
+\]
+Here, $z_{\mathrm{CG}}$ denotes the lower bound obtained by the CG scheme,
+and $z_{\mathrm{ref}}^*$ denotes the best available reference value among
+the reported methods. Therefore, $\Delta_{\mathrm{CG}}$ measures
+the relative distance between the CG lower bound and the best available
+reference value, rather than a proven optimality gap.
+
+This measure should not be interpreted as an exact optimality gap unless
+the reference value is known to be optimal. Instead, it measures the
+relative distance between the CG lower bound and the strongest available
+reported value in the table.
+
+The results show that CG produces highly effective lower bounds across all
+instance scales. On small-scale instances, $\Delta_{\mathrm{CG}}$ ranges
+from $0.34\%$ to $1.45\%$, confirming that the CG relaxation is already
+very tight when optimal solutions are available for comparison. In these
+small groups, $\#\mathrm{CG}=0$ because the compact exact methods already
+attain the optimal bound, leaving no room for CG to provide a strictly
+stronger lower bound.
+
+The advantage of CG becomes much clearer on medium- and large-scale
+instances. For the medium-scale groups, CG provides a stronger lower bound
+than the available compact exact methods in almost all instances. For example,
+$\#\mathrm{CG}$ equals $102$, $120$, and $120$ for the three groups with
+$m=5$, and equals $117$, $120$, and $120$ for the three groups with
+$m=10$. This shows that, once the instance size increases, compact exact
+formulations often return weaker bounds, whereas the CG relaxation remains
+much more informative.
+
+At large scale, CG becomes even more valuable. While compact exact
+formulations often return weak bounds or fail to provide meaningful bounds,
+CG still produces stable and informative lower bounds for every instance
+group. The relative gaps remain small in most large-scale groups, such as
+$0.61\%$ for $20 \times 100$, $0.69\%$ for $20 \times 300$, $0.38\%$ for
+$50 \times 100$, and $0.84\%$ for $50 \times 300$. Moreover,
+$\#\mathrm{CG}=120$ for every large-scale group, meaning that CG gives a
+stronger lower bound than the available compact exact methods on all tested
+instances in these groups. Even in the hardest case, $20 \times 500$, the
+gap is only $3.32\%$, which remains moderate given the problem size.
+
+Overall, the small values of $\Delta_{\mathrm{CG}}$ demonstrate that the
+column generation scheme is highly effective for this problem. In addition,
+the total value $\#\mathrm{CG}=1419$ shows that CG improves upon the
+available compact exact lower bounds in a very large number of instances.
+Thus, CG not only provides bounds that are close to the best available upper
+bounds, especially those obtained by ISA, but also substantially strengthens
+the lower-bound information produced by the existing exact approaches.
+Consequently, CG provides a strong certificate that the best currently
+available feasible solutions are near-optimal, even when compact exact
+methods cannot prove optimality directly.
+
+
+\section{Conclusion}
+\label{sec:conclude}
+
+This paper has investigated the energy-constrained parallel machine scheduling problem, denoted as $P_m \mid U \leq \hat{U} \mid \sum z_j$. To overcome the scalability limitations of the existing MILP formulation by \DIFdelbegin \DIFdel{Li et al. }%DIFDELCMD < [%%%
+\DIFdel{16}%DIFDELCMD < ]%%%
+\DIFdelend \DIFaddbegin \DIFadd{\mbox{%DIFAUXCMD
+\citet{Li2024}}\hskip0pt%DIFAUXCMD
+}\DIFaddend , we proposed three complementary exact and mathematical approaches: a compact position-indexed MILP formulation that eliminates \DIFaddbegin \DIFadd{large time-indexed }\DIFaddend big-$M$ \DIFdelbegin \DIFdel{parameters}\DIFdelend \DIFaddbegin \DIFadd{constraints}\DIFaddend , the first Constraint Programming (CP) model tailored for this problem, and a Column Generation (CG) scheme for computing tight lower bounds.  Extensive computational experiments on 2,160 benchmark instances demonstrate that our proposed methods substantially advance the current computational baseline. The developed exact methods provide significantly stronger optimality certification and achieve the best-known objective values on a much larger number of instances compared to the published mathematical model. Furthermore, the column generation scheme yields high-quality lower-bound certificates that remain remarkably close to the best available reference values, proving its efficacy especially on large-scale instances where compact formulations typically struggle.  For future research, a natural extension is to integrate the column generation scheme into a full Branch-and-Price framework to close the remaining optimality gaps for large-scale instances. Another promising direction involves hybridizing the proposed exact methods with metaheuristics or matheuristics, enabling the simultaneous generation of high-quality feasible solutions and rigorous lower bounds.
+
+
+% \begin{acknowledgement}
+% % Add acknowledgements here if needed.
+% \end{acknowledgement}
+
+\DIFdelbegin %DIFDELCMD < \newpage
+%DIFDELCMD < %%%
+\DIFdelend \bibliographystyle{spbasic}
+\bibliography{ref}
+
+\end{document}

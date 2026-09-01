@@ -1,0 +1,71 @@
+========================================
+  SOLUTION REPORT
+========================================
+Status:      FEASIBLE (TIME LIMIT)
+Objective:   5600.000000
+Runtime(s):  600.000789
+Gap(%):      53.253141
+numCon:      746
+numVar:      710
+Nodes:       154899
+Cuts added:  0
+Energy:      2402.000000 / 2404.000000
+----------------------------------------
+  ASSIGNMENT DETAIL
+----------------------------------------
+Machine 0  (cost_rate=1.000000):
+  pos=1  job=0  p=3.000000
+  pos=2  job=3  p=18.000000
+  pos=3  job=8  p=29.000000
+  pos=4  job=14  p=37.000000
+  pos=5  job=22  p=61.000000
+  pos=6  job=23  p=63.000000
+  pos=7  job=26  p=70.000000
+  pos=8  job=28  p=74.000000
+  pos=9  job=32  p=88.000000
+  >> load=443.000000  energy=443.000000  theta~=2831.000000
+Machine 1  (cost_rate=1.000000):
+  pos=1  job=2  p=17.000000
+  pos=2  job=4  p=19.000000
+  pos=3  job=6  p=21.000000
+  pos=4  job=11  p=33.000000
+  pos=5  job=21  p=60.000000
+  pos=6  job=25  p=67.000000
+  pos=7  job=29  p=74.000000
+  pos=8  job=31  p=85.000000
+  pos=9  job=34  p=100.000000
+  >> load=476.000000  energy=476.000000  theta~=3050.000000
+Machine 2  (cost_rate=1.000000):
+  pos=1  job=1  p=11.000000
+  pos=2  job=5  p=19.000000
+  pos=3  job=9  p=31.000000
+  pos=4  job=15  p=41.000000
+  pos=5  job=18  p=53.000000
+  pos=6  job=24  p=66.000000
+  pos=7  job=27  p=72.000000
+  pos=8  job=30  p=81.000000
+  pos=9  job=33  p=95.000000
+  >> load=469.000000  energy=469.000000  theta~=2974.000000
+Machine 3  (cost_rate=3.000000):
+  pos=1  job=7  p=27.000000
+  pos=2  job=12  p=35.000000
+  pos=3  job=17  p=49.000000
+  >> load=111.000000  energy=333.000000  theta~=244.000000
+Machine 4  (cost_rate=3.000000):
+  pos=1  job=10  p=32.000000
+  pos=2  job=13  p=35.000000
+  pos=3  job=19  p=54.000000
+  >> load=121.000000  energy=363.000000  theta~=264.000000
+Machine 5  (cost_rate=3.000000):
+  pos=1  job=16  p=49.000000
+  pos=2  job=20  p=57.000000
+  >> load=106.000000  energy=318.000000  theta~=163.000000
+Machine 6  (cost_rate=4.000000):
+  (no jobs)
+Machine 7  (cost_rate=5.000000):
+  (no jobs)
+Machine 8  (cost_rate=5.000000):
+  (no jobs)
+Machine 9  (cost_rate=5.000000):
+  (no jobs)
+========================================

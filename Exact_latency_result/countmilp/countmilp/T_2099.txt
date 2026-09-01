@@ -1,0 +1,509 @@
+
+--- Solution Summary [CPLEX Count MILP (compact 2-index)] ---
+Solver Status: Feasible
+Runtime (s): 1602.1200
+Objective (Sum Cj): 23003.00
+Calculated Energy Cost: 23300.00 (Limit: 23300)
+
+Job Schedule Details:
+  J118  (p=  1):	Start=  0.00,	End=  1.00 on M39
+  J156  (p=  1):	Start=  0.00,	End=  1.00 on M32
+  J160  (p=  1):	Start=  0.00,	End=  1.00 on M22
+  J201  (p=  1):	Start=  0.00,	End=  1.00 on M21
+  J232  (p=  1):	Start=  0.00,	End=  1.00 on M6
+  J295  (p=  1):	Start=  0.00,	End=  1.00 on M4
+  J297  (p=  1):	Start=  0.00,	End=  1.00 on M9
+  J309  (p=  1):	Start=  0.00,	End=  1.00 on M7
+  J329  (p=  1):	Start=  0.00,	End=  1.00 on M40
+  J38   (p=  1):	Start=  0.00,	End=  1.00 on M5
+  J470  (p=  1):	Start=  0.00,	End=  1.00 on M38
+  J5    (p=  1):	Start=  0.00,	End=  1.00 on M1
+  J69   (p=  1):	Start=  0.00,	End=  1.00 on M30
+  J73   (p=  1):	Start=  0.00,	End=  1.00 on M43
+  J76   (p=  1):	Start=  0.00,	End=  1.00 on M2
+  J86   (p=  1):	Start=  0.00,	End=  1.00 on M11
+  J89   (p=  1):	Start=  0.00,	End=  1.00 on M16
+  J109  (p=  2):	Start=  0.00,	End=  2.00 on M26
+  J137  (p=  2):	Start=  0.00,	End=  2.00 on M3
+  J198  (p=  2):	Start=  0.00,	End=  2.00 on M12
+  J336  (p=  2):	Start=  0.00,	End=  2.00 on M28
+  J354  (p=  2):	Start=  0.00,	End=  2.00 on M8
+  J357  (p=  2):	Start=  0.00,	End=  2.00 on M44
+  J385  (p=  2):	Start=  0.00,	End=  2.00 on M34
+  J474  (p=  2):	Start=  0.00,	End=  2.00 on M41
+  J477  (p=  2):	Start=  0.00,	End=  2.00 on M29
+  J481  (p=  2):	Start=  0.00,	End=  2.00 on M37
+  J170  (p=  1):	Start=  1.00,	End=  2.00 on M11
+  J27   (p=  1):	Start=  1.00,	End=  2.00 on M1
+  J471  (p=  1):	Start=  1.00,	End=  2.00 on M9
+  J94   (p=  1):	Start=  1.00,	End=  2.00 on M2
+  J116  (p=  3):	Start=  0.00,	End=  3.00 on M31
+  J227  (p=  3):	Start=  0.00,	End=  3.00 on M10
+  J361  (p=  3):	Start=  0.00,	End=  3.00 on M33
+  J405  (p=  3):	Start=  0.00,	End=  3.00 on M14
+  J288  (p=  2):	Start=  1.00,	End=  3.00 on M16
+  J40   (p=  2):	Start=  1.00,	End=  3.00 on M4
+  J58   (p=  2):	Start=  1.00,	End=  3.00 on M6
+  J134  (p=  1):	Start=  2.00,	End=  3.00 on M1
+  J379  (p=  1):	Start=  2.00,	End=  3.00 on M2
+  J238  (p=  4):	Start=  0.00,	End=  4.00 on M13
+  J283  (p=  4):	Start=  0.00,	End=  4.00 on M18
+  J286  (p=  4):	Start=  0.00,	End=  4.00 on M50
+  J59   (p=  4):	Start=  0.00,	End=  4.00 on M20
+  J61   (p=  4):	Start=  0.00,	End=  4.00 on M42
+  J273  (p=  3):	Start=  1.00,	End=  4.00 on M5
+  J83   (p=  3):	Start=  1.00,	End=  4.00 on M21
+  J305  (p=  2):	Start=  2.00,	End=  4.00 on M3
+  J140  (p=  1):	Start=  3.00,	End=  4.00 on M1
+  J79   (p=  5):	Start=  0.00,	End=  5.00 on M49
+  J154  (p=  4):	Start=  1.00,	End=  5.00 on M22
+  J150  (p=  3):	Start=  2.00,	End=  5.00 on M26
+  J222  (p=  3):	Start=  2.00,	End=  5.00 on M12
+  J3    (p=  3):	Start=  2.00,	End=  5.00 on M34
+  J323  (p=  3):	Start=  2.00,	End=  5.00 on M29
+  J84   (p=  3):	Start=  2.00,	End=  5.00 on M41
+  J417  (p=  2):	Start=  3.00,	End=  5.00 on M6
+  J75   (p=  2):	Start=  3.00,	End=  5.00 on M2
+  J395  (p=  1):	Start=  4.00,	End=  5.00 on M1
+  J167  (p=  6):	Start=  0.00,	End=  6.00 on M24
+  J210  (p=  6):	Start=  0.00,	End=  6.00 on M25
+  J287  (p=  6):	Start=  0.00,	End=  6.00 on M47
+  J313  (p=  6):	Start=  0.00,	End=  6.00 on M23
+  J337  (p=  6):	Start=  0.00,	End=  6.00 on M27
+  J449  (p=  6):	Start=  0.00,	End=  6.00 on M36
+  J483  (p=  6):	Start=  0.00,	End=  6.00 on M35
+  J55   (p=  6):	Start=  0.00,	End=  6.00 on M19
+  J68   (p=  6):	Start=  0.00,	End=  6.00 on M17
+  J15   (p=  5):	Start=  1.00,	End=  6.00 on M40
+  J177  (p=  5):	Start=  1.00,	End=  6.00 on M38
+  J347  (p=  5):	Start=  1.00,	End=  6.00 on M32
+  J359  (p=  5):	Start=  1.00,	End=  6.00 on M30
+  J95   (p=  5):	Start=  1.00,	End=  6.00 on M43
+  J340  (p=  4):	Start=  2.00,	End=  6.00 on M8
+  J425  (p=  4):	Start=  2.00,	End=  6.00 on M9
+  J426  (p=  4):	Start=  2.00,	End=  6.00 on M28
+  J199  (p=  3):	Start=  3.00,	End=  6.00 on M16
+  J271  (p=  3):	Start=  3.00,	End=  6.00 on M4
+  J299  (p=  3):	Start=  3.00,	End=  6.00 on M10
+  J482  (p=  3):	Start=  3.00,	End=  6.00 on M14
+  J390  (p=  7):	Start=  0.00,	End=  7.00 on M15
+  J60   (p=  7):	Start=  0.00,	End=  7.00 on M46
+  J333  (p=  6):	Start=  1.00,	End=  7.00 on M39
+  J421  (p=  6):	Start=  1.00,	End=  7.00 on M7
+  J184  (p=  5):	Start=  2.00,	End=  7.00 on M11
+  J415  (p=  4):	Start=  3.00,	End=  7.00 on M33
+  J135  (p=  3):	Start=  4.00,	End=  7.00 on M3
+  J231  (p=  3):	Start=  4.00,	End=  7.00 on M21
+  J157  (p=  2):	Start=  5.00,	End=  7.00 on M2
+  J35   (p=  2):	Start=  5.00,	End=  7.00 on M1
+  J13   (p=  8):	Start=  0.00,	End=  8.00 on M45
+  J166  (p=  4):	Start=  4.00,	End=  8.00 on M20
+  J82   (p=  4):	Start=  4.00,	End=  8.00 on M5
+  J494  (p=  3):	Start=  5.00,	End=  8.00 on M6
+  J490  (p=  6):	Start=  3.00,	End=  9.00 on M31
+  J93   (p=  5):	Start=  4.00,	End=  9.00 on M18
+  J203  (p=  3):	Start=  6.00,	End=  9.00 on M16
+  J476  (p=  3):	Start=  6.00,	End=  9.00 on M4
+  J498  (p=  3):	Start=  6.00,	End=  9.00 on M14
+  J138  (p=  2):	Start=  7.00,	End=  9.00 on M1
+  J268  (p= 10):	Start=  0.00,	End= 10.00 on M48
+  J315  (p=  6):	Start=  4.00,	End= 10.00 on M13
+  J120  (p=  5):	Start=  5.00,	End= 10.00 on M49
+  J175  (p=  5):	Start=  5.00,	End= 10.00 on M12
+  J207  (p=  5):	Start=  5.00,	End= 10.00 on M29
+  J248  (p=  5):	Start=  5.00,	End= 10.00 on M34
+  J9    (p=  5):	Start=  5.00,	End= 10.00 on M26
+  J321  (p=  4):	Start=  6.00,	End= 10.00 on M10
+  J475  (p=  4):	Start=  6.00,	End= 10.00 on M9
+  J34   (p=  3):	Start=  7.00,	End= 10.00 on M2
+  J277  (p=  9):	Start=  2.00,	End= 11.00 on M44
+  J381  (p=  5):	Start=  6.00,	End= 11.00 on M38
+  J424  (p=  5):	Start=  6.00,	End= 11.00 on M30
+  J98   (p=  5):	Start=  6.00,	End= 11.00 on M40
+  J50   (p=  4):	Start=  7.00,	End= 11.00 on M3
+  J149  (p=  2):	Start=  9.00,	End= 11.00 on M1
+  J168  (p=  6):	Start=  6.00,	End= 12.00 on M8
+  J242  (p=  6):	Start=  6.00,	End= 12.00 on M19
+  J294  (p=  6):	Start=  6.00,	End= 12.00 on M24
+  J105  (p=  5):	Start=  7.00,	End= 12.00 on M21
+  J408  (p=  5):	Start=  7.00,	End= 12.00 on M11
+  J367  (p=  4):	Start=  8.00,	End= 12.00 on M5
+  J427  (p=  4):	Start=  8.00,	End= 12.00 on M20
+  J53   (p=  4):	Start=  8.00,	End= 12.00 on M6
+  J399  (p=  3):	Start=  9.00,	End= 12.00 on M16
+  J48   (p= 11):	Start=  2.00,	End= 13.00 on M37
+  J322  (p=  9):	Start=  4.00,	End= 13.00 on M42
+  J145  (p=  7):	Start=  6.00,	End= 13.00 on M25
+  J217  (p=  7):	Start=  6.00,	End= 13.00 on M35
+  J127  (p=  6):	Start=  7.00,	End= 13.00 on M33
+  J85   (p=  4):	Start=  9.00,	End= 13.00 on M4
+  J497  (p=  2):	Start= 11.00,	End= 13.00 on M1
+  J19   (p= 10):	Start=  4.00,	End= 14.00 on M50
+  J224  (p=  8):	Start=  6.00,	End= 14.00 on M43
+  J240  (p=  8):	Start=  6.00,	End= 14.00 on M36
+  J316  (p=  5):	Start=  9.00,	End= 14.00 on M18
+  J123  (p=  4):	Start= 10.00,	End= 14.00 on M2
+  J369  (p= 10):	Start=  5.00,	End= 15.00 on M22
+  J148  (p=  9):	Start=  6.00,	End= 15.00 on M17
+  J364  (p=  9):	Start=  6.00,	End= 15.00 on M32
+  J51   (p=  9):	Start=  6.00,	End= 15.00 on M23
+  J191  (p=  8):	Start=  7.00,	End= 15.00 on M7
+  J319  (p=  8):	Start=  7.00,	End= 15.00 on M39
+  J375  (p=  8):	Start=  7.00,	End= 15.00 on M46
+  J71   (p=  5):	Start= 10.00,	End= 15.00 on M10
+  J101  (p= 10):	Start=  6.00,	End= 16.00 on M27
+  J418  (p= 10):	Start=  6.00,	End= 16.00 on M47
+  J196  (p=  6):	Start= 10.00,	End= 16.00 on M9
+  J263  (p=  6):	Start= 10.00,	End= 16.00 on M29
+  J328  (p=  6):	Start= 10.00,	End= 16.00 on M49
+  J420  (p=  6):	Start= 10.00,	End= 16.00 on M12
+  J115  (p=  5):	Start= 11.00,	End= 16.00 on M3
+  J8    (p=  9):	Start=  8.00,	End= 17.00 on M45
+  J462  (p=  8):	Start=  9.00,	End= 17.00 on M31
+  J300  (p=  7):	Start= 10.00,	End= 17.00 on M13
+  J18   (p=  6):	Start= 11.00,	End= 17.00 on M38
+  J252  (p=  6):	Start= 11.00,	End= 17.00 on M30
+  J436  (p=  6):	Start= 11.00,	End= 17.00 on M40
+  J26   (p=  5):	Start= 12.00,	End= 17.00 on M6
+  J37   (p=  5):	Start= 12.00,	End= 17.00 on M20
+  J438  (p=  5):	Start= 12.00,	End= 17.00 on M21
+  J133  (p= 11):	Start=  7.00,	End= 18.00 on M15
+  J440  (p=  6):	Start= 12.00,	End= 18.00 on M16
+  J107  (p=  5):	Start= 13.00,	End= 18.00 on M4
+  J221  (p=  4):	Start= 14.00,	End= 18.00 on M2
+  J464  (p= 14):	Start=  5.00,	End= 19.00 on M41
+  J377  (p= 13):	Start=  6.00,	End= 19.00 on M28
+  J192  (p= 10):	Start=  9.00,	End= 19.00 on M14
+  J249  (p=  9):	Start= 10.00,	End= 19.00 on M34
+  J269  (p=  7):	Start= 12.00,	End= 19.00 on M19
+  J335  (p=  7):	Start= 12.00,	End= 19.00 on M5
+  J447  (p=  7):	Start= 12.00,	End= 19.00 on M24
+  J143  (p=  6):	Start= 13.00,	End= 19.00 on M1
+  J285  (p= 10):	Start= 10.00,	End= 20.00 on M26
+  J265  (p=  7):	Start= 13.00,	End= 20.00 on M35
+  J274  (p=  7):	Start= 13.00,	End= 20.00 on M25
+  J312  (p=  5):	Start= 15.00,	End= 20.00 on M10
+  J125  (p= 10):	Start= 11.00,	End= 21.00 on M44
+  J104  (p=  9):	Start= 12.00,	End= 21.00 on M11
+  J182  (p=  9):	Start= 12.00,	End= 21.00 on M8
+  J14   (p= 12):	Start= 10.00,	End= 22.00 on M48
+  J383  (p=  4):	Start= 18.00,	End= 22.00 on M2
+  J183  (p=  9):	Start= 14.00,	End= 23.00 on M43
+  J29   (p=  9):	Start= 14.00,	End= 23.00 on M36
+  J480  (p=  8):	Start= 15.00,	End= 23.00 on M7
+  J334  (p=  7):	Start= 16.00,	End= 23.00 on M12
+  J162  (p=  6):	Start= 17.00,	End= 23.00 on M6
+  J92   (p=  6):	Start= 17.00,	End= 23.00 on M20
+  J446  (p=  5):	Start= 18.00,	End= 23.00 on M4
+  J404  (p= 11):	Start= 13.00,	End= 24.00 on M42
+  J212  (p= 10):	Start= 14.00,	End= 24.00 on M18
+  J292  (p= 10):	Start= 14.00,	End= 24.00 on M50
+  J12   (p=  9):	Start= 15.00,	End= 24.00 on M46
+  J298  (p=  9):	Start= 15.00,	End= 24.00 on M39
+  J189  (p=  8):	Start= 16.00,	End= 24.00 on M3
+  J204  (p=  8):	Start= 16.00,	End= 24.00 on M49
+  J52   (p=  8):	Start= 16.00,	End= 24.00 on M29
+  J373  (p= 12):	Start= 13.00,	End= 25.00 on M33
+  J260  (p=  8):	Start= 17.00,	End= 25.00 on M40
+  J332  (p=  8):	Start= 17.00,	End= 25.00 on M30
+  J463  (p=  8):	Start= 17.00,	End= 25.00 on M21
+  J255  (p=  7):	Start= 18.00,	End= 25.00 on M16
+  J371  (p=  5):	Start= 20.00,	End= 25.00 on M10
+  J70   (p= 13):	Start= 13.00,	End= 26.00 on M37
+  J266  (p= 11):	Start= 15.00,	End= 26.00 on M32
+  J472  (p= 11):	Start= 15.00,	End= 26.00 on M23
+  J258  (p= 10):	Start= 16.00,	End= 26.00 on M27
+  J45   (p=  9):	Start= 17.00,	End= 26.00 on M45
+  J257  (p= 12):	Start= 15.00,	End= 27.00 on M17
+  J223  (p=  8):	Start= 19.00,	End= 27.00 on M1
+  J355  (p=  7):	Start= 20.00,	End= 27.00 on M35
+  J90   (p=  5):	Start= 22.00,	End= 27.00 on M2
+  J278  (p= 12):	Start= 16.00,	End= 28.00 on M47
+  J155  (p= 11):	Start= 17.00,	End= 28.00 on M13
+  J65   (p= 11):	Start= 17.00,	End= 28.00 on M38
+  J215  (p= 13):	Start= 16.00,	End= 29.00 on M9
+  J382  (p= 12):	Start= 17.00,	End= 29.00 on M31
+  J308  (p= 10):	Start= 19.00,	End= 29.00 on M24
+  J42   (p= 10):	Start= 19.00,	End= 29.00 on M34
+  J325  (p=  9):	Start= 20.00,	End= 29.00 on M25
+  J178  (p=  6):	Start= 23.00,	End= 29.00 on M20
+  J264  (p=  6):	Start= 23.00,	End= 29.00 on M4
+  J391  (p=  6):	Start= 23.00,	End= 29.00 on M6
+  J341  (p= 15):	Start= 15.00,	End= 30.00 on M22
+  J327  (p= 12):	Start= 18.00,	End= 30.00 on M15
+  J17   (p= 11):	Start= 19.00,	End= 30.00 on M5
+  J244  (p= 11):	Start= 19.00,	End= 30.00 on M14
+  J430  (p=  5):	Start= 25.00,	End= 30.00 on M10
+  J352  (p= 12):	Start= 19.00,	End= 31.00 on M19
+  J220  (p=  8):	Start= 23.00,	End= 31.00 on M12
+  J237  (p= 11):	Start= 21.00,	End= 32.00 on M44
+  J479  (p= 11):	Start= 21.00,	End= 32.00 on M8
+  J173  (p=  9):	Start= 23.00,	End= 32.00 on M36
+  J392  (p=  9):	Start= 23.00,	End= 32.00 on M43
+  J4    (p=  9):	Start= 23.00,	End= 32.00 on M7
+  J122  (p=  8):	Start= 24.00,	End= 32.00 on M29
+  J276  (p=  7):	Start= 25.00,	End= 32.00 on M16
+  J467  (p= 13):	Start= 20.00,	End= 33.00 on M26
+  J468  (p=  9):	Start= 24.00,	End= 33.00 on M46
+  J88   (p=  9):	Start= 24.00,	End= 33.00 on M3
+  J97   (p=  9):	Start= 24.00,	End= 33.00 on M49
+  J370  (p=  8):	Start= 25.00,	End= 33.00 on M30
+  J423  (p= 15):	Start= 19.00,	End= 34.00 on M28
+  J394  (p= 10):	Start= 24.00,	End= 34.00 on M50
+  J452  (p= 10):	Start= 24.00,	End= 34.00 on M39
+  J20   (p=  9):	Start= 25.00,	End= 34.00 on M40
+  J346  (p=  9):	Start= 25.00,	End= 34.00 on M21
+  J124  (p=  9):	Start= 26.00,	End= 35.00 on M45
+  J353  (p=  8):	Start= 27.00,	End= 35.00 on M35
+  J311  (p=  6):	Start= 29.00,	End= 35.00 on M4
+  J444  (p=  5):	Start= 30.00,	End= 35.00 on M10
+  J384  (p= 15):	Start= 21.00,	End= 36.00 on M11
+  J6    (p= 12):	Start= 24.00,	End= 36.00 on M42
+  J78   (p= 12):	Start= 24.00,	End= 36.00 on M18
+  J239  (p=  9):	Start= 27.00,	End= 36.00 on M1
+  J57   (p=  7):	Start= 29.00,	End= 36.00 on M20
+  J24   (p=  8):	Start= 29.00,	End= 37.00 on M6
+  J47   (p= 19):	Start= 19.00,	End= 38.00 on M41
+  J345  (p= 12):	Start= 26.00,	End= 38.00 on M32
+  J296  (p= 13):	Start= 26.00,	End= 39.00 on M23
+  J281  (p= 12):	Start= 27.00,	End= 39.00 on M17
+  J213  (p= 10):	Start= 29.00,	End= 39.00 on M25
+  J344  (p= 10):	Start= 29.00,	End= 39.00 on M24
+  J225  (p=  8):	Start= 31.00,	End= 39.00 on M12
+  J460  (p= 14):	Start= 26.00,	End= 40.00 on M37
+  J96   (p= 14):	Start= 26.00,	End= 40.00 on M27
+  J44   (p= 13):	Start= 27.00,	End= 40.00 on M2
+  J211  (p= 12):	Start= 28.00,	End= 40.00 on M38
+  J457  (p=  5):	Start= 35.00,	End= 40.00 on M10
+  J181  (p= 13):	Start= 28.00,	End= 41.00 on M13
+  J100  (p= 11):	Start= 30.00,	End= 41.00 on M5
+  J433  (p= 11):	Start= 30.00,	End= 41.00 on M14
+  J303  (p=  9):	Start= 32.00,	End= 41.00 on M29
+  J486  (p=  9):	Start= 32.00,	End= 41.00 on M36
+  J91   (p=  9):	Start= 32.00,	End= 41.00 on M7
+  J499  (p= 20):	Start= 22.00,	End= 42.00 on M48
+  J241  (p= 14):	Start= 28.00,	End= 42.00 on M47
+  J164  (p= 13):	Start= 29.00,	End= 42.00 on M31
+  J348  (p= 13):	Start= 29.00,	End= 42.00 on M34
+  J458  (p= 13):	Start= 29.00,	End= 42.00 on M9
+  J485  (p= 11):	Start= 32.00,	End= 43.00 on M8
+  J188  (p= 10):	Start= 33.00,	End= 43.00 on M30
+  J72   (p= 10):	Start= 33.00,	End= 43.00 on M46
+  J114  (p=  9):	Start= 34.00,	End= 43.00 on M40
+  J267  (p=  8):	Start= 35.00,	End= 43.00 on M4
+  J28   (p= 12):	Start= 32.00,	End= 44.00 on M16
+  J63   (p= 11):	Start= 33.00,	End= 44.00 on M3
+  J350  (p= 20):	Start= 25.00,	End= 45.00 on M33
+  J202  (p= 15):	Start= 30.00,	End= 45.00 on M15
+  J121  (p= 11):	Start= 34.00,	End= 45.00 on M21
+  J46   (p= 11):	Start= 34.00,	End= 45.00 on M39
+  J25   (p= 10):	Start= 35.00,	End= 45.00 on M35
+  J243  (p=  9):	Start= 36.00,	End= 45.00 on M1
+  J136  (p= 11):	Start= 35.00,	End= 46.00 on M45
+  J153  (p= 17):	Start= 30.00,	End= 47.00 on M22
+  J363  (p= 13):	Start= 34.00,	End= 47.00 on M50
+  J416  (p=  7):	Start= 40.00,	End= 47.00 on M10
+  J401  (p= 16):	Start= 32.00,	End= 48.00 on M43
+  J106  (p= 15):	Start= 33.00,	End= 48.00 on M26
+  J209  (p= 12):	Start= 36.00,	End= 48.00 on M20
+  J466  (p= 11):	Start= 37.00,	End= 48.00 on M6
+  J279  (p= 17):	Start= 32.00,	End= 49.00 on M44
+  J172  (p= 16):	Start= 33.00,	End= 49.00 on M49
+  J304  (p= 13):	Start= 36.00,	End= 49.00 on M42
+  J30   (p= 19):	Start= 31.00,	End= 50.00 on M19
+  J254  (p= 11):	Start= 39.00,	End= 50.00 on M25
+  J422  (p= 11):	Start= 39.00,	End= 50.00 on M24
+  J256  (p=  9):	Start= 41.00,	End= 50.00 on M7
+  J39   (p= 17):	Start= 34.00,	End= 51.00 on M28
+  J441  (p= 12):	Start= 39.00,	End= 51.00 on M12
+  J62   (p= 10):	Start= 41.00,	End= 51.00 on M29
+  J402  (p= 16):	Start= 36.00,	End= 52.00 on M11
+  J80   (p= 14):	Start= 38.00,	End= 52.00 on M32
+  J409  (p= 13):	Start= 39.00,	End= 52.00 on M17
+  J291  (p= 12):	Start= 40.00,	End= 52.00 on M38
+  J396  (p= 13):	Start= 40.00,	End= 53.00 on M2
+  J49   (p= 12):	Start= 41.00,	End= 53.00 on M5
+  J234  (p= 10):	Start= 43.00,	End= 53.00 on M4
+  J349  (p= 10):	Start= 43.00,	End= 53.00 on M30
+  J451  (p= 18):	Start= 36.00,	End= 54.00 on M18
+  J229  (p= 15):	Start= 39.00,	End= 54.00 on M23
+  J270  (p= 14):	Start= 40.00,	End= 54.00 on M27
+  J235  (p= 13):	Start= 41.00,	End= 54.00 on M36
+  J429  (p= 13):	Start= 41.00,	End= 54.00 on M13
+  J139  (p= 15):	Start= 40.00,	End= 55.00 on M37
+  J126  (p= 12):	Start= 43.00,	End= 55.00 on M8
+  J152  (p= 10):	Start= 45.00,	End= 55.00 on M1
+  J356  (p= 14):	Start= 42.00,	End= 56.00 on M31
+  J493  (p= 14):	Start= 42.00,	End= 56.00 on M47
+  J64   (p= 14):	Start= 42.00,	End= 56.00 on M9
+  J176  (p= 13):	Start= 43.00,	End= 56.00 on M40
+  J41   (p= 12):	Start= 44.00,	End= 56.00 on M3
+  J10   (p=  9):	Start= 47.00,	End= 56.00 on M10
+  J338  (p= 19):	Start= 38.00,	End= 57.00 on M41
+  J171  (p= 13):	Start= 44.00,	End= 57.00 on M16
+  J386  (p= 16):	Start= 42.00,	End= 58.00 on M34
+  J439  (p= 13):	Start= 45.00,	End= 58.00 on M39
+  J469  (p= 19):	Start= 41.00,	End= 60.00 on M14
+  J372  (p= 14):	Start= 46.00,	End= 60.00 on M45
+  J33   (p= 12):	Start= 48.00,	End= 60.00 on M6
+  J66   (p= 11):	Start= 50.00,	End= 61.00 on M7
+  J110  (p= 14):	Start= 48.00,	End= 62.00 on M20
+  J343  (p= 13):	Start= 49.00,	End= 62.00 on M42
+  J128  (p= 12):	Start= 50.00,	End= 62.00 on M24
+  J431  (p= 20):	Start= 43.00,	End= 63.00 on M46
+  J147  (p= 18):	Start= 45.00,	End= 63.00 on M35
+  J233  (p= 18):	Start= 45.00,	End= 63.00 on M21
+  J130  (p= 16):	Start= 47.00,	End= 63.00 on M50
+  J302  (p= 13):	Start= 50.00,	End= 63.00 on M25
+  J36   (p= 12):	Start= 51.00,	End= 63.00 on M29
+  J108  (p= 19):	Start= 45.00,	End= 64.00 on M15
+  J2    (p= 11):	Start= 53.00,	End= 64.00 on M30
+  J16   (p= 18):	Start= 47.00,	End= 65.00 on M22
+  J22   (p= 12):	Start= 53.00,	End= 65.00 on M4
+  J413  (p= 12):	Start= 53.00,	End= 65.00 on M5
+  J376  (p= 18):	Start= 48.00,	End= 66.00 on M26
+  J56   (p= 18):	Start= 48.00,	End= 66.00 on M43
+  J54   (p= 14):	Start= 52.00,	End= 66.00 on M17
+  J190  (p= 16):	Start= 51.00,	End= 67.00 on M12
+  J119  (p= 14):	Start= 53.00,	End= 67.00 on M2
+  J141  (p= 11):	Start= 56.00,	End= 67.00 on M10
+  J495  (p= 16):	Start= 52.00,	End= 68.00 on M32
+  J280  (p= 14):	Start= 54.00,	End= 68.00 on M13
+  J216  (p= 13):	Start= 55.00,	End= 68.00 on M1
+  J496  (p= 12):	Start= 56.00,	End= 68.00 on M3
+  J247  (p= 20):	Start= 49.00,	End= 69.00 on M44
+  J43   (p= 19):	Start= 50.00,	End= 69.00 on M19
+  J218  (p= 18):	Start= 51.00,	End= 69.00 on M28
+  J437  (p= 17):	Start= 52.00,	End= 69.00 on M38
+  J491  (p= 17):	Start= 52.00,	End= 69.00 on M11
+  J320  (p= 15):	Start= 54.00,	End= 69.00 on M36
+  J453  (p= 15):	Start= 54.00,	End= 69.00 on M23
+  J206  (p= 14):	Start= 55.00,	End= 69.00 on M8
+  J365  (p= 14):	Start= 56.00,	End= 70.00 on M40
+  J488  (p= 14):	Start= 56.00,	End= 70.00 on M9
+  J412  (p= 16):	Start= 55.00,	End= 71.00 on M37
+  J163  (p= 15):	Start= 56.00,	End= 71.00 on M31
+  J251  (p= 15):	Start= 56.00,	End= 71.00 on M47
+  J419  (p= 12):	Start= 60.00,	End= 72.00 on M6
+  J259  (p= 16):	Start= 57.00,	End= 73.00 on M16
+  J117  (p= 12):	Start= 61.00,	End= 73.00 on M7
+  J21   (p= 20):	Start= 54.00,	End= 74.00 on M27
+  J77   (p= 20):	Start= 54.00,	End= 74.00 on M18
+  J74   (p= 16):	Start= 58.00,	End= 74.00 on M39
+  J414  (p= 14):	Start= 60.00,	End= 74.00 on M45
+  J185  (p= 17):	Start= 58.00,	End= 75.00 on M34
+  J31   (p= 13):	Start= 62.00,	End= 75.00 on M24
+  J387  (p= 13):	Start= 62.00,	End= 75.00 on M42
+  J443  (p= 20):	Start= 57.00,	End= 77.00 on M41
+  J442  (p= 13):	Start= 64.00,	End= 77.00 on M30
+  J378  (p= 15):	Start= 63.00,	End= 78.00 on M25
+  J11   (p= 13):	Start= 65.00,	End= 78.00 on M4
+  J324  (p= 17):	Start= 62.00,	End= 79.00 on M20
+  J331  (p= 16):	Start= 63.00,	End= 79.00 on M29
+  J473  (p= 16):	Start= 63.00,	End= 79.00 on M50
+  J351  (p= 20):	Start= 60.00,	End= 80.00 on M14
+  J261  (p= 15):	Start= 65.00,	End= 80.00 on M5
+  J389  (p= 14):	Start= 66.00,	End= 80.00 on M17
+  J111  (p= 13):	Start= 67.00,	End= 80.00 on M10
+  J478  (p= 18):	Start= 63.00,	End= 81.00 on M35
+  J226  (p= 13):	Start= 68.00,	End= 81.00 on M1
+  J407  (p= 19):	Start= 63.00,	End= 82.00 on M21
+  J284  (p= 15):	Start= 67.00,	End= 82.00 on M2
+  J131  (p= 14):	Start= 68.00,	End= 82.00 on M3
+  J290  (p= 14):	Start= 69.00,	End= 83.00 on M8
+  J81   (p= 20):	Start= 64.00,	End= 84.00 on M15
+  J393  (p= 19):	Start= 65.00,	End= 84.00 on M22
+  J250  (p= 17):	Start= 67.00,	End= 84.00 on M12
+  J484  (p= 15):	Start= 69.00,	End= 84.00 on M36
+  J205  (p= 16):	Start= 69.00,	End= 85.00 on M23
+  J362  (p= 15):	Start= 70.00,	End= 85.00 on M40
+  J146  (p= 13):	Start= 72.00,	End= 85.00 on M6
+  J434  (p= 12):	Start= 73.00,	End= 85.00 on M7
+  J448  (p= 20):	Start= 66.00,	End= 86.00 on M26
+  J307  (p= 18):	Start= 68.00,	End= 86.00 on M32
+  J195  (p= 19):	Start= 68.00,	End= 87.00 on M13
+  J246  (p= 18):	Start= 69.00,	End= 87.00 on M28
+  J400  (p= 17):	Start= 70.00,	End= 87.00 on M9
+  J500  (p= 16):	Start= 71.00,	End= 87.00 on M31
+  J142  (p= 19):	Start= 69.00,	End= 88.00 on M11
+  J339  (p= 20):	Start= 69.00,	End= 89.00 on M38
+  J435  (p= 16):	Start= 74.00,	End= 90.00 on M45
+  J112  (p= 20):	Start= 71.00,	End= 91.00 on M37
+  J102  (p= 18):	Start= 73.00,	End= 91.00 on M16
+  J342  (p= 17):	Start= 75.00,	End= 92.00 on M24
+  J67   (p= 14):	Start= 78.00,	End= 92.00 on M4
+  J144  (p= 20):	Start= 74.00,	End= 94.00 on M39
+  J186  (p= 20):	Start= 74.00,	End= 94.00 on M27
+  J214  (p= 20):	Start= 74.00,	End= 94.00 on M18
+  J454  (p= 14):	Start= 80.00,	End= 94.00 on M10
+  J293  (p= 13):	Start= 81.00,	End= 94.00 on M1
+  J310  (p= 20):	Start= 75.00,	End= 95.00 on M34
+  J487  (p= 17):	Start= 78.00,	End= 95.00 on M25
+  J275  (p= 15):	Start= 80.00,	End= 95.00 on M5
+  J151  (p= 19):	Start= 77.00,	End= 96.00 on M30
+  J161  (p= 18):	Start= 79.00,	End= 97.00 on M20
+  J7    (p= 18):	Start= 79.00,	End= 97.00 on M29
+  J411  (p= 19):	Start= 79.00,	End= 98.00 on M50
+  J282  (p= 16):	Start= 82.00,	End= 98.00 on M3
+  J103  (p= 19):	Start= 80.00,	End= 99.00 on M17
+  J165  (p= 17):	Start= 82.00,	End= 99.00 on M2
+  J179  (p= 17):	Start= 83.00,	End=100.00 on M8
+  J317  (p= 16):	Start= 84.00,	End=100.00 on M36
+  J456  (p= 15):	Start= 85.00,	End=100.00 on M7
+  J99   (p= 15):	Start= 85.00,	End=100.00 on M6
+  J445  (p= 19):	Start= 82.00,	End=101.00 on M21
+  J306  (p= 16):	Start= 85.00,	End=101.00 on M23
+  J169  (p= 19):	Start= 84.00,	End=103.00 on M12
+  J200  (p= 20):	Start= 84.00,	End=104.00 on M15
+  J193  (p= 20):	Start= 85.00,	End=105.00 on M40
+  J272  (p= 18):	Start= 87.00,	End=105.00 on M28
+  J380  (p= 18):	Start= 87.00,	End=105.00 on M31
+  J208  (p= 19):	Start= 87.00,	End=106.00 on M13
+  J301  (p= 19):	Start= 87.00,	End=106.00 on M9
+  J410  (p= 19):	Start= 88.00,	End=107.00 on M11
+  J180  (p= 15):	Start= 92.00,	End=107.00 on M4
+  J358  (p= 13):	Start= 94.00,	End=107.00 on M1
+  J360  (p= 17):	Start= 92.00,	End=109.00 on M24
+  J23   (p= 20):	Start= 91.00,	End=111.00 on M16
+  J245  (p= 17):	Start= 94.00,	End=111.00 on M10
+  J159  (p= 16):	Start= 95.00,	End=111.00 on M5
+  J230  (p= 20):	Start= 94.00,	End=114.00 on M18
+  J403  (p= 20):	Start= 94.00,	End=114.00 on M27
+  J432  (p= 19):	Start= 95.00,	End=114.00 on M25
+  J314  (p= 16):	Start= 98.00,	End=114.00 on M3
+  J318  (p= 18):	Start= 97.00,	End=115.00 on M20
+  J197  (p= 15):	Start=100.00,	End=115.00 on M6
+  J461  (p= 19):	Start= 98.00,	End=117.00 on M50
+  J132  (p= 18):	Start= 99.00,	End=117.00 on M2
+  J194  (p= 17):	Start=100.00,	End=117.00 on M8
+  J228  (p= 17):	Start=100.00,	End=117.00 on M7
+  J219  (p= 20):	Start= 99.00,	End=119.00 on M17
+  J368  (p= 19):	Start=101.00,	End=120.00 on M23
+  J187  (p= 15):	Start=107.00,	End=122.00 on M4
+  J289  (p= 16):	Start=107.00,	End=123.00 on M1
+  J326  (p= 19):	Start=105.00,	End=124.00 on M28
+  J455  (p= 19):	Start=106.00,	End=125.00 on M9
+  J262  (p= 20):	Start=106.00,	End=126.00 on M13
+  J492  (p= 19):	Start=107.00,	End=126.00 on M11
+  J388  (p= 17):	Start=109.00,	End=126.00 on M24
+  J253  (p= 18):	Start=111.00,	End=129.00 on M10
+  J87   (p= 20):	Start=111.00,	End=131.00 on M5
+  J174  (p= 17):	Start=114.00,	End=131.00 on M3
+  J330  (p= 18):	Start=115.00,	End=133.00 on M6
+  J1    (p= 20):	Start=114.00,	End=134.00 on M25
+  J450  (p= 17):	Start=117.00,	End=134.00 on M7
+  J158  (p= 18):	Start=117.00,	End=135.00 on M8
+  J406  (p= 18):	Start=117.00,	End=135.00 on M2
+  J366  (p= 16):	Start=123.00,	End=139.00 on M1
+  J398  (p= 19):	Start=122.00,	End=141.00 on M4
+  J32   (p= 19):	Start=126.00,	End=145.00 on M24
+  J489  (p= 19):	Start=129.00,	End=148.00 on M10
+  J465  (p= 18):	Start=133.00,	End=151.00 on M6
+  J428  (p= 19):	Start=134.00,	End=153.00 on M7
+  J459  (p= 20):	Start=134.00,	End=154.00 on M25
+  J397  (p= 19):	Start=135.00,	End=154.00 on M2
+  J129  (p= 18):	Start=139.00,	End=157.00 on M1
+  J374  (p= 20):	Start=145.00,	End=165.00 on M24
+  J113  (p= 20):	Start=151.00,	End=171.00 on M6
+  J236  (p= 20):	Start=154.00,	End=174.00 on M2
+----------------------------------
